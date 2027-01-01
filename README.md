@@ -17,7 +17,7 @@ Listening uses the phone's own Malay voice. Without one, listening questions bec
 
 ## Status
 
-Phases 1 to 6 of [the plan](docs/PLAN.md) are done. Before the first public release, two things are left: a signing key ([docs/SIGNING.md](docs/SIGNING.md)) and a check of the lessons by fluent speakers ([CONTENT_REVIEW.md](CONTENT_REVIEW.md)).
+Version 1.0.0 is built and signed. Follow [docs/INSTALL.md](docs/INSTALL.md) to put it on a phone. Before the app is shared widely, fluent speakers still need to check the lessons ([CONTENT_REVIEW.md](CONTENT_REVIEW.md)).
 
 ## Get the app
 
