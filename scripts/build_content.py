@@ -144,8 +144,15 @@ def pick_words(target, pool, count, rng):
 
 
 def pick_sentences(target, pool, count, rng):
-    length = len(target["ms"].split())
-    ranked = sorted(pool, key=lambda s: (abs(s["order"] - target["order"]) > 40, abs(len(s["ms"].split()) - length), rng.random()))
+    """Wrong sentences that look a little like the right one, so a quick guess is not enough."""
+    def parts(sentence):
+        return {tile.lower() for tile in tiles(sentence["ms"])}
+
+    def distance(sentence):
+        shared = len(parts(sentence) & parts(target))
+        return (abs(sentence["order"] - target["order"]) > 60, -min(shared, 2),
+                abs(len(parts(sentence)) - len(parts(target))), rng.random())
+    ranked = sorted(pool, key=distance)
     chosen = []
     for sentence in ranked:
         texts = [target, *chosen]
@@ -168,7 +175,7 @@ def build_orders(sentence):
     if not 3 <= len(words) <= 7 or "," in sentence or set(lower) & MOVABLE or len(places) > 1 or len(set(lower)) < len(lower):
         return None
     orders = [" ".join(words)]
-    if places and places[0] >= 2:
+    if places and places[0] >= 2 and lower[places[0]] == "di":
         orders.append(" ".join(words[places[0]:] + words[:places[0]]))
     return orders
 

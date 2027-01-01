@@ -162,8 +162,8 @@
    "bn": "তুমি কি কফি চাও?",
    "options": [
     "Awak boleh cuba.",
-    "Api itu panas.",
-    "Ini buku saya.",
+    "Dua kopi, terima kasih.",
+    "Saya gembira jumpa awak.",
     "Awak mahu kopi?"
    ],
    "optionsAreWords": false,
@@ -183,9 +183,9 @@
    "en": "Do you want coffee?",
    "bn": "তুমি কি কফি চাও?",
    "options": [
-    "Selamat malam, semua.",
-    "Jari saya sakit.",
-    "Air ini sejuk.",
+    "Dua kopi, terima kasih.",
+    "Saya gembira jumpa awak.",
+    "Awak boleh cuba.",
     "Awak mahu kopi?"
    ],
    "optionsAreWords": false,
@@ -227,10 +227,10 @@
    "en": "I like the Malay language.",
    "bn": "আমি মালয় ভাষা পছন্দ করি।",
    "options": [
-    "Otak kita perlu rehat.",
-    "Malaysia negara yang cantik.",
+    "Bahasa Melayu mudah.",
+    "Saya suka cerita ini.",
     "Saya suka bahasa Melayu.",
-    "Saya suka cerita ini."
+    "Saya belajar bahasa Melayu."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -400,9 +400,9 @@
    "bn": "এটা আমার বই।",
    "options": [
     "Ini buku saya.",
-    "Orang itu baik.",
-    "Bunga itu wangi.",
-    "Maaf, saya lewat."
+    "Saya suka kerja saya.",
+    "Maaf, saya lewat.",
+    "Saya suka cerita ini."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -422,9 +422,9 @@
    "bn": "এটা আমার বই।",
    "options": [
     "Ini buku saya.",
-    "Awak boleh cuba.",
+    "Saya suka cerita ini.",
     "Saya tidak lapar.",
-    "Rumah itu besar."
+    "Air ini sejuk."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -467,9 +467,9 @@
    "bn": "আমি মালয় ভাষা শিখছি।",
    "options": [
     "Saya belajar bahasa Melayu.",
-    "Selamat tengah hari, puan.",
-    "Ada nyamuk di sini.",
-    "Khabar baik, terima kasih."
+    "Saya suka bahasa Melayu.",
+    "Saya ada satu soalan.",
+    "Bahasa Melayu mudah."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -640,9 +640,9 @@
    "bn": "আগুনটা গরম।",
    "options": [
     "Api itu panas.",
-    "Saya dari Bangladesh.",
-    "Selamat petang, encik.",
-    "Nama saya Rahat."
+    "Budak itu comel.",
+    "Syarikat itu besar.",
+    "Orang itu baik."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -661,8 +661,8 @@
    "en": "The fire is hot.",
    "bn": "আগুনটা গরম।",
    "options": [
-    "Cawan ini kosong.",
-    "Saya takut ular.",
+    "Orang itu baik.",
+    "Itu rumah Aina.",
     "Syarikat itu besar.",
     "Api itu panas."
    ],
@@ -705,10 +705,10 @@
    "en": "This ring is gold.",
    "bn": "এই আংটিটা সোনার।",
    "options": [
-    "Selamat malam, semua.",
+    "Ini buku saya.",
     "Cincin ini emas.",
-    "Bahasa Melayu mudah.",
-    "Kucing suka ikan."
+    "Air ini sejuk.",
+    "Ini sepuluh ringgit."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -878,9 +878,9 @@
    "en": "My finger hurts.",
    "bn": "আমার আঙুল ব্যথা করছে।",
    "options": [
-    "Selamat jalan, kawan!",
-    "Budak itu comel.",
-    "Kucing suka ikan.",
+    "Kakak saya doktor.",
+    "Aina kawan saya.",
+    "Maaf, saya lewat.",
     "Jari saya sakit."
    ],
    "optionsAreWords": false,
@@ -946,8 +946,8 @@
    "en": "I brush my teeth.",
    "bn": "আমি দাঁত মাজি।",
    "options": [
-    "Selamat petang, encik.",
-    "Kucing suka ikan.",
+    "Saya dari Bangladesh.",
+    "Saya tidak lapar.",
     "Saya gosok gigi.",
     "Maaf, saya lewat."
    ],
@@ -1120,8 +1120,8 @@
    "bn": "গাড়িটা নতুন।",
    "options": [
     "Budak itu comel.",
-    "Ya, saya faham.",
-    "Kucing suka ikan.",
+    "Bunga itu wangi.",
+    "Syarikat itu besar.",
     "Kereta itu baharu."
    ],
    "optionsAreWords": false,
@@ -1141,10 +1141,10 @@
    "en": "That car is new.",
    "bn": "গাড়িটা নতুন।",
    "options": [
-    "Bahasa Melayu mudah.",
+    "Syarikat itu besar.",
     "Kereta itu baharu.",
-    "Tolong tutup pintu.",
-    "Saya ada soalan."
+    "Bunga itu wangi.",
+    "Itu rumah Aina."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -1185,10 +1185,10 @@
    "en": "I like this story.",
    "bn": "আমার এই গল্পটা ভালো লাগে।",
    "options": [
-    "Tak apa, saya faham.",
+    "Saya suka kerja saya.",
     "Saya suka cerita ini.",
-    "Kelas mula pukul enam.",
-    "Ali ada tiga kucing."
+    "Saya suka bahasa Melayu.",
+    "Ini buku saya."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -1278,8 +1278,7 @@
    ],
    "optionsAreWords": false,
    "answers": [
-    "Selamat datang ke Malaysia",
-    "ke Malaysia Selamat datang"
+    "Selamat datang ke Malaysia"
    ],
    "why": "“Selamat datang ke Malaysia!” means “Welcome to Malaysia!”",
    "word": "w-selamat-datang"
@@ -1361,9 +1360,9 @@
    "bn": "শুভ দুপুর, ম্যাডাম।",
    "options": [
     "Selamat tengah hari, puan.",
-    "Saya gembira jumpa awak.",
+    "Saya kerja hari Selasa.",
     "Selamat datang ke Malaysia!",
-    "Otak kita perlu rehat."
+    "Kami berehat hari Ahad."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -1382,10 +1381,10 @@
    "en": "Good day, madam.",
    "bn": "শুভ দুপুর, ম্যাডাম।",
    "options": [
-    "Ali ada tiga kucing.",
+    "Kami berehat hari Ahad.",
     "Seminggu ada tujuh hari.",
     "Selamat tengah hari, puan.",
-    "Saya tunggu lima minit."
+    "Saya kerja hari Selasa."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -1427,10 +1426,10 @@
    "en": "Good morning, teacher.",
    "bn": "শুভ সকাল, স্যার।",
    "options": [
-    "Awak boleh cuba.",
-    "Bunga itu wangi.",
+    "Selamat petang, encik.",
+    "Selamat malam, semua.",
     "Selamat pagi, cikgu.",
-    "Jari saya sakit."
+    "Selamat tinggal, mak."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -1599,10 +1598,10 @@
    "en": "Aina is my friend.",
    "bn": "আইনা আমার বন্ধু।",
    "options": [
-    "Jumpa lagi esok.",
+    "Saya pelajar universiti.",
     "Ini buku saya.",
     "Aina kawan saya.",
-    "Ekor monyet panjang."
+    "Saya suka kerja saya."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -1621,10 +1620,10 @@
    "en": "Aina is my friend.",
    "bn": "আইনা আমার বন্ধু।",
    "options": [
-    "Kakak saya doktor.",
+    "Ya, saya faham.",
     "Aina kawan saya.",
-    "Kasut saya hitam.",
-    "Rumah itu besar."
+    "Kakak saya doktor.",
+    "Kasut saya hitam."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -1666,9 +1665,9 @@
    "en": "See you again tomorrow.",
    "bn": "কাল আবার দেখা হবে।",
    "options": [
-    "Api itu panas.",
-    "Bunga itu wangi.",
-    "Kasut saya hitam.",
+    "Saya gembira jumpa awak.",
+    "Jumpa lagi hari Rabu.",
+    "Kami jumpa di kafe.",
     "Jumpa lagi esok."
    ],
    "optionsAreWords": false,
@@ -1753,9 +1752,9 @@
    "bn": "আপনাকেও ধন্যবাদ, স্যার।",
    "options": [
     "Sama-sama, encik.",
-    "Ada sebelas pemain.",
     "Sila masuk.",
-    "Cawan ini kosong."
+    "Selamat petang, encik.",
+    "Apa khabar, Encik Ali?"
    ],
    "optionsAreWords": false,
    "answers": [
@@ -1840,9 +1839,9 @@
    "bn": "দরজাটা একটু বন্ধ করে দিন।",
    "options": [
     "Tolong tutup pintu.",
-    "Jumpa lagi esok.",
-    "Saya pelajar universiti.",
-    "Ada sebelas pemain."
+    "Kedai tutup hari Sabtu.",
+    "Ada sebelas pemain.",
+    "Jumpa lagi esok."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -1862,9 +1861,9 @@
    "bn": "দরজাটা একটু বন্ধ করে দিন।",
    "options": [
     "Tolong tutup pintu.",
-    "Api itu panas.",
-    "Rumah itu besar.",
-    "Kakak saya doktor."
+    "Kakak saya doktor.",
+    "Langit warna biru.",
+    "Kedai tutup hari Sabtu."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -1907,9 +1906,9 @@
    "bn": "আপনাকেও ধন্যবাদ, স্যার।",
    "options": [
     "Sama-sama, encik.",
-    "Ini sepuluh ringgit.",
-    "Selamat malam, semua.",
-    "Sila masuk."
+    "Apa khabar, Encik Ali?",
+    "Sila masuk.",
+    "Selamat petang, encik."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -2080,10 +2079,10 @@
    "en": "I am happy to meet you.",
    "bn": "তোমার সাথে দেখা হয়ে আমি খুশি।",
    "options": [
-    "Kelas mula hari Isnin.",
-    "Ali ada tiga kucing.",
+    "Jumpa lagi hari Rabu.",
+    "Saya suka cerita ini.",
     "Saya gembira jumpa awak.",
-    "Kedai tutup hari Sabtu."
+    "Saya suka teh hijau."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -2103,9 +2102,9 @@
    "bn": "তোমার সাথে দেখা হয়ে আমি খুশি।",
    "options": [
     "Saya gembira jumpa awak.",
-    "Saya suka cerita ini.",
-    "Seminggu ada tujuh hari.",
-    "Saya bangun pukul lapan."
+    "Saya suka teh hijau.",
+    "Saya belajar bahasa Melayu.",
+    "Saya suka cerita ini."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -2146,9 +2145,9 @@
    "en": "I am from Bangladesh.",
    "bn": "আমি বাংলাদেশ থেকে এসেছি।",
    "options": [
-    "Cincin ini emas.",
+    "Saya pelajar universiti.",
+    "Ya, saya faham.",
     "Nama saya Rahat.",
-    "Selamat petang, encik.",
     "Saya dari Bangladesh."
    ],
    "optionsAreWords": false,
@@ -2318,10 +2317,10 @@
    "en": "My mother is a teacher.",
    "bn": "আমার মা একজন শিক্ষক।",
    "options": [
-    "Mesyuarat pada hari Khamis.",
+    "Ibu saya pandai memasak.",
     "Ibu saya seorang cikgu.",
-    "Otak kita perlu rehat.",
-    "Kedai tutup hari Sabtu."
+    "Universiti saya di Dhaka.",
+    "Helo, nama saya Rahat."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -2340,9 +2339,9 @@
    "en": "My mother is a teacher.",
    "bn": "আমার মা একজন শিক্ষক।",
    "options": [
-    "Kelas mula pukul enam.",
     "Tak apa, saya faham.",
-    "Saya ada satu soalan.",
+    "Ibu saya pandai memasak.",
+    "Saya minum kopi hitam.",
     "Ibu saya seorang cikgu."
    ],
    "optionsAreWords": false,
@@ -2386,9 +2385,9 @@
    "en": "My older sister is a doctor.",
    "bn": "আমার বড় বোন ডাক্তার।",
    "options": [
-    "Kasut saya hitam.",
-    "Harganya seratus ringgit.",
     "Saya dari Bangladesh.",
+    "Ya, saya faham.",
+    "Saya takut ular.",
     "Kakak saya doktor."
    ],
    "optionsAreWords": false,
@@ -2559,9 +2558,9 @@
    "en": "The class starts at six o'clock.",
    "bn": "ক্লাস ছয়টায় শুরু হয়।",
    "options": [
-    "Kami jumpa di kafe.",
+    "Kelas mula hari Isnin.",
     "Saya bangun pukul lapan.",
-    "Abang saya masih bujang.",
+    "Kedai buka pukul sembilan.",
     "Kelas mula pukul enam."
    ],
    "optionsAreWords": false,
@@ -2582,9 +2581,9 @@
    "bn": "ক্লাস ছয়টায় শুরু হয়।",
    "options": [
     "Kelas mula pukul enam.",
-    "Selamat tengah hari, puan.",
-    "Saya suka teh hijau.",
-    "Saya ada satu soalan."
+    "Kelas mula hari Isnin.",
+    "Saya bangun pukul lapan.",
+    "Kedai buka pukul sembilan."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -2627,9 +2626,9 @@
    "en": "Two coffees, thank you.",
    "bn": "দুটো কফি, ধন্যবাদ।",
    "options": [
-    "Saya suka kerja saya.",
+    "Saya minum kopi hitam.",
+    "Terima kasih, kawan.",
     "Khabar baik, terima kasih.",
-    "Selamat tengah hari, puan.",
     "Dua kopi, terima kasih."
    ],
    "optionsAreWords": false,
@@ -2800,9 +2799,9 @@
    "bn": "পনেরো মিনিট অপেক্ষা করুন।",
    "options": [
     "Tunggu lima belas minit.",
-    "Kami jumpa di kafe.",
-    "Saya suka teh hijau.",
-    "Khabar baik, terima kasih."
+    "Setahun ada dua belas bulan.",
+    "Saya tunggu lima minit.",
+    "Hana berumur lapan belas tahun."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -2821,8 +2820,8 @@
    "en": "Wait fifteen minutes.",
    "bn": "পনেরো মিনিট অপেক্ষা করুন।",
    "options": [
-    "Mesyuarat pada hari Khamis.",
-    "Ibu saya seorang cikgu.",
+    "Hana berumur lapan belas tahun.",
+    "Tiga belas, empat belas, tujuh belas, sembilan belas.",
     "Tunggu lima belas minit.",
     "Saya tunggu lima minit."
    ],
@@ -2866,10 +2865,10 @@
    "en": "My phone number is new.",
    "bn": "আমার ফোন নম্বরটা নতুন।",
    "options": [
-    "Ali ada tiga kucing.",
-    "Apa khabar, Encik Ali?",
+    "Saya suka cerita ini.",
+    "Telefon saya rosak.",
     "Nombor telefon saya baharu.",
-    "Baju merah itu mahal."
+    "Helo, nama saya Rahat."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -3042,10 +3041,10 @@
    "en": "June has thirty days.",
    "bn": "জুন মাসে ত্রিশ দিন।",
    "options": [
-    "Hari jadi saya pada bulan Mac.",
-    "Februari, April, Mei, September, Oktober, November.",
+    "Bas itu ada lima puluh tempat duduk.",
+    "Hari Merdeka pada bulan Ogos.",
     "Bulan Jun ada tiga puluh hari.",
-    "Datuk berumur tujuh puluh lima tahun."
+    "Hari jadi saya pada bulan Mac."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -3065,8 +3064,8 @@
    "bn": "জুন মাসে ত্রিশ দিন।",
    "options": [
     "Hari jadi saya pada bulan Mac.",
-    "Datuk berumur tujuh puluh lima tahun.",
-    "Februari, April, Mei, September, Oktober, November.",
+    "Setahun ada dua belas bulan.",
+    "Bas itu ada lima puluh tempat duduk.",
     "Bulan Jun ada tiga puluh hari."
    ],
    "optionsAreWords": false,
@@ -3110,10 +3109,10 @@
    "en": "The price is one hundred ringgit.",
    "bn": "দাম একশো রিঙ্গিত।",
    "options": [
-    "Saya dari Bangladesh.",
+    "Ini sepuluh ringgit.",
     "Harganya seratus ringgit.",
-    "Terima kasih, kawan.",
-    "Ini sepuluh ringgit."
+    "Tiket ini dua puluh ringgit.",
+    "Syarikat itu besar."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -3196,10 +3195,10 @@
    "en": "See you again on Wednesday.",
    "bn": "বুধবার আবার দেখা হবে।",
    "options": [
-    "Saya kerja hari Selasa.",
+    "Langit kelabu hari ini.",
     "Jumpa lagi hari Rabu.",
-    "Bulan depan saya cuti.",
-    "Ali ada tiga kucing."
+    "Saya kerja hari Selasa.",
+    "Jumpa lagi esok."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -3283,10 +3282,10 @@
    "en": "The meeting is on Thursday.",
    "bn": "মিটিং বৃহস্পতিবার।",
    "options": [
-    "Abang saya masih bujang.",
+    "Hari Merdeka pada bulan Ogos.",
     "Mesyuarat pada hari Khamis.",
-    "Nombor telefon saya baharu.",
-    "Ali ada tiga kucing."
+    "Hari jadi saya pada bulan Mac.",
+    "Ayah pergi ke masjid pada hari Jumaat."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -3305,10 +3304,10 @@
    "en": "The meeting is on Thursday.",
    "bn": "মিটিং বৃহস্পতিবার।",
    "options": [
-    "Kedai buka pukul sembilan.",
+    "Ayah pergi ke masjid pada hari Jumaat.",
     "Mesyuarat pada hari Khamis.",
-    "Ali ada tiga kucing.",
-    "Seminggu ada tujuh hari."
+    "Hari jadi saya pada bulan Mac.",
+    "Hari Merdeka pada bulan Ogos."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -3350,10 +3349,10 @@
    "en": "Today is hot.",
    "bn": "আজ গরম।",
    "options": [
-    "Ini sepuluh ringgit.",
+    "Warna ini cantik.",
     "Hari ini panas.",
-    "Harganya seratus ringgit.",
-    "Warna ini cantik."
+    "Ini sepuluh ringgit.",
+    "Langit kelabu hari ini."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -3437,9 +3436,9 @@
    "bn": "আগামী মাসে আমার ছুটি।",
    "options": [
     "Bulan depan saya cuti.",
-    "Kami jumpa di kafe.",
-    "Kelas mula hari Isnin.",
-    "Saya bangun pukul lapan."
+    "Hari jadi saya pada bulan Mac.",
+    "Saya bangun pukul lapan.",
+    "Saya tinggal di Dhaka."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -3526,7 +3525,7 @@
     "Hari Merdeka pada bulan Ogos.",
     "Kami pindah pada bulan Julai.",
     "Sekolah mula pada bulan Januari.",
-    "Adik saya enam belas tahun."
+    "Hujan lebat pada bulan Disember."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -3545,10 +3544,10 @@
    "en": "School starts in January.",
    "bn": "স্কুল জানুয়ারি মাসে শুরু হয়।",
    "options": [
-    "Adik saya enam belas tahun.",
-    "Hana berumur lapan belas tahun.",
+    "Kami pindah pada bulan Julai.",
+    "Hujan lebat pada bulan Disember.",
     "Sekolah mula pada bulan Januari.",
-    "Mak cik saya baik hati."
+    "Hari Merdeka pada bulan Ogos."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -3590,9 +3589,9 @@
    "en": "My birthday is in March.",
    "bn": "আমার জন্মদিন মার্চ মাসে।",
    "options": [
-    "Datuk berumur tujuh puluh lima tahun.",
-    "Februari, April, Mei, September, Oktober, November.",
     "Bulan Jun ada tiga puluh hari.",
+    "Sekolah mula pada bulan Januari.",
+    "Hari Merdeka pada bulan Ogos.",
     "Hari jadi saya pada bulan Mac."
    ],
    "optionsAreWords": false,
@@ -3762,10 +3761,10 @@
    "en": "That red shirt is expensive.",
    "bn": "ওই লাল জামাটা দামি।",
    "options": [
-    "Peperiksaan pada bulan Jun.",
+    "Teh tarik itu sedap.",
     "Baju merah itu mahal.",
-    "Suami Aina seorang doktor.",
-    "Kedai tutup hari Sabtu."
+    "Bunga ungu itu cantik.",
+    "Kucing putih itu comel."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -3784,9 +3783,9 @@
    "en": "That red shirt is expensive.",
    "bn": "ওই লাল জামাটা দামি।",
    "options": [
-    "Saya kerja hari Selasa.",
+    "Teh tarik itu sedap.",
     "Bunga ungu itu cantik.",
-    "Saya suka teh hijau.",
+    "Kucing putih itu comel.",
     "Baju merah itu mahal."
    ],
    "optionsAreWords": false,
@@ -3830,9 +3829,9 @@
    "bn": "আকাশ নীল।",
    "options": [
     "Langit warna biru.",
-    "Berapa umur awak?",
-    "Selamat tahun baharu!",
-    "Warna ini cantik."
+    "Warna ini cantik.",
+    "Saya pilih warna biru muda.",
+    "Langit kelabu hari ini."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -4002,10 +4001,10 @@
    "en": "That orange bag is mine.",
    "bn": "ওই কমলা ব্যাগটা আমার।",
    "options": [
-    "Kucing tidur di bawah kerusi.",
+    "Pak cik saya ada kedai.",
     "Beg oren itu saya punya.",
-    "Saya tidak ada duit kecil.",
-    "Pak cik saya ada kedai."
+    "Beg saya berat.",
+    "Saya tidak ada duit kecil."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -4024,9 +4023,9 @@
    "en": "That orange bag is mine.",
    "bn": "ওই কমলা ব্যাগটা আমার।",
    "options": [
-    "Hujan lebat pada bulan Disember.",
+    "Beg saya berat.",
     "Kakak saya belajar di Ipoh.",
-    "Dia ada dua orang anak.",
+    "Adik saya enam belas tahun.",
     "Beg oren itu saya punya."
    ],
    "optionsAreWords": false,
@@ -4070,9 +4069,9 @@
    "bn": "ওই বেগুনি ফুলটা সুন্দর।",
    "options": [
     "Bunga ungu itu cantik.",
-    "Aina suka ayam goreng.",
-    "Mesyuarat pada hari Khamis.",
-    "Saya minum kopi hitam."
+    "Kucing putih itu comel.",
+    "Baju merah itu mahal.",
+    "Teh tarik itu sedap."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -4242,10 +4241,10 @@
    "en": "My mother is good at cooking.",
    "bn": "আমার মা ভালো রান্না করেন।",
    "options": [
-    "Kami berehat hari Ahad.",
-    "Suami Aina seorang doktor.",
+    "Universiti saya di Dhaka.",
+    "Ibu saya seorang cikgu.",
     "Ibu saya pandai memasak.",
-    "Datuk suka minum teh."
+    "Saya ada satu soalan."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -4264,10 +4263,10 @@
    "en": "My mother is good at cooking.",
    "bn": "আমার মা ভালো রান্না করেন।",
    "options": [
-    "Mesyuarat pada hari Khamis.",
-    "Peperiksaan pada bulan Jun.",
+    "Saya tinggal di sini.",
+    "Saya bangun pukul lapan.",
     "Ibu saya pandai memasak.",
-    "Datuk suka minum teh."
+    "Ibu saya seorang cikgu."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -4311,10 +4310,10 @@
    "en": "My older brother is tall.",
    "bn": "আমার বড় ভাই লম্বা।",
    "options": [
-    "Beg saya berat.",
-    "Keluarga saya besar.",
+    "Saya tidak tahu.",
+    "Abang saya masih bujang.",
     "Abang saya tinggi.",
-    "Saya mahu makan."
+    "Keluarga saya besar."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -4484,10 +4483,10 @@
    "en": "My wife is from Johor.",
    "bn": "আমার স্ত্রী জোহর থেকে।",
    "options": [
-    "Nenek tinggal di kampung.",
-    "Jumpa lagi hari Rabu.",
+    "Saya suka teh hijau.",
+    "Bulan depan saya cuti.",
     "Isteri saya dari Johor.",
-    "Mesyuarat pada hari Khamis."
+    "Saya bangun pukul lapan."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -4506,10 +4505,10 @@
    "en": "My wife is from Johor.",
    "bn": "আমার স্ত্রী জোহর থেকে।",
    "options": [
-    "Datuk suka minum teh.",
+    "Nombor telefon saya baharu.",
     "Saya suka teh hijau.",
     "Isteri saya dari Johor.",
-    "Kami berehat hari Ahad."
+    "Ayah saya suka memancing."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -4552,9 +4551,9 @@
    "en": "My aunt is kind.",
    "bn": "আমার খালা খুব দয়ালু।",
    "options": [
+    "Pak cik saya ada kedai.",
     "Kakak saya belajar di Ipoh.",
-    "Dia ada dua orang anak.",
-    "Sekolah mula pada bulan Januari.",
+    "Saya nak telur dan roti.",
     "Mak cik saya baik hati."
    ],
    "optionsAreWords": false,
@@ -4748,8 +4747,8 @@
    "en": "May I borrow a pen?",
    "bn": "একটা কলম ধার দেবেন?",
    "options": [
-    "Langit warna biru.",
     "Sayur ini segar.",
+    "Jawapan awak betul.",
     "Hati-hati, kopi panas.",
     "Boleh pinjam pen?"
    ],
@@ -4796,9 +4795,9 @@
    "bn": "আমার ফোনটা নষ্ট।",
    "options": [
     "Telefon saya rosak.",
+    "Saya ada telefon baharu.",
     "Beg saya berat.",
-    "Tolong tutup lampu.",
-    "Boleh pinjam pen?"
+    "Nombor telefon saya baharu."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -4969,10 +4968,10 @@
    "en": "Please open the window.",
    "bn": "জানালাটা একটু খুলে দিন।",
    "options": [
-    "Rumah saya kecil.",
+    "Saya makan nasi.",
     "Tolong buka tingkap.",
-    "Tolong tutup lampu.",
-    "Saya makan nasi."
+    "Rumah saya kecil.",
+    "Tolong tutup lampu."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -4991,10 +4990,10 @@
    "en": "Please open the window.",
    "bn": "জানালাটা একটু খুলে দিন।",
    "options": [
-    "Limau ini masam.",
+    "Bila awak sampai?",
     "Tolong buka tingkap.",
-    "Telefon saya rosak.",
-    "Bila awak sampai?"
+    "Limau ini masam.",
+    "Tolong tutup lampu."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -5035,10 +5034,10 @@
    "en": "This table is new.",
    "bn": "এই টেবিলটা নতুন।",
    "options": [
-    "Beg saya berat.",
-    "Warna ini cantik.",
+    "Pantai ini cantik.",
+    "Dapur ini bersih.",
     "Meja ini baharu.",
-    "Saya makan nasi."
+    "Warna ini cantik."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -5207,9 +5206,9 @@
    "en": "Ali drinks milk.",
    "bn": "আলি দুধ খায়।",
    "options": [
-    "Siapa nama awak?",
-    "Hati-hati, kopi panas.",
-    "Bila awak sampai?",
+    "Saya pergi dengan Ali.",
+    "Saya minum kopi hitam.",
+    "Saya minum air.",
     "Ali minum susu."
    ],
    "optionsAreWords": false,
@@ -5229,10 +5228,10 @@
    "en": "Ali drinks milk.",
    "bn": "আলি দুধ খায়।",
    "options": [
-    "Stesen di sana.",
-    "Saya lapar sekarang.",
+    "Saya pergi dengan Ali.",
+    "Saya minum kopi hitam.",
     "Ali minum susu.",
-    "Tolong buka tingkap."
+    "Saya minum air."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -5274,9 +5273,9 @@
    "bn": "আমি খেতে চাই।",
    "options": [
     "Saya mahu makan.",
-    "Soalan ini susah.",
-    "Buku ini menarik.",
-    "Tandas di mana?"
+    "Saya mahu teh tanpa susu.",
+    "Saya makan nasi.",
+    "Saya makan buah setiap hari."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -5447,10 +5446,10 @@
    "en": "Careful, the coffee is hot.",
    "bn": "সাবধান, কফিটা গরম।",
    "options": [
-    "Saya lapar sekarang.",
+    "Teh atau kopi?",
     "Hati-hati, kopi panas.",
-    "Sambal itu pedas.",
-    "Saya makan nasi."
+    "Pisang goreng masih panas.",
+    "Kopi ini pahit."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -5469,10 +5468,10 @@
    "en": "Careful, the coffee is hot.",
    "bn": "সাবধান, কফিটা গরম।",
    "options": [
-    "Kopi ini pahit.",
-    "Sup ini masin.",
+    "Pisang goreng masih panas.",
+    "Teh atau kopi?",
     "Hati-hati, kopi panas.",
-    "Buku ini menarik."
+    "Kopi ini pahit."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -5687,9 +5686,9 @@
    "bn": "এই স্যুপটা নোনতা।",
    "options": [
     "Meja ini baharu.",
-    "Beg saya berat.",
+    "Sayur ini segar.",
     "Sup ini masin.",
-    "Bila awak sampai?"
+    "Warna ini cantik."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -5708,10 +5707,10 @@
    "en": "This soup is salty.",
    "bn": "এই স্যুপটা নোনতা।",
    "options": [
-    "Saya baca buku.",
+    "Pantai ini cantik.",
     "Sup ini masin.",
-    "Siapa nama awak?",
-    "Boleh pinjam pen?"
+    "Ini gambar lama.",
+    "Soalan ini susah."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -5752,9 +5751,9 @@
    "en": "This nasi lemak is delicious.",
    "bn": "এই নাসি লেমাকটা সুস্বাদু।",
    "options": [
-    "Kami tinggal di Ipoh.",
-    "Dia mahu air sejuk.",
-    "Ayah saya suka memancing.",
+    "Kasut coklat ini selesa.",
+    "Teh tarik itu sedap.",
+    "Langit kelabu hari ini.",
     "Nasi lemak ini sedap."
    ],
    "optionsAreWords": false,
@@ -5925,9 +5924,9 @@
    "bn": "সে আমার বন্ধু।",
    "options": [
     "Dia kawan saya.",
-    "Pantai ini cantik.",
-    "Kek ini manis.",
-    "Ali minum susu."
+    "Saya tidak tahu.",
+    "Keluarga saya besar.",
+    "Saya baca buku."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -5946,10 +5945,10 @@
    "en": "He is my friend.",
    "bn": "সে আমার বন্ধু।",
    "options": [
-    "Buku ini menarik.",
+    "Saya tidak faham.",
     "Dia kawan saya.",
-    "Sambal itu pedas.",
-    "Sayur ini segar."
+    "Bilik saya kemas.",
+    "Rumah saya kecil."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -5990,10 +5989,10 @@
    "en": "She wants cold water.",
    "bn": "সে ঠান্ডা পানি চায়।",
    "options": [
-    "Kami tinggal di Ipoh.",
-    "Kucing saya suka tidur.",
+    "Dia ada dua orang anak.",
+    "Saya minum air.",
     "Dia mahu air sejuk.",
-    "Bawa payung, nanti hujan."
+    "Saya mahu makan."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -6162,9 +6161,9 @@
    "en": "The station is over there.",
    "bn": "স্টেশন ওখানে।",
    "options": [
-    "Limau ini masam.",
-    "Sup ini masin.",
-    "Saya tidak tahu.",
+    "Tandas di mana?",
+    "Kami tinggal di Ipoh.",
+    "Saya tinggal di sini.",
     "Stesen di sana."
    ],
    "optionsAreWords": false,
@@ -6184,9 +6183,9 @@
    "en": "The station is over there.",
    "bn": "স্টেশন ওখানে।",
    "options": [
-    "Saya makan nasi.",
-    "Sayur ini segar.",
-    "Sambal itu pedas.",
+    "Tandas di mana?",
+    "Saya tinggal di sini.",
+    "Nenek tinggal di kampung.",
     "Stesen di sana."
    ],
    "optionsAreWords": false,
@@ -6231,9 +6230,9 @@
    "bn": "টয়লেট কোথায়?",
    "options": [
     "Tandas di mana?",
-    "Pantai ini cantik.",
-    "Ini gambar lama.",
-    "Beg saya berat."
+    "Nenek tinggal di kampung.",
+    "Tandas di sebelah kedai.",
+    "Stesen di sana."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -6403,9 +6402,9 @@
    "bn": "আমি বুঝতে পারছি না।",
    "options": [
     "Saya tidak faham.",
-    "Saya tidak tahu.",
-    "Dapur ini bersih.",
-    "Tandas di mana?"
+    "Telefon saya rosak.",
+    "Saya tidak ada duit kecil.",
+    "Saya tidak tahu."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -6426,8 +6425,8 @@
    "options": [
     "Saya tidak faham.",
     "Saya tidak tahu.",
-    "Kenapa awak sedih?",
-    "Kami dengar muzik."
+    "Saya tidak ada duit kecil.",
+    "Rumah saya kecil."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -6469,9 +6468,9 @@
    "bn": "তোমার উত্তর সঠিক।",
    "options": [
     "Jawapan awak betul.",
-    "Mahal tetapi cantik.",
+    "Bila awak sampai?",
     "Siapa nama awak?",
-    "Dia tulis surat."
+    "Kasut awak kotor."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -6640,9 +6639,9 @@
    "en": "I read a book.",
    "bn": "আমি বই পড়ি।",
    "options": [
-    "Sayur ini segar.",
-    "Kek ini manis.",
-    "Bila awak sampai?",
+    "Bilik saya kemas.",
+    "Saya tidak faham.",
+    "Telefon saya rosak.",
     "Saya baca buku."
    ],
    "optionsAreWords": false,
@@ -6662,9 +6661,9 @@
    "en": "I read a book.",
    "bn": "আমি বই পড়ি।",
    "options": [
-    "Sambal itu pedas.",
-    "Kami dengar muzik.",
-    "Saya lapar sekarang.",
+    "Bilik saya kemas.",
+    "Beg saya berat.",
+    "Rumah saya kecil.",
     "Saya baca buku."
    ],
    "optionsAreWords": false,
@@ -6706,9 +6705,9 @@
    "bn": "আমরা এখানে খাচ্ছি।",
    "options": [
     "Kita makan di sini.",
+    "Kami tinggal di Ipoh.",
     "Tandas di sebelah kedai.",
-    "Saya tinggal di sini.",
-    "Kucing saya suka tidur."
+    "Saya tinggal di sini."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -6877,9 +6876,9 @@
    "en": "This beach is beautiful.",
    "bn": "এই সৈকতটা সুন্দর।",
    "options": [
+    "Mahal tetapi cantik.",
     "Kek ini manis.",
-    "Kenapa awak sedih?",
-    "Hati-hati, kopi panas.",
+    "Sayur ini segar.",
     "Pantai ini cantik."
    ],
    "optionsAreWords": false,
@@ -6899,10 +6898,10 @@
    "en": "This beach is beautiful.",
    "bn": "এই সৈকতটা সুন্দর।",
    "options": [
-    "Saya tidak faham.",
-    "Kami dengar muzik.",
+    "Mahal tetapi cantik.",
+    "Sup ini masin.",
     "Pantai ini cantik.",
-    "Bila awak sampai?"
+    "Buku ini menarik."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -6944,10 +6943,10 @@
    "en": "This kitchen is clean.",
    "bn": "এই রান্নাঘরটা পরিষ্কার।",
    "options": [
-    "Tandas di mana?",
-    "Bila awak sampai?",
+    "Soalan ini susah.",
+    "Ini gambar lama.",
     "Dapur ini bersih.",
-    "Saya tidak faham."
+    "Pantai ini cantik."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -7116,10 +7115,10 @@
    "en": "Tea or coffee?",
    "bn": "চা নাকি কফি?",
    "options": [
-    "Dia kawan saya.",
-    "Kenapa awak sedih?",
+    "Saya suka teh dan kopi.",
+    "Kopi ini pahit.",
     "Teh atau kopi?",
-    "Kami dengar muzik."
+    "Hati-hati, kopi panas."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -7138,10 +7137,10 @@
    "en": "Tea or coffee?",
    "bn": "চা নাকি কফি?",
    "options": [
-    "Saya tidak tahu.",
+    "Hati-hati, kopi panas.",
     "Teh atau kopi?",
-    "Sambal itu pedas.",
-    "Soalan ini susah."
+    "Kopi ini pahit.",
+    "Saya suka teh dan kopi."
    ],
    "optionsAreWords": false,
    "answers": [
@@ -7168,8 +7167,7 @@
    ],
    "optionsAreWords": false,
    "answers": [
-    "Saya pergi dengan Ali",
-    "dengan Ali Saya pergi"
+    "Saya pergi dengan Ali"
    ],
    "why": "“Saya pergi dengan Ali.” means “I am going with Ali.”",
    "word": "w-dengan"
@@ -7185,8 +7183,8 @@
    "bn": "আমি চা এবং কফি পছন্দ করি।",
    "options": [
     "Saya nak telur dan roti.",
-    "Saya makan buah setiap hari.",
-    "Nasi lemak ini sedap.",
+    "Saya mahu teh tanpa susu.",
+    "Saya nak teh ais.",
     "Saya suka teh dan kopi."
    ],
    "optionsAreWords": false,
