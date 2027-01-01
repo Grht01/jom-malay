@@ -1,0 +1,320 @@
+{
+ "category": "food",
+ "words": [
+  {
+   "id": "w-makan",
+   "ms": "makan",
+   "en": "to eat",
+   "bn": "খাওয়া",
+   "say": "mah-kahn",
+   "level": 1,
+   "position": 139,
+   "lesson": "b10-l1",
+   "example": {
+    "ms": "Saya mahu makan.",
+    "en": "I want to eat.",
+    "bn": "আমি খেতে চাই।"
+   }
+  },
+  {
+   "id": "w-minum",
+   "ms": "minum",
+   "en": "to drink",
+   "bn": "পান করা",
+   "say": "mee-nohm",
+   "level": 1,
+   "position": 140,
+   "lesson": "b10-l1",
+   "example": {
+    "ms": "Ali minum susu.",
+    "en": "Ali drinks milk.",
+    "bn": "আলি দুধ খায়।"
+   }
+  },
+  {
+   "id": "w-nasi",
+   "ms": "nasi",
+   "en": "rice (cooked)",
+   "bn": "ভাত",
+   "say": "nah-see",
+   "level": 1,
+   "position": 141,
+   "lesson": "b10-l1",
+   "example": {
+    "ms": "Saya makan nasi.",
+    "en": "I eat rice.",
+    "bn": "আমি ভাত খাই।"
+   }
+  },
+  {
+   "id": "w-air",
+   "ms": "air",
+   "en": "water",
+   "bn": "পানি",
+   "say": "ah-eh",
+   "level": 1,
+   "position": 142,
+   "lesson": "b10-l1",
+   "example": {
+    "ms": "Saya minum air.",
+    "en": "I drink water.",
+    "bn": "আমি পানি খাই।"
+   }
+  },
+  {
+   "id": "w-ayam",
+   "ms": "ayam",
+   "en": "chicken",
+   "bn": "মুরগি",
+   "say": "ah-yahm",
+   "level": 1,
+   "position": 143,
+   "lesson": "b10-l1",
+   "example": {
+    "ms": "Aina suka ayam goreng.",
+    "en": "Aina likes fried chicken.",
+    "bn": "আইনা ভাজা মুরগি পছন্দ করে।"
+   }
+  },
+  {
+   "id": "w-sayur",
+   "ms": "sayur",
+   "en": "vegetable",
+   "bn": "সবজি",
+   "say": "sah-yoh",
+   "level": 1,
+   "position": 144,
+   "lesson": "b10-l1",
+   "example": {
+    "ms": "Sayur ini segar.",
+    "en": "This vegetable is fresh.",
+    "bn": "এই সবজিটা টাটকা।"
+   }
+  },
+  {
+   "id": "w-lapar",
+   "ms": "lapar",
+   "en": "hungry",
+   "bn": "ক্ষুধার্ত",
+   "say": "lah-pah",
+   "level": 1,
+   "position": 145,
+   "lesson": "b10-l1",
+   "example": {
+    "ms": "Saya lapar sekarang.",
+    "en": "I am hungry now.",
+    "bn": "আমার এখন ক্ষুধা লেগেছে।"
+   }
+  },
+  {
+   "id": "w-kopi",
+   "ms": "kopi",
+   "en": "coffee",
+   "bn": "কফি",
+   "say": "koh-pee",
+   "level": 1,
+   "position": 146,
+   "lesson": "b10-l2",
+   "example": {
+    "ms": "Kopi ini pahit.",
+    "en": "This coffee is bitter.",
+    "bn": "এই কফিটা তেতো।"
+   }
+  },
+  {
+   "id": "w-teh",
+   "ms": "teh",
+   "en": "tea",
+   "bn": "চা",
+   "say": "teh",
+   "level": 1,
+   "position": 147,
+   "lesson": "b10-l2",
+   "example": {
+    "ms": "Teh tarik itu sedap.",
+    "en": "That pulled tea is delicious.",
+    "bn": "ওই তেহ তারিকটা মজার।"
+   }
+  },
+  {
+   "id": "w-susu",
+   "ms": "susu",
+   "en": "milk",
+   "bn": "দুধ",
+   "say": "soo-soo",
+   "level": 1,
+   "position": 148,
+   "lesson": "b10-l2",
+   "example": {
+    "ms": "Saya mahu teh tanpa susu.",
+    "en": "I want tea without milk.",
+    "bn": "আমি দুধ ছাড়া চা চাই।"
+   }
+  },
+  {
+   "id": "w-gula",
+   "ms": "gula",
+   "en": "sugar",
+   "bn": "চিনি",
+   "say": "goo-luh",
+   "level": 1,
+   "position": 149,
+   "lesson": "b10-l2",
+   "example": {
+    "ms": "Kurang gula, ya.",
+    "en": "Less sugar, please.",
+    "bn": "চিনি কম দেবেন।"
+   }
+  },
+  {
+   "id": "w-ais",
+   "ms": "ais",
+   "en": "ice",
+   "bn": "বরফ",
+   "say": "ah-ees",
+   "level": 1,
+   "position": 150,
+   "lesson": "b10-l2",
+   "example": {
+    "ms": "Saya nak teh ais.",
+    "en": "I want iced tea.",
+    "bn": "আমি বরফ চা চাই।"
+   }
+  },
+  {
+   "id": "w-manis",
+   "ms": "manis",
+   "en": "sweet",
+   "bn": "মিষ্টি",
+   "say": "mah-nehs",
+   "level": 1,
+   "position": 151,
+   "lesson": "b10-l2",
+   "example": {
+    "ms": "Kek ini manis.",
+    "en": "This cake is sweet.",
+    "bn": "এই কেকটা মিষ্টি।"
+   }
+  },
+  {
+   "id": "w-panas",
+   "ms": "panas",
+   "en": "hot",
+   "bn": "গরম",
+   "say": "pah-nahs",
+   "level": 1,
+   "position": 152,
+   "lesson": "b10-l2",
+   "example": {
+    "ms": "Hati-hati, kopi panas.",
+    "en": "Careful, the coffee is hot.",
+    "bn": "সাবধান, কফিটা গরম।"
+   }
+  },
+  {
+   "id": "w-sedap",
+   "ms": "sedap",
+   "en": "delicious",
+   "bn": "সুস্বাদু",
+   "say": "suh-dahp",
+   "level": 1,
+   "position": 153,
+   "lesson": "b10-l3",
+   "example": {
+    "ms": "Nasi lemak ini sedap.",
+    "en": "This nasi lemak is delicious.",
+    "bn": "এই নাসি লেমাকটা সুস্বাদু।"
+   }
+  },
+  {
+   "id": "w-pedas",
+   "ms": "pedas",
+   "en": "spicy",
+   "bn": "ঝাল",
+   "say": "puh-dahs",
+   "level": 1,
+   "position": 154,
+   "lesson": "b10-l3",
+   "example": {
+    "ms": "Sambal itu pedas.",
+    "en": "That sambal is spicy.",
+    "bn": "ওই সাম্বালটা ঝাল।"
+   }
+  },
+  {
+   "id": "w-masam",
+   "ms": "masam",
+   "en": "sour",
+   "bn": "টক",
+   "say": "mah-sahm",
+   "level": 1,
+   "position": 155,
+   "lesson": "b10-l3",
+   "example": {
+    "ms": "Limau ini masam.",
+    "en": "This lime is sour.",
+    "bn": "এই লেবুটা টক।"
+   }
+  },
+  {
+   "id": "w-masin",
+   "ms": "masin",
+   "en": "salty",
+   "bn": "লবণাক্ত",
+   "say": "mah-seen",
+   "level": 1,
+   "position": 156,
+   "lesson": "b10-l3",
+   "example": {
+    "ms": "Sup ini masin.",
+    "en": "This soup is salty.",
+    "bn": "এই স্যুপটা নোনতা।"
+   }
+  },
+  {
+   "id": "w-buah",
+   "ms": "buah",
+   "en": "fruit",
+   "bn": "ফল",
+   "say": "boo-ah",
+   "level": 1,
+   "position": 157,
+   "lesson": "b10-l3",
+   "example": {
+    "ms": "Saya makan buah setiap hari.",
+    "en": "I eat fruit every day.",
+    "bn": "আমি প্রতিদিন ফল খাই।"
+   }
+  },
+  {
+   "id": "w-pisang",
+   "ms": "pisang",
+   "en": "banana",
+   "bn": "কলা",
+   "say": "pee-sahng",
+   "level": 1,
+   "position": 158,
+   "lesson": "b10-l3",
+   "example": {
+    "ms": "Pisang goreng masih panas.",
+    "en": "The fried bananas are still hot.",
+    "bn": "ভাজা কলাগুলো এখনও গরম।"
+   }
+  },
+  {
+   "id": "w-telur",
+   "ms": "telur",
+   "en": "egg",
+   "bn": "ডিম",
+   "say": "tuh-loh",
+   "level": 1,
+   "position": 159,
+   "lesson": "b10-l3",
+   "example": {
+    "ms": "Saya nak telur dan roti.",
+    "en": "I want eggs and bread.",
+    "bn": "আমি ডিম আর রুটি চাই।"
+   }
+  }
+ ]
+}

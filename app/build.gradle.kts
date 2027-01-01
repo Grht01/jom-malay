@@ -23,8 +23,8 @@ android {
         applicationId = "com.jommalay.learning"
         minSdk = 31
         targetSdk = 37
-        versionCode = 1
-        versionName = "0.2.0"
+        versionCode = 2
+        versionName = "0.4.0"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
@@ -92,6 +92,7 @@ dependencies {
     implementation(libs.androidx.navigation.compose)
     implementation(libs.androidx.datastore.preferences)
     implementation(libs.androidx.room.runtime)
+    implementation(libs.androidx.sqlite.framework)
     ksp(libs.androidx.room.compiler)
 
     implementation(platform(libs.compose.bom))

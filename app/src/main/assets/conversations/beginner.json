@@ -1,0 +1,448 @@
+{
+ "conversations": [
+  {
+   "id": "c01",
+   "title": "Good morning, teacher",
+   "setting": "Aina meets her teacher before class",
+   "formal": true,
+   "category": "basics",
+   "lines": [
+    {
+     "who": "Aina",
+     "ms": "Selamat pagi, cikgu.",
+     "en": "Good morning, teacher.",
+     "bn": "শুভ সকাল, স্যার।"
+    },
+    {
+     "who": "Cikgu",
+     "ms": "Selamat pagi, Aina. Apa khabar?",
+     "en": "Good morning, Aina. How are you?",
+     "bn": "শুভ সকাল, আইনা। কেমন আছ?"
+    },
+    {
+     "who": "Aina",
+     "ms": "Khabar baik, cikgu. Cikgu apa khabar?",
+     "en": "I am fine, teacher. How are you?",
+     "bn": "ভালো আছি, স্যার। আপনি কেমন আছেন?"
+    },
+    {
+     "who": "Cikgu",
+     "ms": "Baik, terima kasih. Sila duduk.",
+     "en": "Fine, thank you. Please sit down.",
+     "bn": "ভালো, ধন্যবাদ। বসো।"
+    },
+    {
+     "who": "Aina",
+     "ms": "Terima kasih, cikgu.",
+     "en": "Thank you, teacher.",
+     "bn": "ধন্যবাদ, স্যার।"
+    }
+   ],
+   "lesson": "b03-l1",
+   "level": 1,
+   "position": 1
+  },
+  {
+   "id": "c02",
+   "title": "See you tomorrow",
+   "setting": "Two friends say goodbye after class",
+   "formal": false,
+   "category": "basics",
+   "lines": [
+    {
+     "who": "Ali",
+     "ms": "Hai Siti! Nak balik?",
+     "en": "Hi Siti! Are you going home?",
+     "bn": "হাই সিতি! বাড়ি যাচ্ছ?"
+    },
+    {
+     "who": "Siti",
+     "ms": "Ya, saya nak balik sekarang.",
+     "en": "Yes, I am going home now.",
+     "bn": "হ্যাঁ, এখন বাড়ি যাচ্ছি।"
+    },
+    {
+     "who": "Ali",
+     "ms": "Okey. Jumpa lagi esok!",
+     "en": "Okay. See you again tomorrow!",
+     "bn": "ঠিক আছে। কাল আবার দেখা হবে!"
+    },
+    {
+     "who": "Siti",
+     "ms": "Jumpa esok. Hati-hati!",
+     "en": "See you tomorrow. Take care!",
+     "bn": "কাল দেখা হবে। সাবধানে যেও!"
+    }
+   ],
+   "lesson": "b03-l2",
+   "level": 1,
+   "position": 2
+  },
+  {
+   "id": "c03",
+   "title": "Sorry I am late",
+   "setting": "Rahat arrives late to meet Mei",
+   "formal": false,
+   "category": "expressions",
+   "lines": [
+    {
+     "who": "Rahat",
+     "ms": "Maaf, Mei. Saya lewat.",
+     "en": "Sorry, Mei. I am late.",
+     "bn": "দুঃখিত, মেই। আমার দেরি হয়ে গেছে।"
+    },
+    {
+     "who": "Mei",
+     "ms": "Tak apa. Jalan sesak?",
+     "en": "It is okay. Was there traffic?",
+     "bn": "সমস্যা নেই। রাস্তায় জ্যাম ছিল?"
+    },
+    {
+     "who": "Rahat",
+     "ms": "Ya, sangat sesak.",
+     "en": "Yes, a lot of traffic.",
+     "bn": "হ্যাঁ, অনেক জ্যাম।"
+    },
+    {
+     "who": "Mei",
+     "ms": "Ini kopi awak.",
+     "en": "Here is your coffee.",
+     "bn": "এই নাও তোমার কফি।"
+    },
+    {
+     "who": "Rahat",
+     "ms": "Wah, terima kasih!",
+     "en": "Wow, thank you!",
+     "bn": "বাহ, ধন্যবাদ!"
+    },
+    {
+     "who": "Mei",
+     "ms": "Sama-sama.",
+     "en": "You are welcome.",
+     "bn": "তোমাকেও ধন্যবাদ।"
+    }
+   ],
+   "lesson": "b03-l3",
+   "level": 1,
+   "position": 3
+  },
+  {
+   "id": "c04",
+   "title": "Nice to meet you",
+   "setting": "Two students meet for the first time",
+   "formal": false,
+   "category": "conversation",
+   "lines": [
+    {
+     "who": "Hana",
+     "ms": "Hai, nama saya Hana. Nama awak apa?",
+     "en": "Hi, my name is Hana. What is your name?",
+     "bn": "হাই, আমার নাম হানা। তোমার নাম কী?"
+    },
+    {
+     "who": "Rahat",
+     "ms": "Nama saya Rahat.",
+     "en": "My name is Rahat.",
+     "bn": "আমার নাম রাহাত।"
+    },
+    {
+     "who": "Hana",
+     "ms": "Awak dari mana?",
+     "en": "Where are you from?",
+     "bn": "তুমি কোথা থেকে এসেছ?"
+    },
+    {
+     "who": "Rahat",
+     "ms": "Saya dari Bangladesh. Awak?",
+     "en": "I am from Bangladesh. And you?",
+     "bn": "আমি বাংলাদেশ থেকে। তুমি?"
+    },
+    {
+     "who": "Hana",
+     "ms": "Saya dari Melaka. Gembira jumpa awak!",
+     "en": "I am from Melaka. Happy to meet you!",
+     "bn": "আমি মেলাকা থেকে। তোমার সাথে দেখা হয়ে ভালো লাগল!"
+    },
+    {
+     "who": "Rahat",
+     "ms": "Saya juga!",
+     "en": "Me too!",
+     "bn": "আমারও!"
+    }
+   ],
+   "lesson": "b04-l1",
+   "level": 1,
+   "position": 4
+  },
+  {
+   "id": "c05",
+   "title": "At the welcome party",
+   "setting": "Farid talks to a new colleague",
+   "formal": true,
+   "category": "conversation",
+   "lines": [
+    {
+     "who": "Farid",
+     "ms": "Selamat petang. Saya Farid, jurutera.",
+     "en": "Good afternoon. I am Farid, an engineer.",
+     "bn": "শুভ বিকাল। আমি ফরিদ, ইঞ্জিনিয়ার।"
+    },
+    {
+     "who": "Nurul",
+     "ms": "Selamat petang, Encik Farid. Saya Nurul.",
+     "en": "Good afternoon, Mr. Farid. I am Nurul.",
+     "bn": "শুভ বিকাল, ফরিদ সাহেব। আমি নুরুল।"
+    },
+    {
+     "who": "Farid",
+     "ms": "Puan Nurul kerja di mana?",
+     "en": "Where do you work, Madam Nurul?",
+     "bn": "আপনি কোথায় কাজ করেন?"
+    },
+    {
+     "who": "Nurul",
+     "ms": "Saya cikgu di Ipoh.",
+     "en": "I am a teacher in Ipoh.",
+     "bn": "আমি ইপোতে শিক্ষকতা করি।"
+    },
+    {
+     "who": "Farid",
+     "ms": "Gembira jumpa puan.",
+     "en": "I am happy to meet you, madam.",
+     "bn": "আপনার সাথে দেখা হয়ে ভালো লাগল।"
+    }
+   ],
+   "lesson": "b04-l2",
+   "level": 1,
+   "position": 5
+  },
+  {
+   "id": "c06",
+   "title": "What is your number?",
+   "setting": "Zul asks for a phone number",
+   "formal": false,
+   "category": "numbers",
+   "lines": [
+    {
+     "who": "Zul",
+     "ms": "Aina, berapa nombor telefon awak?",
+     "en": "Aina, what is your phone number?",
+     "bn": "আইনা, তোমার ফোন নম্বর কত?"
+    },
+    {
+     "who": "Aina",
+     "ms": "Kosong satu dua, tiga empat lima, enam tujuh lapan sembilan.",
+     "en": "Zero one two, three four five, six seven eight nine.",
+     "bn": "শূন্য এক দুই, তিন চার পাঁচ, ছয় সাত আট নয়।"
+    },
+    {
+     "who": "Zul",
+     "ms": "Maaf, boleh ulang?",
+     "en": "Sorry, can you repeat that?",
+     "bn": "দুঃখিত, আবার বলবে?"
+    },
+    {
+     "who": "Aina",
+     "ms": "Boleh. Kosong satu dua, tiga empat lima, enam tujuh lapan sembilan.",
+     "en": "Sure. Zero one two, three four five, six seven eight nine.",
+     "bn": "অবশ্যই। শূন্য এক দুই, তিন চার পাঁচ, ছয় সাত আট নয়।"
+    },
+    {
+     "who": "Zul",
+     "ms": "Okey, terima kasih!",
+     "en": "Okay, thank you!",
+     "bn": "ঠিক আছে, ধন্যবাদ!"
+    }
+   ],
+   "lesson": "b05-l3",
+   "level": 1,
+   "position": 6
+  },
+  {
+   "id": "c07",
+   "title": "My family photo",
+   "setting": "Siti shows a picture to Mei",
+   "formal": false,
+   "category": "family",
+   "lines": [
+    {
+     "who": "Mei",
+     "ms": "Siapa ini?",
+     "en": "Who is this?",
+     "bn": "এ কে?"
+    },
+    {
+     "who": "Siti",
+     "ms": "Ini abang saya, Amir.",
+     "en": "This is my older brother, Amir.",
+     "bn": "এটা আমার বড় ভাই, আমির।"
+    },
+    {
+     "who": "Mei",
+     "ms": "Dan yang ini?",
+     "en": "And this one?",
+     "bn": "আর এ?"
+    },
+    {
+     "who": "Siti",
+     "ms": "Itu adik saya. Umurnya lima tahun.",
+     "en": "That is my younger sister. She is five years old.",
+     "bn": "ও আমার ছোট বোন। ওর বয়স পাঁচ বছর।"
+    },
+    {
+     "who": "Mei",
+     "ms": "Comelnya! Ada berapa orang dalam keluarga awak?",
+     "en": "So cute! How many people are in your family?",
+     "bn": "কী মিষ্টি! তোমাদের পরিবারে কতজন?"
+    },
+    {
+     "who": "Siti",
+     "ms": "Lima orang.",
+     "en": "Five people.",
+     "bn": "পাঁচজন।"
+    }
+   ],
+   "lesson": "b08-l1",
+   "level": 1,
+   "position": 7
+  },
+  {
+   "id": "c08",
+   "title": "Have you eaten?",
+   "setting": "Two friends meet at noon",
+   "formal": false,
+   "category": "food",
+   "lines": [
+    {
+     "who": "Ravi",
+     "ms": "Hai Amir! Dah makan?",
+     "en": "Hi Amir! Have you eaten?",
+     "bn": "হাই আমির! খেয়েছ?"
+    },
+    {
+     "who": "Amir",
+     "ms": "Belum. Saya lapar!",
+     "en": "Not yet. I am hungry!",
+     "bn": "এখনও না। আমার ক্ষুধা লেগেছে!"
+    },
+    {
+     "who": "Ravi",
+     "ms": "Jom makan nasi lemak.",
+     "en": "Let's eat nasi lemak.",
+     "bn": "চলো নাসি লেমাক খাই।"
+    },
+    {
+     "who": "Amir",
+     "ms": "Jom! Di mana?",
+     "en": "Let's go! Where?",
+     "bn": "চলো! কোথায়?"
+    },
+    {
+     "who": "Ravi",
+     "ms": "Di kedai Pak Ali. Sedap!",
+     "en": "At Pak Ali's shop. It is delicious!",
+     "bn": "পাক আলির দোকানে। খুব মজা!"
+    }
+   ],
+   "lesson": "b10-l1",
+   "level": 1,
+   "position": 8
+  },
+  {
+   "id": "c09",
+   "title": "Two drinks, please",
+   "setting": "Hana orders at a kopitiam",
+   "formal": false,
+   "category": "food",
+   "lines": [
+    {
+     "who": "Pelayan",
+     "ms": "Nak minum apa?",
+     "en": "What would you like to drink?",
+     "bn": "কী খাবেন?"
+    },
+    {
+     "who": "Hana",
+     "ms": "Teh ais satu, kurang manis.",
+     "en": "One iced tea, less sweet.",
+     "bn": "একটা বরফ চা, মিষ্টি কম।"
+    },
+    {
+     "who": "Pelayan",
+     "ms": "Lagi?",
+     "en": "Anything else?",
+     "bn": "আর কিছু?"
+    },
+    {
+     "who": "Hana",
+     "ms": "Kopi panas satu.",
+     "en": "One hot coffee.",
+     "bn": "একটা গরম কফি।"
+    },
+    {
+     "who": "Pelayan",
+     "ms": "Okey. Makan?",
+     "en": "Okay. And to eat?",
+     "bn": "ঠিক আছে। খাবার?"
+    },
+    {
+     "who": "Hana",
+     "ms": "Tak apa, minum saja.",
+     "en": "No thanks, just drinks.",
+     "bn": "লাগবে না, শুধু পানীয়।"
+    }
+   ],
+   "lesson": "b10-l2",
+   "level": 1,
+   "position": 9
+  },
+  {
+   "id": "c10",
+   "title": "Where is the toilet?",
+   "setting": "Rahat asks a guard for help",
+   "formal": true,
+   "category": "grammar",
+   "lines": [
+    {
+     "who": "Rahat",
+     "ms": "Maaf, encik. Tandas di mana?",
+     "en": "Excuse me, sir. Where is the toilet?",
+     "bn": "মাফ করবেন, স্যার। টয়লেট কোথায়?"
+    },
+    {
+     "who": "Pengawal",
+     "ms": "Di sana, sebelah lif.",
+     "en": "Over there, next to the elevator.",
+     "bn": "ওখানে, লিফটের পাশে।"
+    },
+    {
+     "who": "Rahat",
+     "ms": "Tingkat ini?",
+     "en": "On this floor?",
+     "bn": "এই তলায়?"
+    },
+    {
+     "who": "Pengawal",
+     "ms": "Ya, tingkat ini.",
+     "en": "Yes, on this floor.",
+     "bn": "হ্যাঁ, এই তলায়।"
+    },
+    {
+     "who": "Rahat",
+     "ms": "Terima kasih, encik.",
+     "en": "Thank you, sir.",
+     "bn": "ধন্যবাদ, স্যার।"
+    },
+    {
+     "who": "Pengawal",
+     "ms": "Sama-sama.",
+     "en": "You are welcome.",
+     "bn": "স্বাগতম।"
+    }
+   ],
+   "lesson": "b11-l2",
+   "level": 1,
+   "position": 10
+  }
+ ]
+}

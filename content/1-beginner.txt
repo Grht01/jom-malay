@@ -1,0 +1,443 @@
+# Level 1: Beginner. The format is explained in scripts/build_content.py.
+
+@module b01 | Introduction to Bahasa Melayu | Pengenalan Bahasa Melayu
+
+@lesson b01-l1 | Your first Malay words | basics
+intro Bahasa Melayu is the national language of Malaysia. It uses the same letters as English, words are mostly read the way they are written, and verbs never change their form. Start with six words you will use every day.
+note "I" and "you" | Use "saya" for "I" with anyone. "Awak" is a friendly "you" for people your age. With older people or strangers, Malaysians prefer a title such as "encik" (sir) or "puan" (madam).
+w saya | I, me | আমি | Saya suka bahasa Melayu. | I like the Malay language. | আমি মালয় ভাষা পছন্দ করি।
+w awak | you (friendly) | তুমি | Awak mahu kopi? | Do you want coffee? | তুমি কি কফি চাও? | avoid=kamu;anda
+w ya | yes | হ্যাঁ | Ya, saya faham. | Yes, I understand. | হ্যাঁ, আমি বুঝেছি।
+w tidak | no, not | না | Saya tidak lapar. | I am not hungry. | আমার ক্ষুধা নেই।
+w boléh | can, may | পারা | Awak boleh cuba. | You can try. | তুমি চেষ্টা করতে পারো।
+w bahasa | language | ভাষা | Bahasa Melayu mudah. | The Malay language is easy. | মালয় ভাষা সহজ।
+b Saya suka bahasa Melayu. | I like the Malay language. | আমি মালয় ভাষা পছন্দ করি।
+
+@lesson b01-l2 | This, that and there is | basics
+intro Malay has no words for "a" or "the", and everyday sentences leave out "is". "Ini buku" is a full sentence: "This is a book."
+note No "is" needed | English needs "is" in "This is a book." Everyday Malay does not: "Ini buku." Formal writing sometimes uses "ialah" or "adalah", but you can leave them out when you speak.
+w ini | this | এটা | Ini buku saya. | This is my book. | এটা আমার বই।
+w itu | that | ওটা | Itu rumah Aina. | That is Aina's house. | ওটা আইনার বাড়ি।
+w ada | there is, to have | আছে | Saya ada soalan. | I have a question. | আমার একটা প্রশ্ন আছে।
+w orang | person, people | মানুষ | Orang itu baik. | That person is kind. | ওই মানুষটা ভালো।
+w negara | country | দেশ | Malaysia negara yang cantik. | Malaysia is a beautiful country. | মালয়েশিয়া একটা সুন্দর দেশ।
+w belajar | to study, to learn | শেখা | Saya belajar bahasa Melayu. | I am learning Malay. | আমি মালয় ভাষা শিখছি।
+f {Ini} buku saya. | This is my book. | এটা আমার বই। | Ada;Orang;Belajar | “Ini” means “this”. It is used for things close to you. “Itu” (that) is for things further away.
+
+@module b02 | Malay Alphabet and Pronunciation | Abjad dan Sebutan
+
+@lesson b02-l1 | The vowels | basics
+intro Malay has five vowel letters. "A" is "ah", "i" is "ee", "u" is "oo" and "o" is "oh". Only "e" has two sounds: a weak "uh" in "emas", and a clear "eh" in "ekor".
+note Two kinds of "e" | Most words use the weak "uh" sound, as in "emas" (uh-mahs). Some use "eh", as in "ekor" (eh-koh). The spelling is the same, so check the guide next to each new word.
+w api | fire | আগুন | Api itu panas. | The fire is hot. | আগুনটা গরম।
+w ikan | fish | মাছ | Kucing suka ikan. | Cats like fish. | বিড়াল মাছ পছন্দ করে।
+w ular | snake | সাপ | Saya takut ular. | I am afraid of snakes. | আমি সাপ ভয় পাই।
+w emas | gold | সোনা | Cincin ini emas. | This ring is gold. | এই আংটিটা সোনার।
+w ékor | tail | লেজ | Ekor monyet panjang. | A monkey's tail is long. | বানরের লেজ লম্বা।
+w otak | brain | মস্তিষ্ক | Otak kita perlu rehat. | Our brain needs rest. | আমাদের মস্তিষ্কের বিশ্রাম দরকার।
+
+@lesson b02-l2 | Special consonants | basics
+intro Most consonants sound as they do in English. Learn these four: "c" is always "ch", "ng" is the sound in "singer", "ny" is the sound in "canyon", and "sy" is "sh".
+note Hard "g" and soft "c" | "G" is always hard, as in "go". "C" is never "k" or "s": "cawan" starts like "chart".
+w cawan | cup | কাপ | Cawan ini kosong. | This cup is empty. | এই কাপটা খালি।
+w bunga | flower | ফুল | Bunga itu wangi. | That flower smells nice. | ফুলটার সুন্দর গন্ধ।
+w nyamuk | mosquito | মশা | Ada nyamuk di sini. | There are mosquitoes here. | এখানে মশা আছে।
+w syarikat | company | কোম্পানি | Syarikat itu besar. | That company is big. | ওই কোম্পানিটা বড়।
+w gigi | tooth, teeth | দাঁত | Saya gosok gigi. | I brush my teeth. | আমি দাঁত মাজি।
+w jari | finger | আঙুল | Jari saya sakit. | My finger hurts. | আমার আঙুল ব্যথা করছে।
+
+@lesson b02-l3 | How words end | basics
+intro In Kuala Lumpur, the end of a word often changes its sound. A final "a" becomes "uh", so "saya" is "sah-yuh". A final "r" is silent, and a final "k" is cut off short.
+note Two ways to speak | Some Malaysians, especially in Sabah, Sarawak and the far north, say the final "a" as "ah". Both are understood everywhere. This app teaches the style you hear on most Malaysian TV.
+w keréta | car | গাড়ি | Kereta itu baharu. | That car is new. | গাড়িটা নতুন।
+w cerita | story | গল্প | Saya suka cerita ini. | I like this story. | আমার এই গল্পটা ভালো লাগে।
+w besar | big | বড় | Rumah itu besar. | That house is big. | ওই বাড়িটা বড়।
+w budak | child, kid | ছোট ছেলেমেয়ে | Budak itu comel. | That child is cute. | বাচ্চাটা খুব মিষ্টি। | avoid=anak
+w sejuk | cold | ঠান্ডা | Air ini sejuk. | This water is cold. | এই পানিটা ঠান্ডা।
+w kasut | shoes | জুতা | Kasut saya hitam. | My shoes are black. | আমার জুতা কালো।
+
+@module b03 | Basic Greetings | Salam dan Sapaan
+
+@lesson b03-l1 | Greetings through the day | basics
+intro "Selamat" means "safe". Add a time of day and you have a greeting: "selamat pagi" is "good morning".
+note When to use which | Say "selamat pagi" until about noon, "selamat tengah hari" around lunch, "selamat petang" in the afternoon, and "selamat malam" at night. Unlike "good night" in English, "selamat malam" can also greet someone.
+w selamat pagi | good morning | শুভ সকাল | Selamat pagi, cikgu. | Good morning, teacher. | শুভ সকাল, স্যার।
+w selamat tengah hari | good day (around noon) | শুভ দুপুর | Selamat tengah hari, puan. | Good day, madam. | শুভ দুপুর, ম্যাডাম।
+w selamat petang | good afternoon | শুভ বিকাল | Selamat petang, encik. | Good afternoon, sir. | শুভ বিকাল, স্যার।
+w selamat malam | good evening, good night | শুভ সন্ধ্যা, শুভ রাত্রি | Selamat malam, semua. | Good evening, everyone. | সবাইকে শুভ সন্ধ্যা।
+w selamat datang | welcome | স্বাগতম | Selamat datang ke Malaysia! | Welcome to Malaysia! | মালয়েশিয়ায় স্বাগতম!
+w apa khabar | how are you | কেমন আছেন | Apa khabar, Encik Ali? | How are you, Mr. Ali? | কেমন আছেন, আলি সাহেব?
+@talk c01 | Good morning, teacher | Aina meets her teacher before class | formal | basics
+Aina: Selamat pagi, cikgu. | Good morning, teacher. | শুভ সকাল, স্যার।
+Cikgu: Selamat pagi, Aina. Apa khabar? | Good morning, Aina. How are you? | শুভ সকাল, আইনা। কেমন আছ?
+Aina: Khabar baik, cikgu. Cikgu apa khabar? | I am fine, teacher. How are you? | ভালো আছি, স্যার। আপনি কেমন আছেন?
+Cikgu: Baik, terima kasih. Sila duduk. | Fine, thank you. Please sit down. | ভালো, ধন্যবাদ। বসো।
+Aina: Terima kasih, cikgu. | Thank you, teacher. | ধন্যবাদ, স্যার।
+
+@lesson b03-l2 | Meeting and leaving | basics
+intro Malay has two ways to say goodbye, and it depends on who is leaving. This lesson also gives you the friendly words people use in between.
+note Two goodbyes | If you are staying, say "selamat jalan" (safe journey) to the person who leaves. If you are leaving, say "selamat tinggal" to the person who stays. With friends, "jumpa lagi" works for both.
+w hélo | hello | হ্যালো | Helo, nama saya Rahat. | Hello, my name is Rahat. | হ্যালো, আমার নাম রাহাত।
+w khabar baik | I am fine | ভালো আছি | Khabar baik, terima kasih. | I am fine, thank you. | ভালো আছি, ধন্যবাদ।
+w selamat jalan | goodbye (to someone leaving) | ভালোভাবে যাবেন | Selamat jalan, kawan! | Goodbye, my friend! | ভালোভাবে যেও, বন্ধু! | avoid=selamat tinggal;jumpa lagi
+w selamat tinggal | goodbye (to someone staying) | বিদায় | Selamat tinggal, mak. | Goodbye, Mom. | বিদায়, মা। | avoid=selamat jalan;jumpa lagi
+w jumpa lagi | see you again | আবার দেখা হবে | Jumpa lagi esok. | See you again tomorrow. | কাল আবার দেখা হবে।
+w kawan | friend | বন্ধু | Aina kawan saya. | Aina is my friend. | আইনা আমার বন্ধু।
+f Khabar {baik}, terima kasih. | I am fine, thank you. | ভালো আছি, ধন্যবাদ। | kawan;jalan;lagi | “Khabar baik” literally means “good news”. It is the usual answer to “Apa khabar?”.
+@talk c02 | See you tomorrow | Two friends say goodbye after class | informal | basics
+Ali: Hai Siti! Nak balik? | Hi Siti! Are you going home? | হাই সিতি! বাড়ি যাচ্ছ?
+Siti: Ya, saya nak balik sekarang. | Yes, I am going home now. | হ্যাঁ, এখন বাড়ি যাচ্ছি।
+Ali: Okey. Jumpa lagi esok! | Okay. See you again tomorrow! | ঠিক আছে। কাল আবার দেখা হবে!
+Siti: Jumpa esok. Hati-hati! | See you tomorrow. Take care! | কাল দেখা হবে। সাবধানে যেও!
+
+@lesson b03-l3 | Please, thank you and sorry | expressions
+intro Polite words open doors in Malaysia. These six will help you in shops, offices and homes.
+note Three kinds of "please" | "Tolong" asks for help: "Tolong saya." "Sila" invites someone to do something: "Sila masuk." When you order food, a polite voice and "terima kasih" are enough.
+w terima kasih | thank you | ধন্যবাদ | Terima kasih, kawan. | Thank you, my friend. | ধন্যবাদ, বন্ধু।
+w sama-sama | you are welcome | আপনাকেও ধন্যবাদ | Sama-sama, encik. | You are welcome, sir. | আপনাকেও ধন্যবাদ, স্যার।
+w maaf | sorry | দুঃখিত | Maaf, saya lewat. | Sorry, I am late. | দুঃখিত, আমার দেরি হয়ে গেছে।
+w tolong | please (asking for help) | অনুগ্রহ করে (সাহায্য চেয়ে) | Tolong tutup pintu. | Please close the door. | দরজাটা একটু বন্ধ করে দিন। | avoid=sila
+w sila | please (inviting) | দয়া করে (আমন্ত্রণ জানিয়ে) | Sila masuk. | Please come in. | দয়া করে ভেতরে আসুন। | avoid=tolong
+w tak apa | never mind, it is okay | সমস্যা নেই | Tak apa, saya faham. | It is okay, I understand. | সমস্যা নেই, আমি বুঝেছি।
+f {Maaf}, saya lewat. | Sorry, I am late. | দুঃখিত, আমার দেরি হয়ে গেছে। | Sila;Sama-sama;Selamat | “Maaf” means “sorry”. You can also say “minta maaf”, which means “I ask for forgiveness”.
+@talk c03 | Sorry I am late | Rahat arrives late to meet Mei | informal | expressions
+Rahat: Maaf, Mei. Saya lewat. | Sorry, Mei. I am late. | দুঃখিত, মেই। আমার দেরি হয়ে গেছে।
+Mei: Tak apa. Jalan sesak? | It is okay. Was there traffic? | সমস্যা নেই। রাস্তায় জ্যাম ছিল?
+Rahat: Ya, sangat sesak. | Yes, a lot of traffic. | হ্যাঁ, অনেক জ্যাম।
+Mei: Ini kopi awak. | Here is your coffee. | এই নাও তোমার কফি।
+Rahat: Wah, terima kasih! | Wow, thank you! | বাহ, ধন্যবাদ!
+Mei: Sama-sama. | You are welcome. | তোমাকেও ধন্যবাদ।
+
+@module b04 | Introducing Yourself | Memperkenalkan Diri
+
+@lesson b04-l1 | My name is | conversation
+intro To say "my", put the word after the thing: "nama saya" is "name my", which means "my name". The same order works for everything you own.
+note The owner comes second | "Nama saya" (my name), "buku awak" (your book), "rumah Ali" (Ali's house). Malay does not need an extra word like "of" or "'s".
+w nama | name | নাম | Nama saya Rahat. | My name is Rahat. | আমার নাম রাহাত।
+w dari | from | থেকে | Saya dari Bangladesh. | I am from Bangladesh. | আমি বাংলাদেশ থেকে এসেছি।
+w tinggal | to live, to stay | থাকা | Saya tinggal di Dhaka. | I live in Dhaka. | আমি ঢাকায় থাকি।
+w umur | age | বয়স | Umur saya dua puluh tahun. | I am twenty years old. | আমার বয়স বিশ বছর।
+w gembira | happy | খুশি | Saya gembira jumpa awak. | I am happy to meet you. | তোমার সাথে দেখা হয়ে আমি খুশি। | avoid=seronok
+w jumpa | to meet | দেখা করা | Kami jumpa di kafe. | We met at a café. | আমরা ক্যাফেতে দেখা করেছি।
+f {Nama} saya Rahat. | My name is Rahat. | আমার নাম রাহাত। | Makan;Minum;Pergi | “Nama” means “name”, and “nama saya” means “my name”. Everyday Malay does not need a separate word for “is” here.
+@talk c04 | Nice to meet you | Two students meet for the first time | informal | conversation
+Hana: Hai, nama saya Hana. Nama awak apa? | Hi, my name is Hana. What is your name? | হাই, আমার নাম হানা। তোমার নাম কী?
+Rahat: Nama saya Rahat. | My name is Rahat. | আমার নাম রাহাত।
+Hana: Awak dari mana? | Where are you from? | তুমি কোথা থেকে এসেছ?
+Rahat: Saya dari Bangladesh. Awak? | I am from Bangladesh. And you? | আমি বাংলাদেশ থেকে। তুমি?
+Hana: Saya dari Melaka. Gembira jumpa awak! | I am from Melaka. Happy to meet you! | আমি মেলাকা থেকে। তোমার সাথে দেখা হয়ে ভালো লাগল!
+Rahat: Saya juga! | Me too! | আমারও!
+
+@lesson b04-l2 | What do you do? | conversation
+intro Now say what you do. Put the job straight after "saya": "Saya pelajar" means "I am a student."
+note Cikgu or guru? | "Guru" is the word for the job. "Cikgu" is what you call a teacher when you speak to them, and people use it for the job in everyday speech too.
+w pelajar | student | ছাত্র | Saya pelajar universiti. | I am a university student. | আমি বিশ্ববিদ্যালয়ের ছাত্র।
+w cikgu | teacher | শিক্ষক | Ibu saya seorang cikgu. | My mother is a teacher. | আমার মা একজন শিক্ষক।
+w kerja | work, job | কাজ | Saya suka kerja saya. | I like my job. | আমি আমার কাজ পছন্দ করি।
+w doktor | doctor | ডাক্তার | Kakak saya doktor. | My older sister is a doctor. | আমার বড় বোন ডাক্তার।
+w universiti | university | বিশ্ববিদ্যালয় | Universiti saya di Dhaka. | My university is in Dhaka. | আমার বিশ্ববিদ্যালয় ঢাকায়।
+w bujang | single, unmarried | অবিবাহিত | Abang saya masih bujang. | My older brother is still single. | আমার বড় ভাই এখনও অবিবাহিত।
+b Saya pelajar universiti. | I am a university student. | আমি বিশ্ববিদ্যালয়ের ছাত্র।
+@talk c05 | At the welcome party | Farid talks to a new colleague | formal | conversation
+Farid: Selamat petang. Saya Farid, jurutera. | Good afternoon. I am Farid, an engineer. | শুভ বিকাল। আমি ফরিদ, ইঞ্জিনিয়ার।
+Nurul: Selamat petang, Encik Farid. Saya Nurul. | Good afternoon, Mr. Farid. I am Nurul. | শুভ বিকাল, ফরিদ সাহেব। আমি নুরুল।
+Farid: Puan Nurul kerja di mana? | Where do you work, Madam Nurul? | আপনি কোথায় কাজ করেন?
+Nurul: Saya cikgu di Ipoh. | I am a teacher in Ipoh. | আমি ইপোতে শিক্ষকতা করি।
+Farid: Gembira jumpa puan. | I am happy to meet you, madam. | আপনার সাথে দেখা হয়ে ভালো লাগল।
+
+@module b05 | Numbers 1 to 100 | Nombor 1 hingga 100
+
+@lesson b05-l1 | One to ten | numbers
+intro Ten words build every number up to one hundred. Say them aloud until they feel easy.
+note Counting people and things | Malay often puts a counting word between the number and the thing. Use "orang" for people: "dua orang pelajar" (two students). You will learn more of these later.
+w satu | one | এক | Saya ada satu soalan. | I have one question. | আমার একটা প্রশ্ন আছে।
+w dua | two | দুই | Dua kopi, terima kasih. | Two coffees, thank you. | দুটো কফি, ধন্যবাদ।
+w tiga | three | তিন | Ali ada tiga kucing. | Ali has three cats. | আলির তিনটা বিড়াল আছে।
+w empat | four | চার | Meja ini ada empat kaki. | This table has four legs. | এই টেবিলের চারটা পা।
+w lima | five | পাঁচ | Saya tunggu lima minit. | I waited five minutes. | আমি পাঁচ মিনিট অপেক্ষা করেছি।
+w enam | six | ছয় | Kelas mula pukul enam. | The class starts at six o'clock. | ক্লাস ছয়টায় শুরু হয়।
+w tujuh | seven | সাত | Seminggu ada tujuh hari. | A week has seven days. | এক সপ্তাহে সাত দিন।
+w lapan | eight | আট | Saya bangun pukul lapan. | I wake up at eight o'clock. | আমি আটটায় ঘুম থেকে উঠি।
+w sembilan | nine | নয় | Kedai buka pukul sembilan. | The shop opens at nine o'clock. | দোকান নয়টায় খোলে।
+w sepuluh | ten | দশ | Ini sepuluh ringgit. | This is ten ringgit. | এটা দশ রিঙ্গিত।
+f Saya ada {satu} soalan. | I have one question. | আমার একটা প্রশ্ন আছে। | dua;lima;tujuh | “Satu” means “one”.
+
+@lesson b05-l2 | Eleven to nineteen | numbers
+intro For the teens, put "belas" after the number: "dua belas" is twelve. Eleven is special: it is "sebelas", not "satu belas".
+note The short "se" | "Se" is a short form of "satu". You see it in "sepuluh" (ten), "sebelas" (eleven) and "seratus" (one hundred).
+w sebelas | eleven | এগারো | Ada sebelas pemain. | There are eleven players. | এগারোজন খেলোয়াড় আছে।
+w dua belas | twelve | বারো | Setahun ada dua belas bulan. | A year has twelve months. | এক বছরে বারো মাস।
+w lima belas | fifteen | পনেরো | Tunggu lima belas minit. | Wait fifteen minutes. | পনেরো মিনিট অপেক্ষা করুন।
+w enam belas | sixteen | ষোলো | Adik saya enam belas tahun. | My younger brother is sixteen. | আমার ছোট ভাইয়ের বয়স ষোলো।
+w lapan belas | eighteen | আঠারো | Hana berumur lapan belas tahun. | Hana is eighteen years old. | হানার বয়স আঠারো বছর।
+w nombor | number | নম্বর | Nombor telefon saya baharu. | My phone number is new. | আমার ফোন নম্বরটা নতুন।
+s Tiga belas, empat belas, tujuh belas, sembilan belas. | Thirteen, fourteen, seventeen, nineteen. | তেরো, চৌদ্দ, সতেরো, উনিশ।
+f Setahun ada dua {belas} bulan. | A year has twelve months. | এক বছরে বারো মাস। | puluh;ratus;satu | “Belas” makes the numbers 11 to 19. “Dua belas” is 12, but “dua puluh” is 20.
+
+@lesson b05-l3 | Twenty to one hundred | numbers
+intro For the tens, use "puluh": "dua puluh" is twenty. Then add the small number: "dua puluh satu" is twenty-one.
+note Build any number | 47 is "empat puluh tujuh". 99 is "sembilan puluh sembilan". 100 is "seratus".
+w dua puluh | twenty | বিশ | Tiket ini dua puluh ringgit. | This ticket is twenty ringgit. | এই টিকিটের দাম বিশ রিঙ্গিত।
+w tiga puluh | thirty | ত্রিশ | Bulan Jun ada tiga puluh hari. | June has thirty days. | জুন মাসে ত্রিশ দিন।
+w lima puluh | fifty | পঞ্চাশ | Bas itu ada lima puluh tempat duduk. | That bus has fifty seats. | ওই বাসে পঞ্চাশটা সিট আছে।
+w tujuh puluh lima | seventy-five | পঁচাত্তর | Datuk berumur tujuh puluh lima tahun. | Grandfather is seventy-five years old. | দাদুর বয়স পঁচাত্তর বছর।
+w seratus | one hundred | একশো | Harganya seratus ringgit. | The price is one hundred ringgit. | দাম একশো রিঙ্গিত।
+w berapa | how many, how much | কত | Berapa umur awak? | How old are you? | তোমার বয়স কত?
+s Empat puluh tujuh, lapan puluh dua, sembilan puluh sembilan. | Forty-seven, eighty-two, ninety-nine. | সাতচল্লিশ, বিরাশি, নিরানব্বই।
+f Tiket ini dua {puluh} ringgit. | This ticket is twenty ringgit. | এই টিকিটের দাম বিশ রিঙ্গিত। | belas;ratus;tiga | “Puluh” makes the tens. “Dua puluh” is 20, and “dua belas” is 12.
+@talk c06 | What is your number? | Zul asks for a phone number | informal | numbers
+Zul: Aina, berapa nombor telefon awak? | Aina, what is your phone number? | আইনা, তোমার ফোন নম্বর কত?
+Aina: Kosong satu dua, tiga empat lima, enam tujuh lapan sembilan. | Zero one two, three four five, six seven eight nine. | শূন্য এক দুই, তিন চার পাঁচ, ছয় সাত আট নয়।
+Zul: Maaf, boleh ulang? | Sorry, can you repeat that? | দুঃখিত, আবার বলবে?
+Aina: Boleh. Kosong satu dua, tiga empat lima, enam tujuh lapan sembilan. | Sure. Zero one two, three four five, six seven eight nine. | অবশ্যই। শূন্য এক দুই, তিন চার পাঁচ, ছয় সাত আট নয়।
+Zul: Okey, terima kasih! | Okay, thank you! | ঠিক আছে, ধন্যবাদ!
+
+@module b06 | Days and Months | Hari dan Bulan
+
+@lesson b06-l1 | Days of the week | numbers
+intro Put "hari" (day) before the name: "hari Isnin" is Monday. In most of Malaysia the weekend is Saturday and Sunday.
+note Names from Arabic | The names of most days came into Malay from Arabic, so "Khamis", "Jumaat" and "Sabtu" may sound familiar. "Ahad" comes from the Arabic word for "one".
+w hari | day | দিন | Hari ini panas. | Today is hot. | আজ গরম।
+w Isnîn | Monday | সোমবার | Kelas mula hari Isnin. | The class starts on Monday. | ক্লাস সোমবার শুরু হবে।
+w Selasa | Tuesday | মঙ্গলবার | Saya kerja hari Selasa. | I work on Tuesday. | আমি মঙ্গলবার কাজ করি।
+w Rabu | Wednesday | বুধবার | Jumpa lagi hari Rabu. | See you again on Wednesday. | বুধবার আবার দেখা হবে।
+w Khamîs | Thursday | বৃহস্পতিবার | Mesyuarat pada hari Khamis. | The meeting is on Thursday. | মিটিং বৃহস্পতিবার।
+w Jumaat | Friday | শুক্রবার | Ayah pergi ke masjid pada hari Jumaat. | Father goes to the mosque on Friday. | বাবা শুক্রবার মসজিদে যান।
+w Sabtu | Saturday | শনিবার | Kedai tutup hari Sabtu. | The shop is closed on Saturday. | দোকান শনিবার বন্ধ।
+w Ahad | Sunday | রবিবার | Kami berehat hari Ahad. | We rest on Sunday. | আমরা রবিবার বিশ্রাম নিই।
+f Kelas mula hari {Isnin}. | The class starts on Monday. | ক্লাস সোমবার শুরু হবে। | Ahad;Sabtu;Rabu | “Isnin” is Monday, the first working day in most of Malaysia.
+
+@lesson b06-l2 | Months of the year | numbers
+intro The months look a lot like English. Put "bulan" before the name: "bulan Mei" is the month of May.
+note Writing a date | The day comes first, then the month and the year: "31 Ogos 1957". Malaysia celebrates its independence on that date every year.
+w bulan | month, moon | মাস | Bulan depan saya cuti. | Next month I am on leave. | আগামী মাসে আমার ছুটি।
+w tahun | year | বছর | Selamat tahun baharu! | Happy new year! | শুভ নববর্ষ!
+w Januari | January | জানুয়ারি | Sekolah mula pada bulan Januari. | School starts in January. | স্কুল জানুয়ারি মাসে শুরু হয়।
+w Mac | March | মার্চ | Hari jadi saya pada bulan Mac. | My birthday is in March. | আমার জন্মদিন মার্চ মাসে।
+w Jûn | June | জুন | Peperiksaan pada bulan Jun. | The exam is in June. | পরীক্ষা জুন মাসে।
+w Julai | July | জুলাই | Kami pindah pada bulan Julai. | We moved in July. | আমরা জুলাই মাসে বাসা বদলেছি।
+w Ogos | August | আগস্ট | Hari Merdeka pada bulan Ogos. | Independence Day is in August. | স্বাধীনতা দিবস আগস্ট মাসে।
+w Disémber | December | ডিসেম্বর | Hujan lebat pada bulan Disember. | It rains heavily in December. | ডিসেম্বরে ভারী বৃষ্টি হয়।
+s Februari, April, Mei, September, Oktober, November. | February, April, May, September, October, November. | ফেব্রুয়ারি, এপ্রিল, মে, সেপ্টেম্বর, অক্টোবর, নভেম্বর।
+f Selamat {tahun} baharu! | Happy new year! | শুভ নববর্ষ! | hari;bulan;Januari | “Tahun” means “year”. “Tahun baharu” is “new year”. In everyday speech you will also hear “tahun baru”.
+
+@module b07 | Colors | Warna
+
+@lesson b07-l1 | Basic colors | basics
+intro Colors come after the thing they describe: "baju merah" is "a red shirt". The word order is always thing first, then description.
+note Describing words come second | English says "red shirt". Malay says "baju merah" (shirt red). This is true for all describing words: "rumah besar" (big house), "kopi panas" (hot coffee).
+w warna | color | রং | Warna ini cantik. | This color is beautiful. | এই রংটা সুন্দর।
+w mérah | red | লাল | Baju merah itu mahal. | That red shirt is expensive. | ওই লাল জামাটা দামি।
+w biru | blue | নীল | Langit warna biru. | The sky is blue. | আকাশ নীল।
+w kuning | yellow | হলুদ | Pisang ini kuning. | This banana is yellow. | এই কলাটা হলুদ।
+w hijau | green | সবুজ | Saya suka teh hijau. | I like green tea. | আমি সবুজ চা পছন্দ করি।
+w putih | white | সাদা | Kucing putih itu comel. | That white cat is cute. | ওই সাদা বিড়ালটা খুব মিষ্টি।
+w hitam | black | কালো | Saya minum kopi hitam. | I drink black coffee. | আমি কালো কফি খাই।
+b Saya suka baju merah. | I like the red shirt. | আমার লাল জামাটা পছন্দ।
+f Saya minum kopi {hitam}. | I drink black coffee. | আমি কালো কফি খাই। | putih;merah;biru | “Hitam” means “black”. It comes after “kopi” because describing words follow the thing in Malay.
+
+@lesson b07-l2 | More colors and shades | basics
+intro Learn a few more colors, then make them lighter or darker with "muda" (young) and "tua" (old).
+note Young and old colors | "Biru muda" is light blue, and "biru tua" is dark blue. Literally they are "young blue" and "old blue".
+w orén | orange (color) | কমলা রং | Beg oren itu saya punya. | That orange bag is mine. | ওই কমলা ব্যাগটা আমার।
+w ungu | purple | বেগুনি | Bunga ungu itu cantik. | That purple flower is beautiful. | ওই বেগুনি ফুলটা সুন্দর।
+w kelabu | gray | ধূসর | Langit kelabu hari ini. | The sky is gray today. | আজ আকাশ ধূসর।
+w coklat | brown, chocolate | বাদামি | Kasut coklat ini selesa. | These brown shoes are comfortable. | এই বাদামি জুতাটা আরামদায়ক।
+w muda | young, light (color) | হালকা, তরুণ | Saya pilih warna biru muda. | I choose light blue. | আমি হালকা নীল রং বেছে নিচ্ছি।
+w tua | old, dark (color) | গাঢ়, বৃদ্ধ | Keretanya warna hijau tua. | His car is dark green. | তার গাড়িটা গাঢ় সবুজ।
+f Saya pilih warna biru {muda}. | I choose light blue. | আমি হালকা নীল রং বেছে নিচ্ছি। | tua;ungu;coklat | “Muda” makes a color lighter. “Biru tua” would be dark blue.
+
+@module b08 | Family Members | Ahli Keluarga
+
+@lesson b08-l1 | My close family | family
+intro Age matters more than gender in Malay family words. You need to know who is older: "abang" is an older brother, and "adik" is any younger brother or sister.
+note Adik covers both | "Adik lelaki" is a younger brother and "adik perempuan" is a younger sister. People often just say "adik".
+w keluarga | family | পরিবার | Keluarga saya besar. | My family is big. | আমার পরিবার বড়।
+w ibu | mother | মা | Ibu saya pandai memasak. | My mother is good at cooking. | আমার মা ভালো রান্না করেন।
+w ayah | father | বাবা | Ayah saya suka memancing. | My father likes fishing. | আমার বাবা মাছ ধরতে ভালোবাসেন।
+w abang | older brother | বড় ভাই | Abang saya tinggi. | My older brother is tall. | আমার বড় ভাই লম্বা।
+w kakak | older sister | বড় বোন | Kakak saya belajar di Ipoh. | My older sister studies in Ipoh. | আমার বড় বোন ইপোতে পড়ে।
+w adik | younger brother or sister | ছোট ভাই বা বোন | Adik saya suka kartun. | My younger brother likes cartoons. | আমার ছোট ভাই কার্টুন পছন্দ করে।
+f {Kakak} saya belajar di Ipoh. | My older sister studies in Ipoh. | আমার বড় বোন ইপোতে পড়ে। | Abang;Ayah;Adik | “Kakak” is an older sister. “Abang” is an older brother, and “adik” is anyone younger.
+@talk c07 | My family photo | Siti shows a picture to Mei | informal | family
+Mei: Siapa ini? | Who is this? | এ কে?
+Siti: Ini abang saya, Amir. | This is my older brother, Amir. | এটা আমার বড় ভাই, আমির।
+Mei: Dan yang ini? | And this one? | আর এ?
+Siti: Itu adik saya. Umurnya lima tahun. | That is my younger sister. She is five years old. | ও আমার ছোট বোন। ওর বয়স পাঁচ বছর।
+Mei: Comelnya! Ada berapa orang dalam keluarga awak? | So cute! How many people are in your family? | কী মিষ্টি! তোমাদের পরিবারে কতজন?
+Siti: Lima orang. | Five people. | পাঁচজন।
+
+@lesson b08-l2 | The wider family | family
+intro Malaysians also use family words for people who are not relatives. You can call a friendly shop owner "mak cik" (auntie) or "pak cik" (uncle).
+note Polite names for strangers | "Pak cik" and "mak cik" suit people about your parents' age. Use "abang" or "kakak" for people a little older than you.
+w datuk | grandfather | দাদা, নানা | Datuk suka minum teh. | Grandfather likes to drink tea. | দাদু চা খেতে ভালোবাসেন।
+w nénék | grandmother | দাদি, নানি | Nenek tinggal di kampung. | Grandmother lives in the village. | নানি গ্রামে থাকেন।
+w anak | child (son or daughter) | সন্তান | Dia ada dua orang anak. | She has two children. | তার দুটি সন্তান আছে। | avoid=budak
+w suami | husband | স্বামী | Suami Aina seorang doktor. | Aina's husband is a doctor. | আইনার স্বামী একজন ডাক্তার।
+w isteri | wife | স্ত্রী | Isteri saya dari Johor. | My wife is from Johor. | আমার স্ত্রী জোহর থেকে।
+w pak cik | uncle | চাচা, মামা | Pak cik saya ada kedai. | My uncle has a shop. | আমার চাচার একটা দোকান আছে।
+w mak cik | aunt | খালা, ফুফু | Mak cik saya baik hati. | My aunt is kind. | আমার খালা খুব দয়ালু।
+b Nenek tinggal di kampung. | Grandmother lives in the village. | নানি গ্রামে থাকেন। | Di kampung nenek tinggal
+f {Suami} Aina seorang doktor. | Aina's husband is a doctor. | আইনার স্বামী একজন ডাক্তার। | Isteri;Datuk;Anak | “Suami” is a husband, and “isteri” is a wife.
+
+@module b09 | Common Objects | Benda Biasa
+
+@lesson b09-l1 | Things in your bag | basics
+intro Look in your bag. These are the things most people carry.
+note One thing, many things | Malay does not add "-s". "Buku" can be one book or many. To show there are many, repeat the word ("buku-buku") or use a number ("tiga buah buku").
+w buku | book | বই | Buku ini menarik. | This book is interesting. | এই বইটা মজার।
+w pén | pen | কলম | Boleh pinjam pen? | May I borrow a pen? | একটা কলম ধার দেবেন?
+w bég | bag | ব্যাগ | Beg saya berat. | My bag is heavy. | আমার ব্যাগটা ভারী।
+w télefon | phone | ফোন | Telefon saya rosak. | My phone is broken. | আমার ফোনটা নষ্ট।
+w kunci | key | চাবি | Kunci kereta di atas meja. | The car key is on the table. | গাড়ির চাবি টেবিলের উপর।
+w duit | money | টাকা | Saya tidak ada duit kecil. | I do not have small change. | আমার কাছে খুচরা টাকা নেই। | avoid=wang
+w payung | umbrella | ছাতা | Bawa payung, nanti hujan. | Bring an umbrella, it will rain later. | ছাতা নাও, পরে বৃষ্টি হবে।
+f Boleh pinjam {pen}? | May I borrow a pen? | একটা কলম ধার দেবেন? | beg;payung;kunci | “Pen” is the same word as in English, and the “e” is a clear “eh”.
+
+@lesson b09-l2 | Things at home | basics
+intro Name the things around you at home. Put "di" before a place to say where something is.
+note In, on and under | "Di dalam" is "inside", "di atas" is "on top of" and "di bawah" is "under": "di bawah kerusi" (under the chair).
+w rumah | house, home | বাড়ি | Rumah saya kecil. | My house is small. | আমার বাড়িটা ছোট।
+w méja | table | টেবিল | Meja ini baharu. | This table is new. | এই টেবিলটা নতুন।
+w kerusi | chair | চেয়ার | Kucing tidur di bawah kerusi. | The cat sleeps under the chair. | বিড়ালটা চেয়ারের নিচে ঘুমায়।
+w pintu | door | দরজা | Pintu itu terbuka. | That door is open. | দরজাটা খোলা।
+w tingkap | window | জানালা | Tolong buka tingkap. | Please open the window. | জানালাটা একটু খুলে দিন।
+w bilik | room | ঘর | Bilik saya kemas. | My room is tidy. | আমার ঘরটা গোছানো।
+w lampu | lamp, light | বাতি | Tolong tutup lampu. | Please turn off the light. | বাতিটা একটু বন্ধ করে দিন।
+b Kucing tidur di bawah kerusi. | The cat sleeps under the chair. | বিড়ালটা চেয়ারের নিচে ঘুমায়। | Di bawah kerusi kucing tidur
+f Tolong buka {tingkap}. | Please open the window. | জানালাটা একটু খুলে দিন। | lampu;meja;kerusi | “Tingkap” means “window”. You may also see “jendela” in books.
+
+@module b10 | Food and Drinks | Makanan dan Minuman
+
+@lesson b10-l1 | Eating and drinking | food
+intro Food is a favorite topic in Malaysia. People often greet each other with "Dah makan?", which means "Have you eaten?"
+note "Dah makan?" | This is a friendly greeting, not always an invitation. You can answer "Dah" (I have) or "Belum" (not yet).
+w makan | to eat | খাওয়া | Saya mahu makan. | I want to eat. | আমি খেতে চাই।
+w minum | to drink | পান করা | Ali minum susu. | Ali drinks milk. | আলি দুধ খায়।
+w nasi | rice (cooked) | ভাত | Saya makan nasi. | I eat rice. | আমি ভাত খাই।
+w air | water | পানি | Saya minum air. | I drink water. | আমি পানি খাই।
+w ayam | chicken | মুরগি | Aina suka ayam goreng. | Aina likes fried chicken. | আইনা ভাজা মুরগি পছন্দ করে।
+w sayur | vegetable | সবজি | Sayur ini segar. | This vegetable is fresh. | এই সবজিটা টাটকা।
+w lapar | hungry | ক্ষুধার্ত | Saya lapar sekarang. | I am hungry now. | আমার এখন ক্ষুধা লেগেছে।
+b Saya makan nasi. | I eat rice. | আমি ভাত খাই।
+b Aina suka ayam goreng. | Aina likes fried chicken. | আইনা ভাজা মুরগি পছন্দ করে।
+@talk c08 | Have you eaten? | Two friends meet at noon | informal | food
+Ravi: Hai Amir! Dah makan? | Hi Amir! Have you eaten? | হাই আমির! খেয়েছ?
+Amir: Belum. Saya lapar! | Not yet. I am hungry! | এখনও না। আমার ক্ষুধা লেগেছে!
+Ravi: Jom makan nasi lemak. | Let's eat nasi lemak. | চলো নাসি লেমাক খাই।
+Amir: Jom! Di mana? | Let's go! Where? | চলো! কোথায়?
+Ravi: Di kedai Pak Ali. Sedap! | At Pak Ali's shop. It is delicious! | পাক আলির দোকানে। খুব মজা!
+
+@lesson b10-l2 | Drinks at the kopitiam | food
+intro A "kopitiam" is an old-style coffee shop. Order a drink here and you will need to say how sweet and how cold.
+note Ais and kosong | Add "ais" for a drink with ice: "teh ais". Say "kurang manis" for less sweet, or "kosong" (empty) for no sugar and no milk.
+w kopi | coffee | কফি | Kopi ini pahit. | This coffee is bitter. | এই কফিটা তেতো।
+w téh | tea | চা | Teh tarik itu sedap. | That pulled tea is delicious. | ওই তেহ তারিকটা মজার।
+w susu | milk | দুধ | Saya mahu teh tanpa susu. | I want tea without milk. | আমি দুধ ছাড়া চা চাই।
+w gula | sugar | চিনি | Kurang gula, ya. | Less sugar, please. | চিনি কম দেবেন।
+w ais | ice | বরফ | Saya nak teh ais. | I want iced tea. | আমি বরফ চা চাই। | say=ah-ees
+w manis | sweet | মিষ্টি | Kek ini manis. | This cake is sweet. | এই কেকটা মিষ্টি।
+w panas | hot | গরম | Hati-hati, kopi panas. | Careful, the coffee is hot. | সাবধান, কফিটা গরম।
+f Saya nak {teh} ais. | I want iced tea. | আমি বরফ চা চাই। | gula;kopi;susu | “Teh ais” is milky tea with ice, a favorite in Malaysia. “Nak” is the everyday form of “hendak” (want).
+@talk c09 | Two drinks, please | Hana orders at a kopitiam | informal | food
+Pelayan: Nak minum apa? | What would you like to drink? | কী খাবেন?
+Hana: Teh ais satu, kurang manis. | One iced tea, less sweet. | একটা বরফ চা, মিষ্টি কম।
+Pelayan: Lagi? | Anything else? | আর কিছু?
+Hana: Kopi panas satu. | One hot coffee. | একটা গরম কফি।
+Pelayan: Okey. Makan? | Okay. And to eat? | ঠিক আছে। খাবার?
+Hana: Tak apa, minum saja. | No thanks, just drinks. | লাগবে না, শুধু পানীয়।
+
+@lesson b10-l3 | How does it taste? | food
+intro Praise the food and people will smile. Learn the words for taste, and the fruit you will find at every market.
+note Sedap! | "Sedap" is the best word for tasty food. Say "Sedapnya!" to mean "How delicious!" The ending "-nya" adds feeling.
+w sedap | delicious | সুস্বাদু | Nasi lemak ini sedap. | This nasi lemak is delicious. | এই নাসি লেমাকটা সুস্বাদু।
+w pedas | spicy | ঝাল | Sambal itu pedas. | That sambal is spicy. | ওই সাম্বালটা ঝাল।
+w masam | sour | টক | Limau ini masam. | This lime is sour. | এই লেবুটা টক।
+w masîn | salty | লবণাক্ত | Sup ini masin. | This soup is salty. | এই স্যুপটা নোনতা।
+w buah | fruit | ফল | Saya makan buah setiap hari. | I eat fruit every day. | আমি প্রতিদিন ফল খাই।
+w pisang | banana | কলা | Pisang goreng masih panas. | The fried bananas are still hot. | ভাজা কলাগুলো এখনও গরম।
+w telur | egg | ডিম | Saya nak telur dan roti. | I want eggs and bread. | আমি ডিম আর রুটি চাই।
+f Sambal itu {pedas}. | That sambal is spicy. | ওই সাম্বালটা ঝাল। | manis;masam;sejuk | “Pedas” means “spicy”. “Panas” also means “hot”, but only for temperature.
+
+@module b11 | Basic Questions | Soalan Asas
+
+@lesson b11-l1 | What, who and which | grammar
+intro Questions are simple in Malay: keep the normal word order and use a question word. In everyday speech the question word can come first or last.
+note Two places for the question | "Apa nama awak?" and "Nama awak apa?" both ask "What is your name?" The second sounds more relaxed.
+w apa | what | কী | Ini apa? | What is this? | এটা কী?
+w siapa | who | কে | Siapa nama awak? | What is your name? | তোমার নাম কী?
+w yang mana | which one | কোনটা | Awak suka yang mana? | Which one do you like? | তোমার কোনটা পছন্দ?
+w dia | he, she | সে | Dia kawan saya. | He is my friend. | সে আমার বন্ধু।
+w mahu | to want | চাওয়া | Dia mahu air sejuk. | She wants cold water. | সে ঠান্ডা পানি চায়। | avoid=nak
+w tahu | to know | জানা | Saya tidak tahu. | I do not know. | আমি জানি না।
+b Siapa nama awak? | What is your name? | তোমার নাম কী? | Nama awak siapa
+f {Siapa} nama awak? | What is your name? | তোমার নাম কী? | Berapa;Di mana;Bila | Malay asks “who is your name”. “Siapa nama awak?” is the standard form, and “Apa nama awak?” is common in everyday speech.
+
+@lesson b11-l2 | Where and when | grammar
+intro Ask about places and times. "Di mana" asks where something is, and "ke mana" asks where someone is going.
+note Di, ke and dari | "Di mana" is "where (at)", "ke mana" is "where to", and "dari mana" is "where from". The small word tells you the direction.
+w di mana | where | কোথায় | Tandas di mana? | Where is the toilet? | টয়লেট কোথায়?
+w ke mana | where to | কোন দিকে | Awak nak ke mana? | Where are you going? | তুমি কোথায় যাচ্ছ? | avoid=di mana
+w bila | when | কখন | Bila awak sampai? | When did you arrive? | তুমি কখন পৌঁছালে?
+w tandas | toilet | টয়লেট | Tandas di sebelah kedai. | The toilet is next to the shop. | টয়লেট দোকানের পাশে।
+w sini | here | এখানে | Saya tinggal di sini. | I live here. | আমি এখানে থাকি।
+w sana | over there | ওখানে | Stesen di sana. | The station is over there. | স্টেশন ওখানে।
+b Tandas di mana? | Where is the toilet? | টয়লেট কোথায়? | Di mana tandas
+f Awak nak {ke} mana? | Where are you going? | তুমি কোথায় যাচ্ছ? | di;dari;itu | “Ke” shows movement to a place. “Di mana” asks where something is, without movement.
+@talk c10 | Where is the toilet? | Rahat asks a guard for help | formal | grammar
+Rahat: Maaf, encik. Tandas di mana? | Excuse me, sir. Where is the toilet? | মাফ করবেন, স্যার। টয়লেট কোথায়?
+Pengawal: Di sana, sebelah lif. | Over there, next to the elevator. | ওখানে, লিফটের পাশে।
+Rahat: Tingkat ini? | On this floor? | এই তলায়?
+Pengawal: Ya, tingkat ini. | Yes, on this floor. | হ্যাঁ, এই তলায়।
+Rahat: Terima kasih, encik. | Thank you, sir. | ধন্যবাদ, স্যার।
+Pengawal: Sama-sama. | You are welcome. | স্বাগতম।
+
+@lesson b11-l3 | Why, how and yes-or-no | grammar
+intro Ask "why" and "how", and learn how to turn any sentence into a yes-or-no question.
+note Yes-or-no questions | Raise your voice at the end: "Awak lapar?" In formal Malay, start with "adakah": "Adakah awak lapar?" People also add "ke" at the end: "Lapar ke?"
+w kenapa | why | কেন | Kenapa awak sedih? | Why are you sad? | তুমি মন খারাপ করে আছ কেন? | avoid=mengapa
+w kerana | because | কারণ | Saya penat kerana kerja. | I am tired because of work. | কাজের কারণে আমি ক্লান্ত। | avoid=sebab
+w bagaimana | how | কীভাবে | Bagaimana hendak ke sana? | How do I get there? | সেখানে কীভাবে যাব? | avoid=macam mana, say=bah-gye-mah-nuh
+w faham | to understand | বোঝা | Saya tidak faham. | I do not understand. | আমি বুঝতে পারছি না।
+w soalan | question | প্রশ্ন | Soalan ini susah. | This question is hard. | এই প্রশ্নটা কঠিন।
+w jawapan | answer | উত্তর | Jawapan awak betul. | Your answer is correct. | তোমার উত্তর সঠিক।
+f {Kenapa} awak sedih? | Why are you sad? | তুমি মন খারাপ করে আছ কেন? | Siapa;Bila;Berapa | “Kenapa” asks why. In formal writing you will see “mengapa” with the same meaning.
+
+@module b12 | Basic Sentence Formation | Pembentukan Ayat Asas
+
+@lesson b12-l1 | Who does what | grammar
+intro The basic order is the same as in English: who, then the action, then the thing. "Saya baca buku" is "I read a book." The verb never changes, whoever does it.
+note One form for everyone | "Saya baca", "dia baca", "mereka baca": the verb stays the same. Formal Malay adds a prefix, as in "membaca", and you will meet that later.
+w kami | we (not you) | আমরা (তোমাকে বাদে) | Kami tinggal di Ipoh. | We live in Ipoh. | আমরা ইপোতে থাকি। | avoid=kita
+w kita | we (including you) | আমরা (তোমাকে নিয়ে) | Kita makan di sini. | We are eating here. | আমরা এখানে খাচ্ছি। | avoid=kami
+w meréka | they | তারা | Mereka suka bola sepak. | They like football. | তারা ফুটবল পছন্দ করে।
+w baca | to read | পড়া | Saya baca buku. | I read a book. | আমি বই পড়ি।
+w tulis | to write | লেখা | Dia tulis surat. | She writes a letter. | সে চিঠি লেখে।
+w dengar | to listen, to hear | শোনা | Kami dengar muzik. | We listen to music. | আমরা গান শুনি।
+b Mereka suka bola sepak. | They like football. | তারা ফুটবল পছন্দ করে।
+b Saya baca buku. | I read a book. | আমি বই পড়ি।
+f {Kita} makan di sini. | We are eating here (you too). | আমরা এখানে খাচ্ছি (তুমিও)। | Dia;Saya;Mereka | “Kita” includes the person you are talking to. “Kami” leaves them out.
+
+@lesson b12-l2 | Describing things | grammar
+intro Describe things by putting the word after them. Add "yang" to point at one of several: "yang besar" is "the big one".
+note Using "sangat" | "Sangat" means "very" and comes before the describing word: "sangat cantik". In speech, people often say "cantik sangat" or "cantiknya".
+w kecil | small | ছোট | Rumah kecil itu murah. | That small house is cheap. | ওই ছোট বাড়িটা সস্তা।
+w cantik | beautiful, pretty | সুন্দর | Pantai ini cantik. | This beach is beautiful. | এই সৈকতটা সুন্দর।
+w baharu | new | নতুন | Saya ada telefon baharu. | I have a new phone. | আমার একটা নতুন ফোন আছে। | avoid=baru
+w lama | old (things), long time | পুরোনো | Ini gambar lama. | This is an old picture. | এটা একটা পুরোনো ছবি। | avoid=tua
+w bersih | clean | পরিষ্কার | Dapur ini bersih. | This kitchen is clean. | এই রান্নাঘরটা পরিষ্কার।
+w kotor | dirty | ময়লা | Kasut awak kotor. | Your shoes are dirty. | তোমার জুতা ময়লা।
+b Saya ada telefon baharu. | I have a new phone. | আমার একটা নতুন ফোন আছে।
+f Saya ada telefon {baharu}. | I have a new phone. | আমার একটা নতুন ফোন আছে। | lama;kotor;kecil | “Baharu” means “new”. In everyday speech and older texts you will often see “baru” with the same meaning.
+
+@lesson b12-l3 | Joining ideas | grammar
+intro Small linking words turn short sentences into real conversation. Learn "and", "but", "or" and "with".
+note Use "dengan" for "with" | "Saya pergi dengan Ali" is "I go with Ali." "Dengan" also shows how you do something: "dengan kereta" is "by car".
+w dan | and | এবং | Saya suka teh dan kopi. | I like tea and coffee. | আমি চা এবং কফি পছন্দ করি।
+w tetapi | but | কিন্তু | Mahal tetapi cantik. | Expensive but beautiful. | দামি কিন্তু সুন্দর। | avoid=tapi
+w atau | or | অথবা | Teh atau kopi? | Tea or coffee? | চা নাকি কফি?
+w dengan | with | সাথে | Saya pergi dengan Ali. | I am going with Ali. | আমি আলির সাথে যাচ্ছি।
+w suka | to like | পছন্দ করা | Kucing saya suka tidur. | My cat likes to sleep. | আমার বিড়াল ঘুমাতে পছন্দ করে।
+w pergi | to go | যাওয়া | Kami pergi ke pasar. | We are going to the market. | আমরা বাজারে যাচ্ছি।
+b Kami pergi ke pasar. | We are going to the market. | আমরা বাজারে যাচ্ছি।
+f Mahal {tetapi} cantik. | Expensive but beautiful. | দামি কিন্তু সুন্দর। | atau;dengan;dari | “Tetapi” means “but”. In speech it is often shortened to “tapi”.

@@ -1,0 +1,95 @@
+{
+ "category": "expressions",
+ "words": [
+  {
+   "id": "w-terima-kasih",
+   "ms": "terima kasih",
+   "en": "thank you",
+   "bn": "ধন্যবাদ",
+   "say": "tuh-ree-muh kah-seh",
+   "level": 1,
+   "position": 43,
+   "lesson": "b03-l3",
+   "example": {
+    "ms": "Terima kasih, kawan.",
+    "en": "Thank you, my friend.",
+    "bn": "ধন্যবাদ, বন্ধু।"
+   }
+  },
+  {
+   "id": "w-sama-sama",
+   "ms": "sama-sama",
+   "en": "you are welcome",
+   "bn": "আপনাকেও ধন্যবাদ",
+   "say": "sah-muh sah-muh",
+   "level": 1,
+   "position": 44,
+   "lesson": "b03-l3",
+   "example": {
+    "ms": "Sama-sama, encik.",
+    "en": "You are welcome, sir.",
+    "bn": "আপনাকেও ধন্যবাদ, স্যার।"
+   }
+  },
+  {
+   "id": "w-maaf",
+   "ms": "maaf",
+   "en": "sorry",
+   "bn": "দুঃখিত",
+   "say": "mah-ahf",
+   "level": 1,
+   "position": 45,
+   "lesson": "b03-l3",
+   "example": {
+    "ms": "Maaf, saya lewat.",
+    "en": "Sorry, I am late.",
+    "bn": "দুঃখিত, আমার দেরি হয়ে গেছে।"
+   }
+  },
+  {
+   "id": "w-tolong",
+   "ms": "tolong",
+   "en": "please (asking for help)",
+   "bn": "অনুগ্রহ করে (সাহায্য চেয়ে)",
+   "say": "toh-lohng",
+   "level": 1,
+   "position": 46,
+   "lesson": "b03-l3",
+   "example": {
+    "ms": "Tolong tutup pintu.",
+    "en": "Please close the door.",
+    "bn": "দরজাটা একটু বন্ধ করে দিন।"
+   }
+  },
+  {
+   "id": "w-sila",
+   "ms": "sila",
+   "en": "please (inviting)",
+   "bn": "দয়া করে (আমন্ত্রণ জানিয়ে)",
+   "say": "see-luh",
+   "level": 1,
+   "position": 47,
+   "lesson": "b03-l3",
+   "example": {
+    "ms": "Sila masuk.",
+    "en": "Please come in.",
+    "bn": "দয়া করে ভেতরে আসুন।"
+   }
+  },
+  {
+   "id": "w-tak-apa",
+   "ms": "tak apa",
+   "en": "never mind, it is okay",
+   "bn": "সমস্যা নেই",
+   "say": "tahk ah-puh",
+   "level": 1,
+   "position": 48,
+   "lesson": "b03-l3",
+   "example": {
+    "ms": "Tak apa, saya faham.",
+    "en": "It is okay, I understand.",
+    "bn": "সমস্যা নেই, আমি বুঝেছি।"
+   }
+  }
+ ]
+}

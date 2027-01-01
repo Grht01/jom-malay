@@ -1,0 +1,185 @@
+{
+ "category": "conversation",
+ "words": [
+  {
+   "id": "w-nama",
+   "ms": "nama",
+   "en": "name",
+   "bn": "নাম",
+   "say": "nah-muh",
+   "level": 1,
+   "position": 49,
+   "lesson": "b04-l1",
+   "example": {
+    "ms": "Nama saya Rahat.",
+    "en": "My name is Rahat.",
+    "bn": "আমার নাম রাহাত।"
+   }
+  },
+  {
+   "id": "w-dari",
+   "ms": "dari",
+   "en": "from",
+   "bn": "থেকে",
+   "say": "dah-ree",
+   "level": 1,
+   "position": 50,
+   "lesson": "b04-l1",
+   "example": {
+    "ms": "Saya dari Bangladesh.",
+    "en": "I am from Bangladesh.",
+    "bn": "আমি বাংলাদেশ থেকে এসেছি।"
+   }
+  },
+  {
+   "id": "w-tinggal",
+   "ms": "tinggal",
+   "en": "to live, to stay",
+   "bn": "থাকা",
+   "say": "teeng-gahl",
+   "level": 1,
+   "position": 51,
+   "lesson": "b04-l1",
+   "example": {
+    "ms": "Saya tinggal di Dhaka.",
+    "en": "I live in Dhaka.",
+    "bn": "আমি ঢাকায় থাকি।"
+   }
+  },
+  {
+   "id": "w-umur",
+   "ms": "umur",
+   "en": "age",
+   "bn": "বয়স",
+   "say": "oo-moh",
+   "level": 1,
+   "position": 52,
+   "lesson": "b04-l1",
+   "example": {
+    "ms": "Umur saya dua puluh tahun.",
+    "en": "I am twenty years old.",
+    "bn": "আমার বয়স বিশ বছর।"
+   }
+  },
+  {
+   "id": "w-gembira",
+   "ms": "gembira",
+   "en": "happy",
+   "bn": "খুশি",
+   "say": "guhm-bee-ruh",
+   "level": 1,
+   "position": 53,
+   "lesson": "b04-l1",
+   "example": {
+    "ms": "Saya gembira jumpa awak.",
+    "en": "I am happy to meet you.",
+    "bn": "তোমার সাথে দেখা হয়ে আমি খুশি।"
+   }
+  },
+  {
+   "id": "w-jumpa",
+   "ms": "jumpa",
+   "en": "to meet",
+   "bn": "দেখা করা",
+   "say": "joom-puh",
+   "level": 1,
+   "position": 54,
+   "lesson": "b04-l1",
+   "example": {
+    "ms": "Kami jumpa di kafe.",
+    "en": "We met at a café.",
+    "bn": "আমরা ক্যাফেতে দেখা করেছি।"
+   }
+  },
+  {
+   "id": "w-pelajar",
+   "ms": "pelajar",
+   "en": "student",
+   "bn": "ছাত্র",
+   "say": "puh-lah-jah",
+   "level": 1,
+   "position": 55,
+   "lesson": "b04-l2",
+   "example": {
+    "ms": "Saya pelajar universiti.",
+    "en": "I am a university student.",
+    "bn": "আমি বিশ্ববিদ্যালয়ের ছাত্র।"
+   }
+  },
+  {
+   "id": "w-cikgu",
+   "ms": "cikgu",
+   "en": "teacher",
+   "bn": "শিক্ষক",
+   "say": "cheek-goo",
+   "level": 1,
+   "position": 56,
+   "lesson": "b04-l2",
+   "example": {
+    "ms": "Ibu saya seorang cikgu.",
+    "en": "My mother is a teacher.",
+    "bn": "আমার মা একজন শিক্ষক।"
+   }
+  },
+  {
+   "id": "w-kerja",
+   "ms": "kerja",
+   "en": "work, job",
+   "bn": "কাজ",
+   "say": "kuhr-juh",
+   "level": 1,
+   "position": 57,
+   "lesson": "b04-l2",
+   "example": {
+    "ms": "Saya suka kerja saya.",
+    "en": "I like my job.",
+    "bn": "আমি আমার কাজ পছন্দ করি।"
+   }
+  },
+  {
+   "id": "w-doktor",
+   "ms": "doktor",
+   "en": "doctor",
+   "bn": "ডাক্তার",
+   "say": "dohk-toh",
+   "level": 1,
+   "position": 58,
+   "lesson": "b04-l2",
+   "example": {
+    "ms": "Kakak saya doktor.",
+    "en": "My older sister is a doctor.",
+    "bn": "আমার বড় বোন ডাক্তার।"
+   }
+  },
+  {
+   "id": "w-universiti",
+   "ms": "universiti",
+   "en": "university",
+   "bn": "বিশ্ববিদ্যালয়",
+   "say": "oo-nee-vuhr-see-tee",
+   "level": 1,
+   "position": 59,
+   "lesson": "b04-l2",
+   "example": {
+    "ms": "Universiti saya di Dhaka.",
+    "en": "My university is in Dhaka.",
+    "bn": "আমার বিশ্ববিদ্যালয় ঢাকায়।"
+   }
+  },
+  {
+   "id": "w-bujang",
+   "ms": "bujang",
+   "en": "single, unmarried",
+   "bn": "অবিবাহিত",
+   "say": "boo-jahng",
+   "level": 1,
+   "position": 60,
+   "lesson": "b04-l2",
+   "example": {
+    "ms": "Abang saya masih bujang.",
+    "en": "My older brother is still single.",
+    "bn": "আমার বড় ভাই এখনও অবিবাহিত।"
+   }
+  }
+ ]
+}

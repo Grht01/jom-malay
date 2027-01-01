@@ -1,0 +1,545 @@
+{
+ "category": "grammar",
+ "words": [
+  {
+   "id": "w-apa",
+   "ms": "apa",
+   "en": "what",
+   "bn": "কী",
+   "say": "ah-puh",
+   "level": 1,
+   "position": 160,
+   "lesson": "b11-l1",
+   "example": {
+    "ms": "Ini apa?",
+    "en": "What is this?",
+    "bn": "এটা কী?"
+   }
+  },
+  {
+   "id": "w-siapa",
+   "ms": "siapa",
+   "en": "who",
+   "bn": "কে",
+   "say": "see-ah-puh",
+   "level": 1,
+   "position": 161,
+   "lesson": "b11-l1",
+   "example": {
+    "ms": "Siapa nama awak?",
+    "en": "What is your name?",
+    "bn": "তোমার নাম কী?"
+   }
+  },
+  {
+   "id": "w-yang-mana",
+   "ms": "yang mana",
+   "en": "which one",
+   "bn": "কোনটা",
+   "say": "yahng mah-nuh",
+   "level": 1,
+   "position": 162,
+   "lesson": "b11-l1",
+   "example": {
+    "ms": "Awak suka yang mana?",
+    "en": "Which one do you like?",
+    "bn": "তোমার কোনটা পছন্দ?"
+   }
+  },
+  {
+   "id": "w-dia",
+   "ms": "dia",
+   "en": "he, she",
+   "bn": "সে",
+   "say": "dee-uh",
+   "level": 1,
+   "position": 163,
+   "lesson": "b11-l1",
+   "example": {
+    "ms": "Dia kawan saya.",
+    "en": "He is my friend.",
+    "bn": "সে আমার বন্ধু।"
+   }
+  },
+  {
+   "id": "w-mahu",
+   "ms": "mahu",
+   "en": "to want",
+   "bn": "চাওয়া",
+   "say": "mah-hoo",
+   "level": 1,
+   "position": 164,
+   "lesson": "b11-l1",
+   "example": {
+    "ms": "Dia mahu air sejuk.",
+    "en": "She wants cold water.",
+    "bn": "সে ঠান্ডা পানি চায়।"
+   }
+  },
+  {
+   "id": "w-tahu",
+   "ms": "tahu",
+   "en": "to know",
+   "bn": "জানা",
+   "say": "tah-hoo",
+   "level": 1,
+   "position": 165,
+   "lesson": "b11-l1",
+   "example": {
+    "ms": "Saya tidak tahu.",
+    "en": "I do not know.",
+    "bn": "আমি জানি না।"
+   }
+  },
+  {
+   "id": "w-di-mana",
+   "ms": "di mana",
+   "en": "where",
+   "bn": "কোথায়",
+   "say": "dee mah-nuh",
+   "level": 1,
+   "position": 166,
+   "lesson": "b11-l2",
+   "example": {
+    "ms": "Tandas di mana?",
+    "en": "Where is the toilet?",
+    "bn": "টয়লেট কোথায়?"
+   }
+  },
+  {
+   "id": "w-ke-mana",
+   "ms": "ke mana",
+   "en": "where to",
+   "bn": "কোন দিকে",
+   "say": "kuh mah-nuh",
+   "level": 1,
+   "position": 167,
+   "lesson": "b11-l2",
+   "example": {
+    "ms": "Awak nak ke mana?",
+    "en": "Where are you going?",
+    "bn": "তুমি কোথায় যাচ্ছ?"
+   }
+  },
+  {
+   "id": "w-bila",
+   "ms": "bila",
+   "en": "when",
+   "bn": "কখন",
+   "say": "bee-luh",
+   "level": 1,
+   "position": 168,
+   "lesson": "b11-l2",
+   "example": {
+    "ms": "Bila awak sampai?",
+    "en": "When did you arrive?",
+    "bn": "তুমি কখন পৌঁছালে?"
+   }
+  },
+  {
+   "id": "w-tandas",
+   "ms": "tandas",
+   "en": "toilet",
+   "bn": "টয়লেট",
+   "say": "tahn-dahs",
+   "level": 1,
+   "position": 169,
+   "lesson": "b11-l2",
+   "example": {
+    "ms": "Tandas di sebelah kedai.",
+    "en": "The toilet is next to the shop.",
+    "bn": "টয়লেট দোকানের পাশে।"
+   }
+  },
+  {
+   "id": "w-sini",
+   "ms": "sini",
+   "en": "here",
+   "bn": "এখানে",
+   "say": "see-nee",
+   "level": 1,
+   "position": 170,
+   "lesson": "b11-l2",
+   "example": {
+    "ms": "Saya tinggal di sini.",
+    "en": "I live here.",
+    "bn": "আমি এখানে থাকি।"
+   }
+  },
+  {
+   "id": "w-sana",
+   "ms": "sana",
+   "en": "over there",
+   "bn": "ওখানে",
+   "say": "sah-nuh",
+   "level": 1,
+   "position": 171,
+   "lesson": "b11-l2",
+   "example": {
+    "ms": "Stesen di sana.",
+    "en": "The station is over there.",
+    "bn": "স্টেশন ওখানে।"
+   }
+  },
+  {
+   "id": "w-kenapa",
+   "ms": "kenapa",
+   "en": "why",
+   "bn": "কেন",
+   "say": "kuh-nah-puh",
+   "level": 1,
+   "position": 172,
+   "lesson": "b11-l3",
+   "example": {
+    "ms": "Kenapa awak sedih?",
+    "en": "Why are you sad?",
+    "bn": "তুমি মন খারাপ করে আছ কেন?"
+   }
+  },
+  {
+   "id": "w-kerana",
+   "ms": "kerana",
+   "en": "because",
+   "bn": "কারণ",
+   "say": "kuh-rah-nuh",
+   "level": 1,
+   "position": 173,
+   "lesson": "b11-l3",
+   "example": {
+    "ms": "Saya penat kerana kerja.",
+    "en": "I am tired because of work.",
+    "bn": "কাজের কারণে আমি ক্লান্ত।"
+   }
+  },
+  {
+   "id": "w-bagaimana",
+   "ms": "bagaimana",
+   "en": "how",
+   "bn": "কীভাবে",
+   "say": "bah-gye-mah-nuh",
+   "level": 1,
+   "position": 174,
+   "lesson": "b11-l3",
+   "example": {
+    "ms": "Bagaimana hendak ke sana?",
+    "en": "How do I get there?",
+    "bn": "সেখানে কীভাবে যাব?"
+   }
+  },
+  {
+   "id": "w-faham",
+   "ms": "faham",
+   "en": "to understand",
+   "bn": "বোঝা",
+   "say": "fah-hahm",
+   "level": 1,
+   "position": 175,
+   "lesson": "b11-l3",
+   "example": {
+    "ms": "Saya tidak faham.",
+    "en": "I do not understand.",
+    "bn": "আমি বুঝতে পারছি না।"
+   }
+  },
+  {
+   "id": "w-soalan",
+   "ms": "soalan",
+   "en": "question",
+   "bn": "প্রশ্ন",
+   "say": "soh-ah-lahn",
+   "level": 1,
+   "position": 176,
+   "lesson": "b11-l3",
+   "example": {
+    "ms": "Soalan ini susah.",
+    "en": "This question is hard.",
+    "bn": "এই প্রশ্নটা কঠিন।"
+   }
+  },
+  {
+   "id": "w-jawapan",
+   "ms": "jawapan",
+   "en": "answer",
+   "bn": "উত্তর",
+   "say": "jah-wah-pahn",
+   "level": 1,
+   "position": 177,
+   "lesson": "b11-l3",
+   "example": {
+    "ms": "Jawapan awak betul.",
+    "en": "Your answer is correct.",
+    "bn": "তোমার উত্তর সঠিক।"
+   }
+  },
+  {
+   "id": "w-kami",
+   "ms": "kami",
+   "en": "we (not you)",
+   "bn": "আমরা (তোমাকে বাদে)",
+   "say": "kah-mee",
+   "level": 1,
+   "position": 178,
+   "lesson": "b12-l1",
+   "example": {
+    "ms": "Kami tinggal di Ipoh.",
+    "en": "We live in Ipoh.",
+    "bn": "আমরা ইপোতে থাকি।"
+   }
+  },
+  {
+   "id": "w-kita",
+   "ms": "kita",
+   "en": "we (including you)",
+   "bn": "আমরা (তোমাকে নিয়ে)",
+   "say": "kee-tuh",
+   "level": 1,
+   "position": 179,
+   "lesson": "b12-l1",
+   "example": {
+    "ms": "Kita makan di sini.",
+    "en": "We are eating here.",
+    "bn": "আমরা এখানে খাচ্ছি।"
+   }
+  },
+  {
+   "id": "w-mereka",
+   "ms": "mereka",
+   "en": "they",
+   "bn": "তারা",
+   "say": "muh-reh-kuh",
+   "level": 1,
+   "position": 180,
+   "lesson": "b12-l1",
+   "example": {
+    "ms": "Mereka suka bola sepak.",
+    "en": "They like football.",
+    "bn": "তারা ফুটবল পছন্দ করে।"
+   }
+  },
+  {
+   "id": "w-baca",
+   "ms": "baca",
+   "en": "to read",
+   "bn": "পড়া",
+   "say": "bah-chuh",
+   "level": 1,
+   "position": 181,
+   "lesson": "b12-l1",
+   "example": {
+    "ms": "Saya baca buku.",
+    "en": "I read a book.",
+    "bn": "আমি বই পড়ি।"
+   }
+  },
+  {
+   "id": "w-tulis",
+   "ms": "tulis",
+   "en": "to write",
+   "bn": "লেখা",
+   "say": "too-lehs",
+   "level": 1,
+   "position": 182,
+   "lesson": "b12-l1",
+   "example": {
+    "ms": "Dia tulis surat.",
+    "en": "She writes a letter.",
+    "bn": "সে চিঠি লেখে।"
+   }
+  },
+  {
+   "id": "w-dengar",
+   "ms": "dengar",
+   "en": "to listen, to hear",
+   "bn": "শোনা",
+   "say": "duh-ngah",
+   "level": 1,
+   "position": 183,
+   "lesson": "b12-l1",
+   "example": {
+    "ms": "Kami dengar muzik.",
+    "en": "We listen to music.",
+    "bn": "আমরা গান শুনি।"
+   }
+  },
+  {
+   "id": "w-kecil",
+   "ms": "kecil",
+   "en": "small",
+   "bn": "ছোট",
+   "say": "kuh-chehl",
+   "level": 1,
+   "position": 184,
+   "lesson": "b12-l2",
+   "example": {
+    "ms": "Rumah kecil itu murah.",
+    "en": "That small house is cheap.",
+    "bn": "ওই ছোট বাড়িটা সস্তা।"
+   }
+  },
+  {
+   "id": "w-cantik",
+   "ms": "cantik",
+   "en": "beautiful, pretty",
+   "bn": "সুন্দর",
+   "say": "chahn-tehk",
+   "level": 1,
+   "position": 185,
+   "lesson": "b12-l2",
+   "example": {
+    "ms": "Pantai ini cantik.",
+    "en": "This beach is beautiful.",
+    "bn": "এই সৈকতটা সুন্দর।"
+   }
+  },
+  {
+   "id": "w-baharu",
+   "ms": "baharu",
+   "en": "new",
+   "bn": "নতুন",
+   "say": "bah-hah-roo",
+   "level": 1,
+   "position": 186,
+   "lesson": "b12-l2",
+   "example": {
+    "ms": "Saya ada telefon baharu.",
+    "en": "I have a new phone.",
+    "bn": "আমার একটা নতুন ফোন আছে।"
+   }
+  },
+  {
+   "id": "w-lama",
+   "ms": "lama",
+   "en": "old (things), long time",
+   "bn": "পুরোনো",
+   "say": "lah-muh",
+   "level": 1,
+   "position": 187,
+   "lesson": "b12-l2",
+   "example": {
+    "ms": "Ini gambar lama.",
+    "en": "This is an old picture.",
+    "bn": "এটা একটা পুরোনো ছবি।"
+   }
+  },
+  {
+   "id": "w-bersih",
+   "ms": "bersih",
+   "en": "clean",
+   "bn": "পরিষ্কার",
+   "say": "buhr-seh",
+   "level": 1,
+   "position": 188,
+   "lesson": "b12-l2",
+   "example": {
+    "ms": "Dapur ini bersih.",
+    "en": "This kitchen is clean.",
+    "bn": "এই রান্নাঘরটা পরিষ্কার।"
+   }
+  },
+  {
+   "id": "w-kotor",
+   "ms": "kotor",
+   "en": "dirty",
+   "bn": "ময়লা",
+   "say": "koh-toh",
+   "level": 1,
+   "position": 189,
+   "lesson": "b12-l2",
+   "example": {
+    "ms": "Kasut awak kotor.",
+    "en": "Your shoes are dirty.",
+    "bn": "তোমার জুতা ময়লা।"
+   }
+  },
+  {
+   "id": "w-dan",
+   "ms": "dan",
+   "en": "and",
+   "bn": "এবং",
+   "say": "dahn",
+   "level": 1,
+   "position": 190,
+   "lesson": "b12-l3",
+   "example": {
+    "ms": "Saya suka teh dan kopi.",
+    "en": "I like tea and coffee.",
+    "bn": "আমি চা এবং কফি পছন্দ করি।"
+   }
+  },
+  {
+   "id": "w-tetapi",
+   "ms": "tetapi",
+   "en": "but",
+   "bn": "কিন্তু",
+   "say": "tuh-tah-pee",
+   "level": 1,
+   "position": 191,
+   "lesson": "b12-l3",
+   "example": {
+    "ms": "Mahal tetapi cantik.",
+    "en": "Expensive but beautiful.",
+    "bn": "দামি কিন্তু সুন্দর।"
+   }
+  },
+  {
+   "id": "w-atau",
+   "ms": "atau",
+   "en": "or",
+   "bn": "অথবা",
+   "say": "ah-tow",
+   "level": 1,
+   "position": 192,
+   "lesson": "b12-l3",
+   "example": {
+    "ms": "Teh atau kopi?",
+    "en": "Tea or coffee?",
+    "bn": "চা নাকি কফি?"
+   }
+  },
+  {
+   "id": "w-dengan",
+   "ms": "dengan",
+   "en": "with",
+   "bn": "সাথে",
+   "say": "duh-ngahn",
+   "level": 1,
+   "position": 193,
+   "lesson": "b12-l3",
+   "example": {
+    "ms": "Saya pergi dengan Ali.",
+    "en": "I am going with Ali.",
+    "bn": "আমি আলির সাথে যাচ্ছি।"
+   }
+  },
+  {
+   "id": "w-suka",
+   "ms": "suka",
+   "en": "to like",
+   "bn": "পছন্দ করা",
+   "say": "soo-kuh",
+   "level": 1,
+   "position": 194,
+   "lesson": "b12-l3",
+   "example": {
+    "ms": "Kucing saya suka tidur.",
+    "en": "My cat likes to sleep.",
+    "bn": "আমার বিড়াল ঘুমাতে পছন্দ করে।"
+   }
+  },
+  {
+   "id": "w-pergi",
+   "ms": "pergi",
+   "en": "to go",
+   "bn": "যাওয়া",
+   "say": "puhr-gee",
+   "level": 1,
+   "position": 195,
+   "lesson": "b12-l3",
+   "example": {
+    "ms": "Kami pergi ke pasar.",
+    "en": "We are going to the market.",
+    "bn": "আমরা বাজারে যাচ্ছি।"
+   }
+  }
+ ]
+}

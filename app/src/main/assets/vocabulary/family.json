@@ -1,0 +1,200 @@
+{
+ "category": "family",
+ "words": [
+  {
+   "id": "w-keluarga",
+   "ms": "keluarga",
+   "en": "family",
+   "bn": "পরিবার",
+   "say": "kuh-loo-ahr-guh",
+   "level": 1,
+   "position": 112,
+   "lesson": "b08-l1",
+   "example": {
+    "ms": "Keluarga saya besar.",
+    "en": "My family is big.",
+    "bn": "আমার পরিবার বড়।"
+   }
+  },
+  {
+   "id": "w-ibu",
+   "ms": "ibu",
+   "en": "mother",
+   "bn": "মা",
+   "say": "ee-boo",
+   "level": 1,
+   "position": 113,
+   "lesson": "b08-l1",
+   "example": {
+    "ms": "Ibu saya pandai memasak.",
+    "en": "My mother is good at cooking.",
+    "bn": "আমার মা ভালো রান্না করেন।"
+   }
+  },
+  {
+   "id": "w-ayah",
+   "ms": "ayah",
+   "en": "father",
+   "bn": "বাবা",
+   "say": "ah-yah",
+   "level": 1,
+   "position": 114,
+   "lesson": "b08-l1",
+   "example": {
+    "ms": "Ayah saya suka memancing.",
+    "en": "My father likes fishing.",
+    "bn": "আমার বাবা মাছ ধরতে ভালোবাসেন।"
+   }
+  },
+  {
+   "id": "w-abang",
+   "ms": "abang",
+   "en": "older brother",
+   "bn": "বড় ভাই",
+   "say": "ah-bahng",
+   "level": 1,
+   "position": 115,
+   "lesson": "b08-l1",
+   "example": {
+    "ms": "Abang saya tinggi.",
+    "en": "My older brother is tall.",
+    "bn": "আমার বড় ভাই লম্বা।"
+   }
+  },
+  {
+   "id": "w-kakak",
+   "ms": "kakak",
+   "en": "older sister",
+   "bn": "বড় বোন",
+   "say": "kah-kahk",
+   "level": 1,
+   "position": 116,
+   "lesson": "b08-l1",
+   "example": {
+    "ms": "Kakak saya belajar di Ipoh.",
+    "en": "My older sister studies in Ipoh.",
+    "bn": "আমার বড় বোন ইপোতে পড়ে।"
+   }
+  },
+  {
+   "id": "w-adik",
+   "ms": "adik",
+   "en": "younger brother or sister",
+   "bn": "ছোট ভাই বা বোন",
+   "say": "ah-dehk",
+   "level": 1,
+   "position": 117,
+   "lesson": "b08-l1",
+   "example": {
+    "ms": "Adik saya suka kartun.",
+    "en": "My younger brother likes cartoons.",
+    "bn": "আমার ছোট ভাই কার্টুন পছন্দ করে।"
+   }
+  },
+  {
+   "id": "w-datuk",
+   "ms": "datuk",
+   "en": "grandfather",
+   "bn": "দাদা, নানা",
+   "say": "dah-tohk",
+   "level": 1,
+   "position": 118,
+   "lesson": "b08-l2",
+   "example": {
+    "ms": "Datuk suka minum teh.",
+    "en": "Grandfather likes to drink tea.",
+    "bn": "দাদু চা খেতে ভালোবাসেন।"
+   }
+  },
+  {
+   "id": "w-nenek",
+   "ms": "nenek",
+   "en": "grandmother",
+   "bn": "দাদি, নানি",
+   "say": "neh-nehk",
+   "level": 1,
+   "position": 119,
+   "lesson": "b08-l2",
+   "example": {
+    "ms": "Nenek tinggal di kampung.",
+    "en": "Grandmother lives in the village.",
+    "bn": "নানি গ্রামে থাকেন।"
+   }
+  },
+  {
+   "id": "w-anak",
+   "ms": "anak",
+   "en": "child (son or daughter)",
+   "bn": "সন্তান",
+   "say": "ah-nahk",
+   "level": 1,
+   "position": 120,
+   "lesson": "b08-l2",
+   "example": {
+    "ms": "Dia ada dua orang anak.",
+    "en": "She has two children.",
+    "bn": "তার দুটি সন্তান আছে।"
+   }
+  },
+  {
+   "id": "w-suami",
+   "ms": "suami",
+   "en": "husband",
+   "bn": "স্বামী",
+   "say": "soo-ah-mee",
+   "level": 1,
+   "position": 121,
+   "lesson": "b08-l2",
+   "example": {
+    "ms": "Suami Aina seorang doktor.",
+    "en": "Aina's husband is a doctor.",
+    "bn": "আইনার স্বামী একজন ডাক্তার।"
+   }
+  },
+  {
+   "id": "w-isteri",
+   "ms": "isteri",
+   "en": "wife",
+   "bn": "স্ত্রী",
+   "say": "ees-tuh-ree",
+   "level": 1,
+   "position": 122,
+   "lesson": "b08-l2",
+   "example": {
+    "ms": "Isteri saya dari Johor.",
+    "en": "My wife is from Johor.",
+    "bn": "আমার স্ত্রী জোহর থেকে।"
+   }
+  },
+  {
+   "id": "w-pak-cik",
+   "ms": "pak cik",
+   "en": "uncle",
+   "bn": "চাচা, মামা",
+   "say": "pahk chehk",
+   "level": 1,
+   "position": 123,
+   "lesson": "b08-l2",
+   "example": {
+    "ms": "Pak cik saya ada kedai.",
+    "en": "My uncle has a shop.",
+    "bn": "আমার চাচার একটা দোকান আছে।"
+   }
+  },
+  {
+   "id": "w-mak-cik",
+   "ms": "mak cik",
+   "en": "aunt",
+   "bn": "খালা, ফুফু",
+   "say": "mahk chehk",
+   "level": 1,
+   "position": 124,
+   "lesson": "b08-l2",
+   "example": {
+    "ms": "Mak cik saya baik hati.",
+    "en": "My aunt is kind.",
+    "bn": "আমার খালা খুব দয়ালু।"
+   }
+  }
+ ]
+}

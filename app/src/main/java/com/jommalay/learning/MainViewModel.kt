@@ -9,13 +9,15 @@ import com.jommalay.learning.data.settings.SettingsStore
 import com.jommalay.learning.domain.models.ThemeMode
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.stateIn
 
 /** Holds the theme while the activity is recreated, so the screen never goes blank in between. */
 class MainViewModel(settings: SettingsStore) : ViewModel() {
 
     /** Null only during the first few milliseconds after the app starts. */
-    val themeMode: StateFlow<ThemeMode?> = settings.themeMode
+    val themeMode: StateFlow<ThemeMode?> = settings.settings
+        .map { it.themeMode }
         .stateIn(viewModelScope, SharingStarted.Eagerly, null)
 
     companion object {
