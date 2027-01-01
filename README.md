@@ -22,6 +22,8 @@ The project is built in seven phases. [docs/PLAN.md](docs/PLAN.md) has the full 
 
 Every push builds a test APK on GitHub. [docs/INSTALL.md](docs/INSTALL.md) explains how to download it and install it on a phone with Android 12 or newer.
 
+The [screenshots branch](https://github.com/Grht01/jom-malay/tree/screenshots) shows how the newest version looks.
+
 ## Build it yourself
 
 You need JDK 17 and the Android SDK. Android Studio includes both.

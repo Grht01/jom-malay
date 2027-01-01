@@ -36,6 +36,10 @@ jobs:
       - name: Lint and unit tests
         run: ./gradlew lintDebug testDebugUnitTest --stacktrace
 
+      - name: Count the unit tests
+        if: always()
+        run: python3 scripts/test_summary.py "Unit tests" app/build/test-results
+
       - name: Build the debug APK
         run: ./gradlew assembleDebug
 
@@ -100,6 +104,10 @@ jobs:
           disable-animations: true
           script: ./gradlew connectedDebugAndroidTest --stacktrace
 
+      - name: Count the emulator tests
+        if: always()
+        run: python3 scripts/test_summary.py "Emulator tests, API ${{ matrix.api-level }}" app/build/outputs/androidTest-results
+
       - name: Upload screenshots and test reports
         if: always()
         uses: actions/upload-artifact@v6
@@ -109,3 +117,40 @@ jobs:
             app/build/outputs/connected_android_test_additional_output
             app/build/reports/androidTests
           retention-days: 14
+
+  # Puts the newest screenshots on a branch of their own, so they can be viewed on GitHub
+  # without a download. The branch is replaced every time, so the repository does not grow.
+  screenshots:
+    name: Publish screenshots
+    needs: emulator
+    if: github.event_name == 'workflow_dispatch' || github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v6
+        with:
+          pattern: emulator-api-*
+          path: artifacts
+
+      - name: Replace the screenshots branch
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          mkdir pages
+          find artifacts -name '*.png' -exec cp {} pages/ \;
+          cd pages
+          {
+            echo "# Newest screenshots"
+            echo
+            echo "Made by the emulator tests. This branch is replaced on every test run."
+            echo
+            for image in *.png; do echo "<img src=\"$image\" width=\"260\" alt=\"$image\">"; done
+          } > README.md
+          git init -q -b screenshots
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -qm "Screenshots from run $GITHUB_RUN_ID"
+          git push -qf "https://x-access-token:$TOKEN@github.com/$GITHUB_REPOSITORY.git" screenshots
