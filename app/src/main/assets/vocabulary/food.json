@@ -315,6 +315,186 @@
     "en": "I want eggs and bread.",
     "bn": "আমি ডিম আর রুটি চাই।"
    }
+  },
+  {
+   "id": "w-pesan",
+   "ms": "pesan",
+   "en": "to order",
+   "bn": "অর্ডার দেওয়া",
+   "say": "puh-sahn",
+   "level": 2,
+   "position": 230,
+   "lesson": "e04-l1",
+   "example": {
+    "ms": "Saya mahu pesan makanan.",
+    "en": "I want to order food.",
+    "bn": "আমি খাবার অর্ডার করতে চাই।"
+   }
+  },
+  {
+   "id": "w-menu",
+   "ms": "menu",
+   "en": "menu",
+   "bn": "মেনু",
+   "say": "meh-noo",
+   "level": 2,
+   "position": 231,
+   "lesson": "e04-l1",
+   "example": {
+    "ms": "Boleh tengok menu?",
+    "en": "May I see the menu?",
+    "bn": "মেনুটা দেখতে পারি?"
+   }
+  },
+  {
+   "id": "w-bungkus",
+   "ms": "bungkus",
+   "en": "to take away, to wrap",
+   "bn": "পার্সেল করা",
+   "say": "boong-kohs",
+   "level": 2,
+   "position": 232,
+   "lesson": "e04-l1",
+   "example": {
+    "ms": "Nasi ayam dua, bungkus.",
+    "en": "Two chicken rice, to take away.",
+    "bn": "দুটো চিকেন রাইস, পার্সেল।"
+   }
+  },
+  {
+   "id": "w-bil",
+   "ms": "bil",
+   "en": "bill",
+   "bn": "বিল",
+   "say": "behl",
+   "level": 2,
+   "position": 233,
+   "lesson": "e04-l1",
+   "example": {
+    "ms": "Tolong bawa bil.",
+    "en": "Please bring the bill.",
+    "bn": "বিলটা নিয়ে আসুন।"
+   }
+  },
+  {
+   "id": "w-sudu",
+   "ms": "sudu",
+   "en": "spoon",
+   "bn": "চামচ",
+   "say": "soo-doo",
+   "level": 2,
+   "position": 234,
+   "lesson": "e04-l1",
+   "example": {
+    "ms": "Boleh minta sudu?",
+    "en": "May I have a spoon?",
+    "bn": "একটা চামচ পেতে পারি?"
+   }
+  },
+  {
+   "id": "w-kenyang",
+   "ms": "kenyang",
+   "en": "full (after eating)",
+   "bn": "পেট ভরা",
+   "say": "kuh-nyahng",
+   "level": 2,
+   "position": 235,
+   "lesson": "e04-l1",
+   "example": {
+    "ms": "Saya sudah kenyang.",
+    "en": "I am already full.",
+    "bn": "আমার পেট ভরে গেছে।"
+   }
+  },
+  {
+   "id": "w-daging",
+   "ms": "daging",
+   "en": "meat, beef",
+   "bn": "মাংস",
+   "say": "dah-gehng",
+   "level": 2,
+   "position": 236,
+   "lesson": "e04-l2",
+   "example": {
+    "ms": "Saya tidak makan daging.",
+    "en": "I do not eat meat.",
+    "bn": "আমি মাংস খাই না।"
+   }
+  },
+  {
+   "id": "w-udang",
+   "ms": "udang",
+   "en": "prawn, shrimp",
+   "bn": "চিংড়ি",
+   "say": "oo-dahng",
+   "level": 2,
+   "position": 237,
+   "lesson": "e04-l2",
+   "example": {
+    "ms": "Mi ini ada udang.",
+    "en": "There are prawns in these noodles.",
+    "bn": "এই নুডলসে চিংড়ি আছে।"
+   }
+  },
+  {
+   "id": "w-kacang",
+   "ms": "kacang",
+   "en": "nut, peanut, bean",
+   "bn": "বাদাম",
+   "say": "kah-chahng",
+   "level": 2,
+   "position": 238,
+   "lesson": "e04-l2",
+   "example": {
+    "ms": "Kuih itu ada kacang.",
+    "en": "That cake has peanuts in it.",
+    "bn": "ওই পিঠায় বাদাম আছে।"
+   }
+  },
+  {
+   "id": "w-alah",
+   "ms": "alah",
+   "en": "allergic",
+   "bn": "অ্যালার্জি থাকা",
+   "say": "ah-lah",
+   "level": 2,
+   "position": 239,
+   "lesson": "e04-l2",
+   "example": {
+    "ms": "Saya alah kepada kacang.",
+    "en": "I am allergic to peanuts.",
+    "bn": "আমার বাদামে অ্যালার্জি আছে।"
+   }
+  },
+  {
+   "id": "w-halal",
+   "ms": "halal",
+   "en": "halal",
+   "bn": "হালাল",
+   "say": "hah-lahl",
+   "level": 2,
+   "position": 240,
+   "lesson": "e04-l2",
+   "example": {
+    "ms": "Restoran itu halal.",
+    "en": "That restaurant is halal.",
+    "bn": "ওই রেস্টুরেন্টটা হালাল।"
+   }
+  },
+  {
+   "id": "w-kosong",
+   "ms": "kosong",
+   "en": "empty, plain",
+   "bn": "খালি, সাদা",
+   "say": "koh-sohng",
+   "level": 2,
+   "position": 241,
+   "lesson": "e04-l2",
+   "example": {
+    "ms": "Roti canai kosong satu.",
+    "en": "One plain roti canai.",
+    "bn": "একটা সাদা রুটি চানাই।"
+   }
   }
  ]
 }

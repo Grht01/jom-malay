@@ -90,6 +90,336 @@
     "en": "It is okay, I understand.",
     "bn": "সমস্যা নেই, আমি বুঝেছি।"
    }
+  },
+  {
+   "id": "w-sibuk",
+   "ms": "sibuk",
+   "en": "busy",
+   "bn": "ব্যস্ত",
+   "say": "see-bohk",
+   "level": 2,
+   "position": 318,
+   "lesson": "e11-l2",
+   "example": {
+    "ms": "Maaf, saya sibuk esok.",
+    "en": "Sorry, I am busy tomorrow.",
+    "bn": "দুঃখিত, কাল আমি ব্যস্ত।"
+   }
+  },
+  {
+   "id": "w-mungkin",
+   "ms": "mungkin",
+   "en": "maybe",
+   "bn": "হয়তো",
+   "say": "moong-kehn",
+   "level": 2,
+   "position": 319,
+   "lesson": "e11-l2",
+   "example": {
+    "ms": "Mungkin dia sakit.",
+    "en": "Maybe he is ill.",
+    "bn": "হয়তো সে অসুস্থ।"
+   }
+  },
+  {
+   "id": "w-lain-kali",
+   "ms": "lain kali",
+   "en": "another time",
+   "bn": "অন্য সময়",
+   "say": "lah-ehn kah-lee",
+   "level": 2,
+   "position": 320,
+   "lesson": "e11-l2",
+   "example": {
+    "ms": "Lain kali kita pergi bersama.",
+    "en": "Another time we will go together.",
+    "bn": "অন্য সময় আমরা একসাথে যাব।"
+   }
+  },
+  {
+   "id": "w-tak-payah",
+   "ms": "tak payah",
+   "en": "no need",
+   "bn": "দরকার নেই",
+   "say": "tahk pah-yah",
+   "level": 2,
+   "position": 321,
+   "lesson": "e11-l2",
+   "example": {
+    "ms": "Tak payah bayar.",
+    "en": "There is no need to pay.",
+    "bn": "দাম দেওয়ার দরকার নেই।"
+   }
+  },
+  {
+   "id": "w-minta-maaf",
+   "ms": "minta maaf",
+   "en": "to apologize",
+   "bn": "ক্ষমা চাওয়া",
+   "say": "meen-tuh mah-ahf",
+   "level": 2,
+   "position": 322,
+   "lesson": "e11-l2",
+   "example": {
+    "ms": "Saya minta maaf.",
+    "en": "I apologize.",
+    "bn": "আমি ক্ষমা চাইছি।"
+   }
+  },
+  {
+   "id": "w-sekejap",
+   "ms": "sekejap",
+   "en": "a moment",
+   "bn": "এক মুহূর্ত",
+   "say": "suh-kuh-jahp",
+   "level": 3,
+   "position": 343,
+   "lesson": "i02-l1",
+   "example": {
+    "ms": "Tunggu sekejap, ya.",
+    "en": "Wait a moment, please.",
+    "bn": "একটু অপেক্ষা করো।"
+   }
+  },
+  {
+   "id": "w-alamak",
+   "ms": "alamak",
+   "en": "oh no!",
+   "bn": "হায় হায়!",
+   "say": "ah-lah-mahk",
+   "level": 3,
+   "position": 344,
+   "lesson": "i02-l1",
+   "example": {
+    "ms": "Alamak, telefon saya jatuh!",
+    "en": "Oh no, I dropped my phone!",
+    "bn": "হায় হায়, আমার ফোন পড়ে গেল!"
+   }
+  },
+  {
+   "id": "w-tak-kisah",
+   "ms": "tak kisah",
+   "en": "do not mind",
+   "bn": "আপত্তি নেই",
+   "say": "tahk kee-sah",
+   "level": 3,
+   "position": 345,
+   "lesson": "i02-l1",
+   "example": {
+    "ms": "Saya tak kisah, pilihlah.",
+    "en": "I do not mind, you choose.",
+    "bn": "আমার আপত্তি নেই, তুমিই বেছে নাও।"
+   }
+  },
+  {
+   "id": "w-memang",
+   "ms": "memang",
+   "en": "indeed, really",
+   "bn": "আসলেই",
+   "say": "muh-mahng",
+   "level": 3,
+   "position": 346,
+   "lesson": "i02-l1",
+   "example": {
+    "ms": "Durian ini memang sedap.",
+    "en": "This durian really is delicious.",
+    "bn": "এই ডুরিয়ানটা আসলেই মজার।"
+   }
+  },
+  {
+   "id": "w-buah-tangan",
+   "ms": "buah tangan",
+   "en": "souvenir, small gift",
+   "bn": "উপহার (ভ্রমণ থেকে আনা)",
+   "say": "boo-ah tah-ngahn",
+   "level": 3,
+   "position": 347,
+   "lesson": "i02-l2",
+   "example": {
+    "ms": "Mak cik bawa buah tangan dari Kelantan.",
+    "en": "Auntie brought a small gift from Kelantan.",
+    "bn": "খালা কেলানতান থেকে উপহার এনেছেন।"
+   }
+  },
+  {
+   "id": "w-ringan-tulang",
+   "ms": "ringan tulang",
+   "en": "helpful, hardworking",
+   "bn": "কাজে সাহায্য করতে আগ্রহী",
+   "say": "ree-ngahn too-lahng",
+   "level": 3,
+   "position": 348,
+   "lesson": "i02-l2",
+   "example": {
+    "ms": "Amir budak yang ringan tulang.",
+    "en": "Amir is a boy who is always ready to help.",
+    "bn": "আমির সবসময় কাজে সাহায্য করে।"
+   }
+  },
+  {
+   "id": "w-cakar-ayam",
+   "ms": "cakar ayam",
+   "en": "messy handwriting",
+   "bn": "হিজিবিজি লেখা",
+   "say": "chah-kah ah-yahm",
+   "level": 3,
+   "position": 349,
+   "lesson": "i02-l2",
+   "example": {
+    "ms": "Tulisan doktor itu macam cakar ayam.",
+    "en": "That doctor's writing looks like chicken scratches.",
+    "bn": "ওই ডাক্তারের লেখা একদম হিজিবিজি।"
+   }
+  },
+  {
+   "id": "w-besar-hati",
+   "ms": "besar hati",
+   "en": "proud and happy",
+   "bn": "গর্বিত ও আনন্দিত",
+   "say": "buh-sah hah-tee",
+   "level": 3,
+   "position": 350,
+   "lesson": "i02-l2",
+   "example": {
+    "ms": "Kami besar hati menerima anda.",
+    "en": "We are proud and happy to welcome you.",
+    "bn": "আপনাকে স্বাগত জানাতে পেরে আমরা আনন্দিত।"
+   }
+  },
+  {
+   "id": "w-nak",
+   "ms": "nak",
+   "en": "to want (everyday)",
+   "bn": "চাওয়া (কথ্য)",
+   "say": "nahk",
+   "level": 3,
+   "position": 384,
+   "lesson": "i07-l1",
+   "example": {
+    "ms": "Saya nak balik dulu.",
+    "en": "I am heading home now.",
+    "bn": "আমি এখন বাড়ি যাচ্ছি।"
+   }
+  },
+  {
+   "id": "w-hendak",
+   "ms": "hendak",
+   "en": "to want (standard)",
+   "bn": "চাওয়া (প্রমিত)",
+   "say": "huhn-dahk",
+   "level": 3,
+   "position": 385,
+   "lesson": "i07-l1",
+   "example": {
+    "ms": "Saya hendak membuat aduan.",
+    "en": "I want to make a complaint.",
+    "bn": "আমি একটা অভিযোগ করতে চাই।"
+   }
+  },
+  {
+   "id": "w-macam-mana",
+   "ms": "macam mana",
+   "en": "how (everyday)",
+   "bn": "কেমন করে (কথ্য)",
+   "say": "mah-chahm mah-nuh",
+   "level": 3,
+   "position": 386,
+   "lesson": "i07-l1",
+   "example": {
+    "ms": "Macam mana nak buat ini?",
+    "en": "How do you do this?",
+    "bn": "এটা কীভাবে করে?"
+   }
+  },
+  {
+   "id": "w-mengapa",
+   "ms": "mengapa",
+   "en": "why (standard)",
+   "bn": "কেন (প্রমিত)",
+   "say": "muh-ngah-puh",
+   "level": 3,
+   "position": 387,
+   "lesson": "i07-l1",
+   "example": {
+    "ms": "Mengapa jalan ini ditutup?",
+    "en": "Why is this road closed?",
+    "bn": "এই রাস্তাটা বন্ধ কেন?"
+   }
+  },
+  {
+   "id": "w-anda",
+   "ms": "anda",
+   "en": "you (in notices and ads)",
+   "bn": "আপনি (বিজ্ঞাপনে)",
+   "say": "ahn-duh",
+   "level": 3,
+   "position": 388,
+   "lesson": "i07-l1",
+   "example": {
+    "ms": "Sila masukkan nombor anda.",
+    "en": "Please enter your number.",
+    "bn": "আপনার নম্বর লিখুন।"
+   }
+  },
+  {
+   "id": "w-budaya",
+   "ms": "budaya",
+   "en": "culture",
+   "bn": "সংস্কৃতি",
+   "say": "boo-dah-yuh",
+   "level": 3,
+   "position": 415,
+   "lesson": "i10-l2",
+   "example": {
+    "ms": "Saya suka budaya Malaysia.",
+    "en": "I like Malaysian culture.",
+    "bn": "আমি মালয়েশিয়ার সংস্কৃতি পছন্দ করি।"
+   }
+  },
+  {
+   "id": "w-masyarakat",
+   "ms": "masyarakat",
+   "en": "society, community",
+   "bn": "সমাজ",
+   "say": "mah-shah-rah-kaht",
+   "level": 3,
+   "position": 416,
+   "lesson": "i10-l2",
+   "example": {
+    "ms": "Masyarakat di sini hidup bersama.",
+    "en": "The community here lives together.",
+    "bn": "এখানকার সমাজ মিলেমিশে থাকে।"
+   }
+  },
+  {
+   "id": "w-sambut",
+   "ms": "sambut",
+   "en": "to celebrate, to welcome",
+   "bn": "উদযাপন করা",
+   "say": "sahm-boht",
+   "level": 3,
+   "position": 417,
+   "lesson": "i10-l2",
+   "example": {
+    "ms": "Kami sambut Tahun Baharu Cina di Ipoh.",
+    "en": "We celebrate Chinese New Year in Ipoh.",
+    "bn": "আমরা ইপোতে চীনা নববর্ষ উদযাপন করি।"
+   }
+  },
+  {
+   "id": "w-pelbagai",
+   "ms": "pelbagai",
+   "en": "various, all kinds of",
+   "bn": "নানা রকম",
+   "say": "puhl-bah-gye",
+   "level": 3,
+   "position": 418,
+   "lesson": "i10-l2",
+   "example": {
+    "ms": "Ada pelbagai jenis makanan.",
+    "en": "There are all kinds of food.",
+    "bn": "নানা রকম খাবার আছে।"
+   }
   }
  ]
 }

@@ -570,6 +570,186 @@
     "en": "It rains heavily in December.",
     "bn": "ডিসেম্বরে ভারী বৃষ্টি হয়।"
    }
+  },
+  {
+   "id": "w-pukul",
+   "ms": "pukul",
+   "en": "o'clock",
+   "bn": "টা (ঘড়ির সময়)",
+   "say": "poo-kohl",
+   "level": 2,
+   "position": 207,
+   "lesson": "e02-l1",
+   "example": {
+    "ms": "Sekarang pukul dua.",
+    "en": "It is two o'clock now.",
+    "bn": "এখন দুইটা বাজে।"
+   }
+  },
+  {
+   "id": "w-jam",
+   "ms": "jam",
+   "en": "hour, clock",
+   "bn": "ঘণ্টা, ঘড়ি",
+   "say": "jahm",
+   "level": 2,
+   "position": 208,
+   "lesson": "e02-l1",
+   "example": {
+    "ms": "Saya tunggu dua jam.",
+    "en": "I waited for two hours.",
+    "bn": "আমি দুই ঘণ্টা অপেক্ষা করেছি।"
+   }
+  },
+  {
+   "id": "w-minit",
+   "ms": "minit",
+   "en": "minute",
+   "bn": "মিনিট",
+   "say": "mee-neet",
+   "level": 2,
+   "position": 209,
+   "lesson": "e02-l1",
+   "example": {
+    "ms": "Tunggu sepuluh minit lagi.",
+    "en": "Wait ten more minutes.",
+    "bn": "আরও দশ মিনিট অপেক্ষা করুন।"
+   }
+  },
+  {
+   "id": "w-setengah",
+   "ms": "setengah",
+   "en": "half",
+   "bn": "অর্ধেক, সাড়ে",
+   "say": "suh-tuh-ngah",
+   "level": 2,
+   "position": 210,
+   "lesson": "e02-l1",
+   "example": {
+    "ms": "Mesyuarat mula pukul tiga setengah.",
+    "en": "The meeting starts at half past three.",
+    "bn": "মিটিং সাড়ে তিনটায় শুরু হবে।"
+   }
+  },
+  {
+   "id": "w-suku",
+   "ms": "suku",
+   "en": "quarter",
+   "bn": "সোয়া, চারভাগের এক",
+   "say": "soo-koo",
+   "level": 2,
+   "position": 211,
+   "lesson": "e02-l1",
+   "example": {
+    "ms": "Bas datang pukul lapan suku.",
+    "en": "The bus comes at a quarter past eight.",
+    "bn": "বাস সোয়া আটটায় আসে।"
+   }
+  },
+  {
+   "id": "w-sekarang",
+   "ms": "sekarang",
+   "en": "now",
+   "bn": "এখন",
+   "say": "suh-kah-rahng",
+   "level": 2,
+   "position": 212,
+   "lesson": "e02-l1",
+   "example": {
+    "ms": "Saya sibuk sekarang.",
+    "en": "I am busy now.",
+    "bn": "আমি এখন ব্যস্ত।"
+   }
+  },
+  {
+   "id": "w-semalam",
+   "ms": "semalam",
+   "en": "yesterday",
+   "bn": "গতকাল",
+   "say": "suh-mah-lahm",
+   "level": 2,
+   "position": 213,
+   "lesson": "e02-l2",
+   "example": {
+    "ms": "Semalam hujan lebat.",
+    "en": "It rained heavily yesterday.",
+    "bn": "গতকাল ভারী বৃষ্টি হয়েছিল।"
+   }
+  },
+  {
+   "id": "w-esok",
+   "ms": "esok",
+   "en": "tomorrow",
+   "bn": "আগামীকাল",
+   "say": "eh-sohk",
+   "level": 2,
+   "position": 214,
+   "lesson": "e02-l2",
+   "example": {
+    "ms": "Esok saya cuti.",
+    "en": "Tomorrow I am on leave.",
+    "bn": "আগামীকাল আমার ছুটি।"
+   }
+  },
+  {
+   "id": "w-minggu",
+   "ms": "minggu",
+   "en": "week",
+   "bn": "সপ্তাহ",
+   "say": "meeng-goo",
+   "level": 2,
+   "position": 215,
+   "lesson": "e02-l2",
+   "example": {
+    "ms": "Saya sampai minggu lepas.",
+    "en": "I arrived last week.",
+    "bn": "আমি গত সপ্তাহে পৌঁছেছি।"
+   }
+  },
+  {
+   "id": "w-tarikh",
+   "ms": "tarikh",
+   "en": "date",
+   "bn": "তারিখ",
+   "say": "tah-rehkh",
+   "level": 2,
+   "position": 216,
+   "lesson": "e02-l2",
+   "example": {
+    "ms": "Apa tarikh hari ini?",
+    "en": "What is the date today?",
+    "bn": "আজ কত তারিখ?"
+   }
+  },
+  {
+   "id": "w-hari-jadi",
+   "ms": "hari jadi",
+   "en": "birthday",
+   "bn": "জন্মদিন",
+   "say": "hah-ree jah-dee",
+   "level": 2,
+   "position": 217,
+   "lesson": "e02-l2",
+   "example": {
+    "ms": "Selamat hari jadi, Mei!",
+    "en": "Happy birthday, Mei!",
+    "bn": "শুভ জন্মদিন, মেই!"
+   }
+  },
+  {
+   "id": "w-cuti",
+   "ms": "cuti",
+   "en": "holiday, leave",
+   "bn": "ছুটি",
+   "say": "choo-tee",
+   "level": 2,
+   "position": 218,
+   "lesson": "e02-l2",
+   "example": {
+    "ms": "Sekolah cuti dua minggu.",
+    "en": "School is on holiday for two weeks.",
+    "bn": "স্কুল দুই সপ্তাহ ছুটি।"
+   }
   }
  ]
 }

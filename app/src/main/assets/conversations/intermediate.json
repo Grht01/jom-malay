@@ -1,3 +1,478 @@
 {
- "conversations": []
+ "conversations": [
+  {
+   "id": "c23",
+   "title": "Will the trip go ahead?",
+   "setting": "Two friends talk about the rain",
+   "formal": false,
+   "category": "grammar",
+   "lines": [
+    {
+     "who": "Ravi",
+     "ms": "Kalau esok hujan, kita pergi juga tak?",
+     "en": "If it rains tomorrow, are we still going?",
+     "bn": "কাল বৃষ্টি হলে কি আমরা তবু যাব?"
+    },
+    {
+     "who": "Hana",
+     "ms": "Kalau hujan renyai saja, kita pergi.",
+     "en": "If it is only a drizzle, we will go.",
+     "bn": "শুধু ঝিরিঝিরি বৃষ্টি হলে যাব।"
+    },
+    {
+     "who": "Ravi",
+     "ms": "Kalau lebat?",
+     "en": "And if it is heavy?",
+     "bn": "আর জোরে হলে?"
+    },
+    {
+     "who": "Hana",
+     "ms": "Kita tunggu sampai berhenti supaya selamat.",
+     "en": "We will wait until it stops, to be safe.",
+     "bn": "নিরাপদ থাকতে থামা পর্যন্ত অপেক্ষা করব।"
+    },
+    {
+     "who": "Ravi",
+     "ms": "Betul juga. Walaupun lambat, janji sampai.",
+     "en": "Good point. Even if it is slow, at least we get there.",
+     "bn": "ঠিক বলেছ। দেরি হলেও পৌঁছালেই হলো।"
+    }
+   ],
+   "lesson": "i01-l2",
+   "level": 3,
+   "position": 23
+  },
+  {
+   "id": "c24",
+   "title": "A gift from Kelantan",
+   "setting": "Siti comes back from a trip",
+   "formal": false,
+   "category": "expressions",
+   "lines": [
+    {
+     "who": "Siti",
+     "ms": "Nah, buah tangan dari Kelantan.",
+     "en": "Here, a small gift from Kelantan.",
+     "bn": "এই নাও, কেলানতান থেকে তোমার জন্য উপহার।"
+    },
+    {
+     "who": "Mei",
+     "ms": "Alamak, susah-susah saja!",
+     "en": "Oh, you should not have!",
+     "bn": "আরে, এত কষ্ট করতে গেলে কেন!"
+    },
+    {
+     "who": "Siti",
+     "ms": "Tak susah pun. Ini serunding daging.",
+     "en": "It was no trouble. It is spiced beef floss.",
+     "bn": "কোনো কষ্ট না। এটা সেরুনডিং, মসলা দেওয়া মাংস।"
+    },
+    {
+     "who": "Mei",
+     "ms": "Wah, memang kegemaran saya!",
+     "en": "Wow, this really is my favorite!",
+     "bn": "বাহ, এটা তো আমার আসলেই প্রিয়!"
+    },
+    {
+     "who": "Siti",
+     "ms": "Makan dengan nasi panas, sedap betul.",
+     "en": "Eat it with hot rice, it is so good.",
+     "bn": "গরম ভাত দিয়ে খাও, দারুণ লাগবে।"
+    }
+   ],
+   "lesson": "i02-l2",
+   "level": 3,
+   "position": 24
+  },
+  {
+   "id": "c25",
+   "title": "The report is due",
+   "setting": "Puan Lim checks on a report",
+   "formal": true,
+   "category": "work",
+   "lines": [
+    {
+     "who": "Puan Lim",
+     "ms": "Encik Farid, laporan bulan ini sudah siap?",
+     "en": "Mr. Farid, is this month's report ready?",
+     "bn": "ফরিদ সাহেব, এই মাসের প্রতিবেদন কি তৈরি?"
+    },
+    {
+     "who": "Farid",
+     "ms": "Hampir siap, puan. Saya perlukan data daripada bahagian jualan.",
+     "en": "Almost, madam. I need data from the sales department.",
+     "bn": "প্রায় তৈরি, ম্যাডাম। বিক্রয় বিভাগের তথ্য লাগবে।"
+    },
+    {
+     "who": "Puan Lim",
+     "ms": "Bila mereka akan hantar?",
+     "en": "When will they send it?",
+     "bn": "ওরা কখন পাঠাবে?"
+    },
+    {
+     "who": "Farid",
+     "ms": "Petang ini. Saya akan siapkan laporan itu malam ini.",
+     "en": "This afternoon. I will finish the report tonight.",
+     "bn": "আজ বিকালে। আমি আজ রাতে শেষ করে ফেলব।"
+    },
+    {
+     "who": "Puan Lim",
+     "ms": "Baik. Tarikh akhir ialah esok, pukul sembilan pagi.",
+     "en": "Good. The deadline is tomorrow at nine in the morning.",
+     "bn": "ঠিক আছে। শেষ সময় কাল সকাল নয়টা।"
+    },
+    {
+     "who": "Farid",
+     "ms": "Baik, puan. Terima kasih.",
+     "en": "Understood, madam. Thank you.",
+     "bn": "জি, ম্যাডাম। ধন্যবাদ।"
+    }
+   ],
+   "lesson": "i03-l1",
+   "level": 3,
+   "position": 25
+  },
+  {
+   "id": "c26",
+   "title": "Checking in",
+   "setting": "Rahat arrives at a hotel in Langkawi",
+   "formal": true,
+   "category": "travel",
+   "lines": [
+    {
+     "who": "Rahat",
+     "ms": "Selamat petang. Saya ada tempahan atas nama Rahat.",
+     "en": "Good afternoon. I have a booking under the name Rahat.",
+     "bn": "শুভ বিকাল। রাহাত নামে আমার একটা বুকিং আছে।"
+    },
+    {
+     "who": "Petugas",
+     "ms": "Selamat datang, encik. Untuk tiga malam, betul?",
+     "en": "Welcome, sir. For three nights, correct?",
+     "bn": "স্বাগতম, স্যার। তিন রাতের জন্য, তাই তো?"
+    },
+    {
+     "who": "Rahat",
+     "ms": "Ya, betul. Sarapan termasuk?",
+     "en": "Yes, correct. Is breakfast included?",
+     "bn": "হ্যাঁ, ঠিক। নাশতা কি অন্তর্ভুক্ত?"
+    },
+    {
+     "who": "Petugas",
+     "ms": "Termasuk, dari pukul tujuh hingga sepuluh.",
+     "en": "Yes, from seven to ten.",
+     "bn": "হ্যাঁ, সাতটা থেকে দশটা পর্যন্ত।"
+    },
+    {
+     "who": "Rahat",
+     "ms": "Bagus. Ada Wi-Fi di dalam bilik?",
+     "en": "Great. Is there Wi-Fi in the room?",
+     "bn": "দারুণ। ঘরে কি ওয়াই-ফাই আছে?"
+    },
+    {
+     "who": "Petugas",
+     "ms": "Ada. Ini kunci dan kata laluannya.",
+     "en": "Yes. Here are the key and the password.",
+     "bn": "আছে। এই নিন চাবি আর পাসওয়ার্ড।"
+    }
+   ],
+   "lesson": "i04-l1",
+   "level": 3,
+   "position": 26
+  },
+  {
+   "id": "c27",
+   "title": "City or village?",
+   "setting": "Nurul and Kumar compare lives",
+   "formal": false,
+   "category": "conversation",
+   "lines": [
+    {
+     "who": "Nurul",
+     "ms": "Awak lebih suka tinggal di bandar atau di kampung?",
+     "en": "Do you prefer living in the city or in a village?",
+     "bn": "তুমি শহরে থাকতে বেশি পছন্দ করো, নাকি গ্রামে?"
+    },
+    {
+     "who": "Kumar",
+     "ms": "Saya rasa kampung lebih tenang.",
+     "en": "I think the village is more peaceful.",
+     "bn": "আমার মনে হয় গ্রাম বেশি শান্ত।"
+    },
+    {
+     "who": "Nurul",
+     "ms": "Betul, tetapi di bandar lebih banyak peluang kerja.",
+     "en": "True, but there are more job opportunities in the city.",
+     "bn": "ঠিক, কিন্তু শহরে কাজের সুযোগ বেশি।"
+    },
+    {
+     "who": "Kumar",
+     "ms": "Saya setuju. Cuma jalan raya selalu sesak.",
+     "en": "I agree. It is just that the roads are always jammed.",
+     "bn": "একমত। শুধু রাস্তায় সবসময় জ্যাম।"
+    },
+    {
+     "who": "Nurul",
+     "ms": "Jadi, kerja di bandar dan berehat di kampung!",
+     "en": "So, work in the city and rest in the village!",
+     "bn": "তাহলে শহরে কাজ, আর গ্রামে বিশ্রাম!"
+    },
+    {
+     "who": "Kumar",
+     "ms": "Cadangan yang bagus!",
+     "en": "What a good suggestion!",
+     "bn": "দারুণ প্রস্তাব!"
+    }
+   ],
+   "lesson": "i05-l1",
+   "level": 3,
+   "position": 27
+  },
+  {
+   "id": "c28",
+   "title": "Applying for a library card",
+   "setting": "Hana goes to the public library",
+   "formal": true,
+   "category": "work",
+   "lines": [
+    {
+     "who": "Hana",
+     "ms": "Selamat pagi. Saya mahu memohon kad perpustakaan.",
+     "en": "Good morning. I want to apply for a library card.",
+     "bn": "শুভ সকাল। আমি লাইব্রেরি কার্ডের আবেদন করতে চাই।"
+    },
+    {
+     "who": "Petugas",
+     "ms": "Sila isi borang ini, cik.",
+     "en": "Please fill in this form, miss.",
+     "bn": "এই ফরমটা পূরণ করুন, ম্যাডাম।"
+    },
+    {
+     "who": "Hana",
+     "ms": "Apa lagi yang saya perlukan?",
+     "en": "What else do I need?",
+     "bn": "আমার আর কী লাগবে?"
+    },
+    {
+     "who": "Petugas",
+     "ms": "Satu salinan kad pengenalan dan sekeping gambar.",
+     "en": "One copy of your identity card and one photo.",
+     "bn": "পরিচয়পত্রের একটা কপি আর একটা ছবি।"
+    },
+    {
+     "who": "Hana",
+     "ms": "Boleh saya tahu bila kad itu siap?",
+     "en": "May I know when the card will be ready?",
+     "bn": "কার্ডটা কবে তৈরি হবে জানতে পারি?"
+    },
+    {
+     "who": "Petugas",
+     "ms": "Dalam masa tiga hari bekerja.",
+     "en": "Within three working days.",
+     "bn": "তিন কার্যদিবসের মধ্যে।"
+    }
+   ],
+   "lesson": "i06-l1",
+   "level": 3,
+   "position": 28
+  },
+  {
+   "id": "c29",
+   "title": "The same question twice",
+   "setting": "Amir asks a friend, then an officer",
+   "formal": true,
+   "category": "expressions",
+   "lines": [
+    {
+     "who": "Amir",
+     "ms": "Weh, macam mana nak pergi pejabat pos?",
+     "en": "Hey, how do I get to the post office?",
+     "bn": "এই, পোস্ট অফিসে কীভাবে যাব?"
+    },
+    {
+     "who": "Zul",
+     "ms": "Entah. Cuba tanya pegawai tu.",
+     "en": "No idea. Try asking that officer.",
+     "bn": "জানি না। ওই অফিসারকে জিজ্ঞেস করো।"
+    },
+    {
+     "who": "Amir",
+     "ms": "Maaf, encik. Bagaimana hendak ke pejabat pos?",
+     "en": "Excuse me, sir. How do I get to the post office?",
+     "bn": "মাফ করবেন, স্যার। পোস্ট অফিসে কীভাবে যাব?"
+    },
+    {
+     "who": "Pegawai",
+     "ms": "Jalan terus, encik. Pejabat pos di sebelah bank.",
+     "en": "Go straight on, sir. The post office is next to the bank.",
+     "bn": "সোজা যান। পোস্ট অফিস ব্যাংকের পাশে।"
+    },
+    {
+     "who": "Amir",
+     "ms": "Terima kasih banyak, encik.",
+     "en": "Thank you very much, sir.",
+     "bn": "অনেক ধন্যবাদ, স্যার।"
+    }
+   ],
+   "lesson": "i07-l1",
+   "level": 3,
+   "position": 29
+  },
+  {
+   "id": "c30",
+   "title": "Made in Malaysia",
+   "setting": "A guide talks about batik",
+   "formal": true,
+   "category": "grammar",
+   "lines": [
+    {
+     "who": "Pemandu",
+     "ms": "Kain ini ialah batik, puan.",
+     "en": "This cloth is batik, madam.",
+     "bn": "এই কাপড়টা বাটিক, ম্যাডাম।"
+    },
+    {
+     "who": "Pelawat",
+     "ms": "Cantiknya! Bagaimana kain ini dibuat?",
+     "en": "How beautiful! How is this cloth made?",
+     "bn": "কী সুন্দর! কাপড়টা কীভাবে তৈরি হয়?"
+    },
+    {
+     "who": "Pemandu",
+     "ms": "Corak dilukis dengan lilin, kemudian kain diwarnakan.",
+     "en": "The pattern is drawn with wax, and then the cloth is dyed.",
+     "bn": "মোম দিয়ে নকশা আঁকা হয়, তারপর কাপড় রং করা হয়।"
+    },
+    {
+     "who": "Pelawat",
+     "ms": "Semuanya dibuat dengan tangan?",
+     "en": "Is all of it made by hand?",
+     "bn": "সবই হাতে তৈরি?"
+    },
+    {
+     "who": "Pemandu",
+     "ms": "Ya, oleh pembatik di Terengganu.",
+     "en": "Yes, by batik makers in Terengganu.",
+     "bn": "হ্যাঁ, তেরেংগানুর বাটিক শিল্পীরা তৈরি করেন।"
+    }
+   ],
+   "lesson": "i08-l2",
+   "level": 3,
+   "position": 30
+  },
+  {
+   "id": "c31",
+   "title": "What is the matter?",
+   "setting": "Rahat sees a doctor",
+   "formal": true,
+   "category": "conversation",
+   "lines": [
+    {
+     "who": "Doktor",
+     "ms": "Selamat pagi. Sakit apa hari ini?",
+     "en": "Good morning. What is the matter today?",
+     "bn": "শুভ সকাল। আজ কী সমস্যা?"
+    },
+    {
+     "who": "Rahat",
+     "ms": "Selamat pagi, doktor. Saya demam dan sakit kepala.",
+     "en": "Good morning, doctor. I have a fever and a headache.",
+     "bn": "শুভ সকাল, ডাক্তার। আমার জ্বর আর মাথাব্যথা।"
+    },
+    {
+     "who": "Doktor",
+     "ms": "Sudah berapa hari?",
+     "en": "For how many days?",
+     "bn": "কত দিন ধরে?"
+    },
+    {
+     "who": "Rahat",
+     "ms": "Dua hari. Semalam saya tidak boleh tidur.",
+     "en": "Two days. I could not sleep yesterday.",
+     "bn": "দুই দিন। গতকাল ঘুমাতে পারিনি।"
+    },
+    {
+     "who": "Doktor",
+     "ms": "Ada alah kepada apa-apa ubat?",
+     "en": "Are you allergic to any medicine?",
+     "bn": "কোনো ওষুধে অ্যালার্জি আছে?"
+    },
+    {
+     "who": "Rahat",
+     "ms": "Tidak ada, doktor.",
+     "en": "No, doctor.",
+     "bn": "না, ডাক্তার।"
+    },
+    {
+     "who": "Doktor",
+     "ms": "Baik. Saya akan periksa encik dahulu. Banyakkan minum air dan berehat.",
+     "en": "All right. I will examine you first. Drink plenty of water and rest.",
+     "bn": "ঠিক আছে। আগে আপনাকে দেখি। বেশি করে পানি খান আর বিশ্রাম নিন।"
+    },
+    {
+     "who": "Rahat",
+     "ms": "Baik, doktor. Terima kasih.",
+     "en": "Yes, doctor. Thank you.",
+     "bn": "জি, ডাক্তার। ধন্যবাদ।"
+    }
+   ],
+   "lesson": "i09-l1",
+   "level": 3,
+   "position": 31
+  },
+  {
+   "id": "c32",
+   "title": "Visiting for Hari Raya",
+   "setting": "Mei visits Aina's family",
+   "formal": false,
+   "category": "family",
+   "lines": [
+    {
+     "who": "Mei",
+     "ms": "Selamat Hari Raya, mak cik!",
+     "en": "Happy Hari Raya, auntie!",
+     "bn": "ঈদ মোবারক, খালা!"
+    },
+    {
+     "who": "Mak cik",
+     "ms": "Selamat Hari Raya, Mei! Jemput masuk.",
+     "en": "Happy Hari Raya, Mei! Come in.",
+     "bn": "ঈদ মোবারক, মেই! ভেতরে এসো।"
+    },
+    {
+     "who": "Mei",
+     "ms": "Terima kasih. Ini ada sedikit buah tangan.",
+     "en": "Thank you. Here is a small gift.",
+     "bn": "ধন্যবাদ। এই সামান্য উপহার।"
+    },
+    {
+     "who": "Mak cik",
+     "ms": "Susah-susah saja. Jemput makan, ada rendang dan ketupat.",
+     "en": "You should not have. Please eat, there is rendang and ketupat.",
+     "bn": "এত কষ্ট করলে কেন। খাও, রেনদাং আর কেতুপাত আছে।"
+    },
+    {
+     "who": "Mei",
+     "ms": "Sedapnya rendang ini! Mak cik masak sendiri?",
+     "en": "This rendang is delicious! Did you cook it yourself, auntie?",
+     "bn": "রেনদাংটা দারুণ! খালা নিজে রেঁধেছেন?"
+    },
+    {
+     "who": "Mak cik",
+     "ms": "Ya, resipi nenek Aina. Tambah lagi!",
+     "en": "Yes, it is Aina's grandmother's recipe. Have some more!",
+     "bn": "হ্যাঁ, আইনার নানির রেসিপি। আরও নাও!"
+    },
+    {
+     "who": "Mei",
+     "ms": "Terima kasih, mak cik. Saya sudah kenyang!",
+     "en": "Thank you, auntie. I am already full!",
+     "bn": "ধন্যবাদ, খালা। আমার পেট ভরে গেছে!"
+    }
+   ],
+   "lesson": "i09-l2",
+   "level": 3,
+   "position": 32
+  }
+ ]
 }

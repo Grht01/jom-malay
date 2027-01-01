@@ -540,6 +540,696 @@
     "en": "We are going to the market.",
     "bn": "আমরা বাজারে যাচ্ছি।"
    }
+  },
+  {
+   "id": "w-buat",
+   "ms": "buat",
+   "en": "to do, to make",
+   "bn": "করা, বানানো",
+   "say": "boo-aht",
+   "level": 2,
+   "position": 289,
+   "lesson": "e09-l1",
+   "example": {
+    "ms": "Kakak buat kek coklat.",
+    "en": "My older sister is making a chocolate cake.",
+    "bn": "আপু চকলেট কেক বানাচ্ছে।"
+   }
+  },
+  {
+   "id": "w-beri",
+   "ms": "beri",
+   "en": "to give",
+   "bn": "দেওয়া",
+   "say": "buh-ree",
+   "level": 2,
+   "position": 290,
+   "lesson": "e09-l1",
+   "example": {
+    "ms": "Nenek beri saya duit raya.",
+    "en": "Grandmother gave me festive money.",
+    "bn": "নানি আমাকে ঈদের সালামি দিয়েছেন।"
+   }
+  },
+  {
+   "id": "w-ambil",
+   "ms": "ambil",
+   "en": "to take",
+   "bn": "নেওয়া",
+   "say": "ahm-beel",
+   "level": 2,
+   "position": 291,
+   "lesson": "e09-l1",
+   "example": {
+    "ms": "Saya ambil gambar pantai.",
+    "en": "I took a picture of the beach.",
+    "bn": "আমি সৈকতের ছবি তুলেছি।"
+   }
+  },
+  {
+   "id": "w-cari",
+   "ms": "cari",
+   "en": "to look for",
+   "bn": "খোঁজা",
+   "say": "chah-ree",
+   "level": 2,
+   "position": 292,
+   "lesson": "e09-l1",
+   "example": {
+    "ms": "Dia cari kerja baharu.",
+    "en": "He is looking for a new job.",
+    "bn": "সে নতুন চাকরি খুঁজছে।"
+   }
+  },
+  {
+   "id": "w-guna",
+   "ms": "guna",
+   "en": "to use",
+   "bn": "ব্যবহার করা",
+   "say": "goo-nuh",
+   "level": 2,
+   "position": 293,
+   "lesson": "e09-l1",
+   "example": {
+    "ms": "Boleh guna telefon awak?",
+    "en": "May I use your phone?",
+    "bn": "তোমার ফোনটা ব্যবহার করতে পারি?"
+   }
+  },
+  {
+   "id": "w-tunggu",
+   "ms": "tunggu",
+   "en": "to wait",
+   "bn": "অপেক্ষা করা",
+   "say": "toong-goo",
+   "level": 2,
+   "position": 294,
+   "lesson": "e09-l1",
+   "example": {
+    "ms": "Mereka tunggu bas.",
+    "en": "They are waiting for the bus.",
+    "bn": "তারা বাসের জন্য অপেক্ষা করছে।"
+   }
+  },
+  {
+   "id": "w-bercakap",
+   "ms": "bercakap",
+   "en": "to speak",
+   "bn": "কথা বলা",
+   "say": "buhr-chah-kahp",
+   "level": 2,
+   "position": 295,
+   "lesson": "e09-l2",
+   "example": {
+    "ms": "Dia bercakap dengan guru.",
+    "en": "She is speaking with the teacher.",
+    "bn": "সে শিক্ষকের সাথে কথা বলছে।"
+   }
+  },
+  {
+   "id": "w-tanya",
+   "ms": "tanya",
+   "en": "to ask",
+   "bn": "জিজ্ঞেস করা",
+   "say": "tah-nyuh",
+   "level": 2,
+   "position": 296,
+   "lesson": "e09-l2",
+   "example": {
+    "ms": "Boleh saya tanya sesuatu?",
+    "en": "May I ask something?",
+    "bn": "একটা কথা জিজ্ঞেস করতে পারি?"
+   }
+  },
+  {
+   "id": "w-jawab",
+   "ms": "jawab",
+   "en": "to answer",
+   "bn": "উত্তর দেওয়া",
+   "say": "jah-wahb",
+   "level": 2,
+   "position": 297,
+   "lesson": "e09-l2",
+   "example": {
+    "ms": "Dia tidak jawab telefon.",
+    "en": "He is not answering the phone.",
+    "bn": "সে ফোন ধরছে না।"
+   }
+  },
+  {
+   "id": "w-bantu",
+   "ms": "bantu",
+   "en": "to help",
+   "bn": "সাহায্য করা",
+   "say": "bahn-too",
+   "level": 2,
+   "position": 298,
+   "lesson": "e09-l2",
+   "example": {
+    "ms": "Saya bantu ibu di dapur.",
+    "en": "I help my mother in the kitchen.",
+    "bn": "আমি রান্নাঘরে মাকে সাহায্য করি।"
+   }
+  },
+  {
+   "id": "w-ingat",
+   "ms": "ingat",
+   "en": "to remember",
+   "bn": "মনে রাখা",
+   "say": "ee-ngaht",
+   "level": 2,
+   "position": 299,
+   "lesson": "e09-l2",
+   "example": {
+    "ms": "Saya ingat nama dia.",
+    "en": "I remember her name.",
+    "bn": "আমার তার নাম মনে আছে।"
+   }
+  },
+  {
+   "id": "w-lupa",
+   "ms": "lupa",
+   "en": "to forget",
+   "bn": "ভুলে যাওয়া",
+   "say": "loo-puh",
+   "level": 2,
+   "position": 300,
+   "lesson": "e09-l2",
+   "example": {
+    "ms": "Saya lupa kata laluan.",
+    "en": "I forgot the password.",
+    "bn": "আমি পাসওয়ার্ড ভুলে গেছি।"
+   }
+  },
+  {
+   "id": "w-sudah",
+   "ms": "sudah",
+   "en": "already, done",
+   "bn": "হয়ে গেছে, ইতিমধ্যে",
+   "say": "soo-dah",
+   "level": 2,
+   "position": 301,
+   "lesson": "e10-l1",
+   "example": {
+    "ms": "Saya sudah makan.",
+    "en": "I have already eaten.",
+    "bn": "আমি খেয়ে ফেলেছি।"
+   }
+  },
+  {
+   "id": "w-telah",
+   "ms": "telah",
+   "en": "already (formal)",
+   "bn": "ইতিমধ্যে (আনুষ্ঠানিক)",
+   "say": "tuh-lah",
+   "level": 2,
+   "position": 302,
+   "lesson": "e10-l1",
+   "example": {
+    "ms": "Menteri telah tiba.",
+    "en": "The minister has arrived.",
+    "bn": "মন্ত্রী এসে পৌঁছেছেন।"
+   }
+  },
+  {
+   "id": "w-sedang",
+   "ms": "sedang",
+   "en": "in the middle of doing",
+   "bn": "করছে (চলমান)",
+   "say": "suh-dahng",
+   "level": 2,
+   "position": 303,
+   "lesson": "e10-l1",
+   "example": {
+    "ms": "Ali sedang mandi.",
+    "en": "Ali is taking a shower.",
+    "bn": "আলি গোসল করছে।"
+   }
+  },
+  {
+   "id": "w-masih",
+   "ms": "masih",
+   "en": "still",
+   "bn": "এখনও (চলছে)",
+   "say": "mah-seh",
+   "level": 2,
+   "position": 304,
+   "lesson": "e10-l1",
+   "example": {
+    "ms": "Hujan masih turun.",
+    "en": "It is still raining.",
+    "bn": "এখনও বৃষ্টি পড়ছে।"
+   }
+  },
+  {
+   "id": "w-belum",
+   "ms": "belum",
+   "en": "not yet",
+   "bn": "এখনও না",
+   "say": "buh-lohm",
+   "level": 2,
+   "position": 305,
+   "lesson": "e10-l1",
+   "example": {
+    "ms": "Saya belum siap.",
+    "en": "I am not ready yet.",
+    "bn": "আমি এখনও তৈরি না।"
+   }
+  },
+  {
+   "id": "w-akan",
+   "ms": "akan",
+   "en": "will",
+   "bn": "হবে (ভবিষ্যৎ)",
+   "say": "ah-kahn",
+   "level": 2,
+   "position": 306,
+   "lesson": "e10-l2",
+   "example": {
+    "ms": "Kami akan pindah.",
+    "en": "We will move.",
+    "bn": "আমরা বাসা বদলাব।"
+   }
+  },
+  {
+   "id": "w-tadi",
+   "ms": "tadi",
+   "en": "just now, earlier",
+   "bn": "একটু আগে",
+   "say": "tah-dee",
+   "level": 2,
+   "position": 307,
+   "lesson": "e10-l2",
+   "example": {
+    "ms": "Tadi Ali telefon.",
+    "en": "Ali called just now.",
+    "bn": "একটু আগে আলি ফোন করেছিল।"
+   }
+  },
+  {
+   "id": "w-nanti",
+   "ms": "nanti",
+   "en": "later",
+   "bn": "পরে",
+   "say": "nahn-tee",
+   "level": 2,
+   "position": 308,
+   "lesson": "e10-l2",
+   "example": {
+    "ms": "Saya telefon nanti.",
+    "en": "I will call later.",
+    "bn": "আমি পরে ফোন করব।"
+   }
+  },
+  {
+   "id": "w-sebelum",
+   "ms": "sebelum",
+   "en": "before",
+   "bn": "আগে (কোনো কিছুর)",
+   "say": "suh-buh-lohm",
+   "level": 2,
+   "position": 309,
+   "lesson": "e10-l2",
+   "example": {
+    "ms": "Basuh tangan sebelum makan.",
+    "en": "Wash your hands before eating.",
+    "bn": "খাওয়ার আগে হাত ধোও।"
+   }
+  },
+  {
+   "id": "w-selepas",
+   "ms": "selepas",
+   "en": "after",
+   "bn": "পরে (কোনো কিছুর)",
+   "say": "suh-luh-pahs",
+   "level": 2,
+   "position": 310,
+   "lesson": "e10-l2",
+   "example": {
+    "ms": "Kita jumpa selepas kelas.",
+    "en": "We will meet after class.",
+    "bn": "আমরা ক্লাসের পরে দেখা করব।"
+   }
+  },
+  {
+   "id": "w-dahulu",
+   "ms": "dahulu",
+   "en": "formerly, first",
+   "bn": "আগে, একসময়",
+   "say": "dah-hoo-loo",
+   "level": 2,
+   "position": 311,
+   "lesson": "e10-l2",
+   "example": {
+    "ms": "Dahulu saya tinggal di Melaka.",
+    "en": "I used to live in Melaka.",
+    "bn": "আগে আমি মেলাকায় থাকতাম।"
+   }
+  },
+  {
+   "id": "w-bukan",
+   "ms": "bukan",
+   "en": "not (before a noun)",
+   "bn": "নয়",
+   "say": "boo-kahn",
+   "level": 2,
+   "position": 312,
+   "lesson": "e11-l1",
+   "example": {
+    "ms": "Ini bukan beg saya.",
+    "en": "This is not my bag.",
+    "bn": "এটা আমার ব্যাগ নয়।"
+   }
+  },
+  {
+   "id": "w-tak",
+   "ms": "tak",
+   "en": "not (everyday)",
+   "bn": "না (কথ্য)",
+   "say": "tahk",
+   "level": 2,
+   "position": 313,
+   "lesson": "e11-l1",
+   "example": {
+    "ms": "Saya tak tahu.",
+    "en": "I do not know.",
+    "bn": "আমি জানি না।"
+   }
+  },
+  {
+   "id": "w-jangan",
+   "ms": "jangan",
+   "en": "do not",
+   "bn": "কোরো না",
+   "say": "jah-ngahn",
+   "level": 2,
+   "position": 314,
+   "lesson": "e11-l1",
+   "example": {
+    "ms": "Jangan risau.",
+    "en": "Do not worry.",
+    "bn": "চিন্তা কোরো না।"
+   }
+  },
+  {
+   "id": "w-tidak-pernah",
+   "ms": "tidak pernah",
+   "en": "never",
+   "bn": "কখনও না",
+   "say": "tee-dahk puhr-nah",
+   "level": 2,
+   "position": 315,
+   "lesson": "e11-l1",
+   "example": {
+    "ms": "Saya tidak pernah lewat.",
+    "en": "I am never late.",
+    "bn": "আমি কখনও দেরি করি না।"
+   }
+  },
+  {
+   "id": "w-betul",
+   "ms": "betul",
+   "en": "correct, true",
+   "bn": "সঠিক",
+   "say": "buh-tohl",
+   "level": 2,
+   "position": 316,
+   "lesson": "e11-l1",
+   "example": {
+    "ms": "Jawapan itu betul.",
+    "en": "That answer is correct.",
+    "bn": "ওই উত্তরটা সঠিক।"
+   }
+  },
+  {
+   "id": "w-salah",
+   "ms": "salah",
+   "en": "wrong",
+   "bn": "ভুল",
+   "say": "sah-lah",
+   "level": 2,
+   "position": 317,
+   "lesson": "e11-l1",
+   "example": {
+    "ms": "Nombor ini salah.",
+    "en": "This number is wrong.",
+    "bn": "এই নম্বরটা ভুল।"
+   }
+  },
+  {
+   "id": "w-kalau",
+   "ms": "kalau",
+   "en": "if (everyday)",
+   "bn": "যদি (কথ্য)",
+   "say": "kah-low",
+   "level": 3,
+   "position": 335,
+   "lesson": "i01-l1",
+   "example": {
+    "ms": "Kalau hujan, kita batalkan.",
+    "en": "If it rains, we will cancel.",
+    "bn": "বৃষ্টি হলে আমরা বাতিল করব।"
+   }
+  },
+  {
+   "id": "w-jika",
+   "ms": "jika",
+   "en": "if (standard)",
+   "bn": "যদি",
+   "say": "jee-kuh",
+   "level": 3,
+   "position": 336,
+   "lesson": "i01-l1",
+   "example": {
+    "ms": "Hubungi saya jika ada masalah.",
+    "en": "Contact me if there is a problem.",
+    "bn": "সমস্যা হলে আমাকে জানাবেন।"
+   }
+  },
+  {
+   "id": "w-apabila",
+   "ms": "apabila",
+   "en": "when (in a statement)",
+   "bn": "যখন",
+   "say": "ah-pah-bee-luh",
+   "level": 3,
+   "position": 337,
+   "lesson": "i01-l1",
+   "example": {
+    "ms": "Apabila sampai, sila telefon saya.",
+    "en": "When you arrive, please call me.",
+    "bn": "পৌঁছালে আমাকে ফোন করবেন।"
+   }
+  },
+  {
+   "id": "w-supaya",
+   "ms": "supaya",
+   "en": "so that",
+   "bn": "যাতে",
+   "say": "soo-pah-yuh",
+   "level": 3,
+   "position": 338,
+   "lesson": "i01-l1",
+   "example": {
+    "ms": "Dia belajar rajin supaya lulus.",
+    "en": "She studies hard so that she will pass.",
+    "bn": "সে মন দিয়ে পড়ে যাতে পাস করে।"
+   }
+  },
+  {
+   "id": "w-walaupun",
+   "ms": "walaupun",
+   "en": "although",
+   "bn": "যদিও",
+   "say": "wah-lah-oo-pohn",
+   "level": 3,
+   "position": 339,
+   "lesson": "i01-l2",
+   "example": {
+    "ms": "Walaupun penat, dia masih senyum.",
+    "en": "Although she is tired, she still smiles.",
+    "bn": "ক্লান্ত হলেও সে হাসে।"
+   }
+  },
+  {
+   "id": "w-sambil",
+   "ms": "sambil",
+   "en": "while (at the same time)",
+   "bn": "করতে করতে",
+   "say": "sahm-behl",
+   "level": 3,
+   "position": 340,
+   "lesson": "i01-l2",
+   "example": {
+    "ms": "Ayah memandu sambil dengar radio.",
+    "en": "Father drives while listening to the radio.",
+    "bn": "বাবা রেডিও শুনতে শুনতে গাড়ি চালান।"
+   }
+  },
+  {
+   "id": "w-oleh-itu",
+   "ms": "oleh itu",
+   "en": "therefore",
+   "bn": "তাই, সুতরাং",
+   "say": "oh-leh ee-too",
+   "level": 3,
+   "position": 341,
+   "lesson": "i01-l2",
+   "example": {
+    "ms": "Jalan ditutup. Oleh itu, kami lewat.",
+    "en": "The road was closed. Therefore, we were late.",
+    "bn": "রাস্তা বন্ধ ছিল। তাই আমাদের দেরি হয়েছে।"
+   }
+  },
+  {
+   "id": "w-yang",
+   "ms": "yang",
+   "en": "who, which, that",
+   "bn": "যে, যা",
+   "say": "yahng",
+   "level": 3,
+   "position": 342,
+   "lesson": "i01-l2",
+   "example": {
+    "ms": "Orang yang berdiri itu guru saya.",
+    "en": "The person who is standing there is my teacher.",
+    "bn": "যিনি দাঁড়িয়ে আছেন তিনি আমার শিক্ষক।"
+   }
+  },
+  {
+   "id": "w-membaca",
+   "ms": "membaca",
+   "en": "to read (standard form)",
+   "bn": "পড়া (প্রমিত রূপ)",
+   "say": "muhm-bah-chuh",
+   "level": 3,
+   "position": 393,
+   "lesson": "i08-l1",
+   "example": {
+    "ms": "Mereka sedang membaca surat khabar.",
+    "en": "They are reading the newspaper.",
+    "bn": "তারা খবরের কাগজ পড়ছে।"
+   }
+  },
+  {
+   "id": "w-pembaca",
+   "ms": "pembaca",
+   "en": "reader",
+   "bn": "পাঠক",
+   "say": "puhm-bah-chuh",
+   "level": 3,
+   "position": 394,
+   "lesson": "i08-l1",
+   "example": {
+    "ms": "Majalah ini ada ramai pembaca.",
+    "en": "This magazine has many readers.",
+    "bn": "এই ম্যাগাজিনের অনেক পাঠক আছে।"
+   }
+  },
+  {
+   "id": "w-makanan",
+   "ms": "makanan",
+   "en": "food",
+   "bn": "খাবার",
+   "say": "mah-kah-nahn",
+   "level": 3,
+   "position": 395,
+   "lesson": "i08-l1",
+   "example": {
+    "ms": "Makanan Malaysia kaya dengan rasa.",
+    "en": "Malaysian food is rich in flavor.",
+    "bn": "মালয়েশিয়ার খাবার স্বাদে ভরপুর।"
+   }
+  },
+  {
+   "id": "w-minuman",
+   "ms": "minuman",
+   "en": "a drink",
+   "bn": "পানীয়",
+   "say": "mee-noo-mahn",
+   "level": 3,
+   "position": 396,
+   "lesson": "i08-l1",
+   "example": {
+    "ms": "Minuman sejuk ada di dalam peti.",
+    "en": "There are cold drinks in the fridge.",
+    "bn": "ফ্রিজে ঠান্ডা পানীয় আছে।"
+   }
+  },
+  {
+   "id": "w-bermain",
+   "ms": "bermain",
+   "en": "to play",
+   "bn": "খেলা",
+   "say": "buhr-mah-ehn",
+   "level": 3,
+   "position": 397,
+   "lesson": "i08-l1",
+   "example": {
+    "ms": "Budak-budak bermain di taman.",
+    "en": "The children are playing in the park.",
+    "bn": "বাচ্চারা পার্কে খেলছে।"
+   }
+  },
+  {
+   "id": "w-ialah",
+   "ms": "ialah",
+   "en": "formal link before a noun",
+   "bn": "আনুষ্ঠানিক সংযোজক (বিশেষ্যের আগে)",
+   "say": "ee-ah-lah",
+   "level": 3,
+   "position": 398,
+   "lesson": "i08-l2",
+   "example": {
+    "ms": "Kuala Lumpur ialah ibu kota Malaysia.",
+    "en": "Kuala Lumpur is the capital of Malaysia.",
+    "bn": "কুয়ালালামপুর মালয়েশিয়ার রাজধানী।"
+   }
+  },
+  {
+   "id": "w-adalah",
+   "ms": "adalah",
+   "en": "formal link before a description",
+   "bn": "আনুষ্ঠানিক সংযোজক (বর্ণনার আগে)",
+   "say": "ah-dah-lah",
+   "level": 3,
+   "position": 399,
+   "lesson": "i08-l2",
+   "example": {
+    "ms": "Sumbangan ini adalah untuk pelajar.",
+    "en": "This donation is for the students.",
+    "bn": "এই অনুদান ছাত্রদের জন্য।"
+   }
+  },
+  {
+   "id": "w-dibuat",
+   "ms": "dibuat",
+   "en": "was made, is made",
+   "bn": "তৈরি করা হয়েছে",
+   "say": "dee-boo-aht",
+   "level": 3,
+   "position": 400,
+   "lesson": "i08-l2",
+   "example": {
+    "ms": "Kereta ini dibuat di Malaysia.",
+    "en": "This car is made in Malaysia.",
+    "bn": "এই গাড়িটা মালয়েশিয়ায় তৈরি।"
+   }
+  },
+  {
+   "id": "w-oleh",
+   "ms": "oleh",
+   "en": "by (someone)",
+   "bn": "দ্বারা",
+   "say": "oh-leh",
+   "level": 3,
+   "position": 401,
+   "lesson": "i08-l2",
+   "example": {
+    "ms": "Buku ini ditulis oleh Usman Awang.",
+    "en": "This book was written by Usman Awang.",
+    "bn": "এই বইটা উসমান আওয়াংয়ের লেখা।"
+   }
   }
  ]
 }

@@ -1,4 +1,552 @@
 {
  "level": 2,
- "modules": []
+ "modules": [
+  {
+   "id": "e01",
+   "position": 1,
+   "title": "Daily Activities",
+   "malayTitle": "Aktiviti Harian",
+   "lessons": [
+    {
+     "id": "e01-l1",
+     "category": "conversation",
+     "position": 31,
+     "title": "My morning",
+     "intro": "Talk about what you do each morning. The verbs stay the same for \"I\", \"you\", \"he\" and \"they\", so you only need to learn each one once.",
+     "noteTitle": "Adding a time",
+     "note": "Put the time at the start or the end: \"Pukul tujuh saya bangun\" and \"Saya bangun pukul tujuh\" both mean \"I wake up at seven.\"",
+     "minutes": 4,
+     "words": [
+      "w-bangun",
+      "w-mandi",
+      "w-sarapan",
+      "w-pakai",
+      "w-awal"
+     ],
+     "sentences": []
+    },
+    {
+     "id": "e01-l2",
+     "category": "conversation",
+     "position": 32,
+     "title": "After work",
+     "intro": "These words describe the evening: going home, cooking, washing up and finally going to sleep.",
+     "noteTitle": "Balik and pulang",
+     "note": "\"Balik\" is the everyday word for going home. \"Pulang\" means the same and sounds more formal. Both can stand with \"rumah\": \"balik rumah\".",
+     "minutes": 5,
+     "words": [
+      "w-balik",
+      "w-masak",
+      "w-rehat",
+      "w-basuh",
+      "w-tengok",
+      "w-tidur"
+     ],
+     "sentences": []
+    }
+   ]
+  },
+  {
+   "id": "e02",
+   "position": 2,
+   "title": "Time and Dates",
+   "malayTitle": "Masa dan Tarikh",
+   "lessons": [
+    {
+     "id": "e02-l1",
+     "category": "numbers",
+     "position": 33,
+     "title": "What time is it?",
+     "intro": "Use \"pukul\" before the hour: \"pukul tiga\" is three o'clock. Add \"setengah\" for half past and \"suku\" for a quarter past.",
+     "noteTitle": "Pukul and jam",
+     "note": "\"Pukul tiga\" is the time three o'clock. \"Tiga jam\" is a length of time, three hours. The order of the words tells you which one it is.",
+     "minutes": 5,
+     "words": [
+      "w-pukul",
+      "w-jam",
+      "w-minit",
+      "w-setengah",
+      "w-suku",
+      "w-sekarang"
+     ],
+     "sentences": []
+    },
+    {
+     "id": "e02-l2",
+     "category": "numbers",
+     "position": 34,
+     "title": "Yesterday, today, tomorrow",
+     "intro": "Now place things in time. In Malaysia \"semalam\" means \"yesterday\". In Indonesia the same word means \"last night\", so be careful with Indonesian books.",
+     "noteTitle": "\"Lepas\" and \"depan\"",
+     "note": "\"Minggu lepas\" is last week, and \"minggu depan\" is next week. The same works for \"bulan\" and \"tahun\".",
+     "minutes": 5,
+     "words": [
+      "w-semalam",
+      "w-esok",
+      "w-minggu",
+      "w-tarikh",
+      "w-hari-jadi",
+      "w-cuti"
+     ],
+     "sentences": []
+    }
+   ]
+  },
+  {
+   "id": "e03",
+   "position": 3,
+   "title": "Shopping Conversations",
+   "malayTitle": "Perbualan Membeli-belah",
+   "lessons": [
+    {
+     "id": "e03-l1",
+     "category": "shopping",
+     "position": 35,
+     "title": "How much is this?",
+     "intro": "At a market or a shop, one question does most of the work: \"Berapa harga ini?\" (How much is this?). In everyday speech people just say \"Ini berapa?\"",
+     "noteTitle": "The endings \"-nya\"",
+     "note": "\"Harganya\" means \"the price\" or \"its price\". The ending \"-nya\" points to something both of you already know about.",
+     "minutes": 5,
+     "words": [
+      "w-harga",
+      "w-murah",
+      "w-mahal",
+      "w-bayar",
+      "w-beli",
+      "w-kedai"
+     ],
+     "sentences": []
+    },
+    {
+     "id": "e03-l2",
+     "category": "shopping",
+     "position": 36,
+     "title": "Finding the right one",
+     "intro": "Ask for another size, try something on and exchange it if it does not fit.",
+     "noteTitle": "Counting words",
+     "note": "Malay counts things with special words: \"sehelai baju\" (one shirt), \"sepasang kasut\" (a pair of shoes), \"sebuah beg\" (one bag). If you forget them, a simple number is understood.",
+     "minutes": 4,
+     "words": [
+      "w-baju",
+      "w-saiz",
+      "w-cuba",
+      "w-tukar",
+      "w-resit"
+     ],
+     "sentences": []
+    }
+   ]
+  },
+  {
+   "id": "e04",
+   "position": 4,
+   "title": "Ordering Food",
+   "malayTitle": "Memesan Makanan",
+   "lessons": [
+    {
+     "id": "e04-l1",
+     "category": "food",
+     "position": 37,
+     "title": "A table, please",
+     "intro": "Order a meal from start to finish: ask for the menu, place your order and ask for the bill.",
+     "noteTitle": "Eating here or taking away",
+     "note": "The waiter may ask \"Makan sini atau bungkus?\" This means \"Eat here or take away?\" Answer \"makan sini\" or \"bungkus\".",
+     "minutes": 5,
+     "words": [
+      "w-pesan",
+      "w-menu",
+      "w-bungkus",
+      "w-bil",
+      "w-sudu",
+      "w-kenyang"
+     ],
+     "sentences": []
+    },
+    {
+     "id": "e04-l2",
+     "category": "food",
+     "position": 38,
+     "title": "What is in it?",
+     "intro": "Ask what a dish contains and say what you cannot eat. This matters if you have an allergy or follow a diet.",
+     "noteTitle": "Halal food",
+     "note": "Most Malay restaurants serve halal food, and shops show a halal sign. To ask, say \"Makanan ini halal?\"",
+     "minutes": 5,
+     "words": [
+      "w-daging",
+      "w-udang",
+      "w-kacang",
+      "w-alah",
+      "w-halal",
+      "w-kosong"
+     ],
+     "sentences": []
+    }
+   ]
+  },
+  {
+   "id": "e05",
+   "position": 5,
+   "title": "Asking for Directions",
+   "malayTitle": "Bertanya Arah",
+   "lessons": [
+    {
+     "id": "e05-l1",
+     "category": "travel",
+     "position": 39,
+     "title": "Left, right, straight on",
+     "intro": "You can follow most directions in Malay with six words. Start your question with \"Maaf, tumpang tanya\", which means \"Excuse me, may I ask?\"",
+     "noteTitle": "Tumpang tanya",
+     "note": "\"Tumpang\" means to use something that belongs to someone else for a moment, such as a ride or, here, their time.",
+     "minutes": 5,
+     "words": [
+      "w-kiri",
+      "w-kanan",
+      "w-terus",
+      "w-jalan",
+      "w-simpang",
+      "w-lampu-isyarat"
+     ],
+     "sentences": []
+    },
+    {
+     "id": "e05-l2",
+     "category": "travel",
+     "position": 40,
+     "title": "Near and far",
+     "intro": "Say how far something is and what it is next to. These words also help you read a map.",
+     "noteTitle": "Depan, hadapan",
+     "note": "\"Depan\" and \"hadapan\" both mean \"in front\". \"Hadapan\" sounds more formal. \"Depan\" also means \"next\" in \"minggu depan\".",
+     "minutes": 5,
+     "words": [
+      "w-jauh",
+      "w-dekat",
+      "w-sebelah",
+      "w-depan",
+      "w-belakang",
+      "w-peta"
+     ],
+     "sentences": []
+    }
+   ]
+  },
+  {
+   "id": "e06",
+   "position": 6,
+   "title": "Transportation",
+   "malayTitle": "Pengangkutan",
+   "lessons": [
+    {
+     "id": "e06-l1",
+     "category": "travel",
+     "position": 41,
+     "title": "By bus and train",
+     "intro": "Kuala Lumpur has buses, the LRT, the MRT and trains. Use \"naik\" for getting on or travelling by something, and \"turun\" for getting off.",
+     "noteTitle": "Naik",
+     "note": "\"Naik\" means to go up, and also to ride: \"naik bas\" is to take the bus. \"Turun\" is to go down or get off.",
+     "minutes": 5,
+     "words": [
+      "w-bas",
+      "w-kereta-api",
+      "w-stesen",
+      "w-tiket",
+      "w-naik",
+      "w-turun"
+     ],
+     "sentences": []
+    },
+    {
+     "id": "e06-l2",
+     "category": "travel",
+     "position": 42,
+     "title": "Taxis and the airport",
+     "intro": "Tell a driver where to go, and get through the airport with your bags.",
+     "noteTitle": "Talking to a driver",
+     "note": "Call the driver \"pak cik\", \"abang\" or \"encik\". \"Berhenti di sini\" means \"Stop here\", and \"Tolong perlahan sikit\" means \"A little slower, please\".",
+     "minutes": 5,
+     "words": [
+      "w-teksi",
+      "w-lapangan-terbang",
+      "w-pemandu",
+      "w-laju",
+      "w-sesak",
+      "w-bagasi"
+     ],
+     "sentences": []
+    }
+   ]
+  },
+  {
+   "id": "e07",
+   "position": 7,
+   "title": "Describing People",
+   "malayTitle": "Menerangkan Orang",
+   "lessons": [
+    {
+     "id": "e07-l1",
+     "category": "family",
+     "position": 43,
+     "title": "What do they look like?",
+     "intro": "Describe height, build and hair. As always, the describing word follows the thing: \"rambut panjang\" is \"long hair\".",
+     "noteTitle": "Be kind",
+     "note": "Comments on weight are common among relatives, but they can still hurt. With people you do not know well, describe clothes or hair instead.",
+     "minutes": 5,
+     "words": [
+      "w-tinggi",
+      "w-rendah",
+      "w-kurus",
+      "w-rambut",
+      "w-mata",
+      "w-cermin-mata"
+     ],
+     "sentences": []
+    },
+    {
+     "id": "e07-l2",
+     "category": "family",
+     "position": 44,
+     "title": "What are they like?",
+     "intro": "Go beyond looks and talk about character. These words also make good compliments.",
+     "noteTitle": "\"More\" and \"most\"",
+     "note": "\"Lebih rajin\" is \"more hardworking\". \"Paling rajin\" is \"the most hardworking\". Use \"daripada\" for \"than\".",
+     "minutes": 5,
+     "words": [
+      "w-baik-hati",
+      "w-rajin",
+      "w-malas",
+      "w-pandai",
+      "w-pemalu",
+      "w-kelakar"
+     ],
+     "sentences": []
+    }
+   ]
+  },
+  {
+   "id": "e08",
+   "position": 8,
+   "title": "Places and Locations",
+   "malayTitle": "Tempat dan Lokasi",
+   "lessons": [
+    {
+     "id": "e08-l1",
+     "category": "travel",
+     "position": 45,
+     "title": "Around town",
+     "intro": "These places are in every Malaysian town. Use \"di\" when you are there and \"ke\" when you are on your way.",
+     "noteTitle": "Town and village",
+     "note": "\"Bandar\" is a town or city. \"Kampung\" is a village, and also the place where someone's family comes from. Before festivals, millions of people \"balik kampung\".",
+     "minutes": 5,
+     "words": [
+      "w-bandar",
+      "w-kampung",
+      "w-pasar",
+      "w-hospital",
+      "w-masjid",
+      "w-pejabat"
+     ],
+     "sentences": []
+    },
+    {
+     "id": "e08-l2",
+     "category": "travel",
+     "position": 46,
+     "title": "Inside, outside, between",
+     "intro": "Say exactly where something is. Each of these starts with \"di\", because nothing is moving.",
+     "noteTitle": "Ke and dari work too",
+     "note": "Change the first word to show movement: \"di dalam\" (inside), \"ke dalam\" (into), \"dari dalam\" (from inside).",
+     "minutes": 4,
+     "words": [
+      "w-di-dalam",
+      "w-di-luar",
+      "w-di-atas",
+      "w-di-bawah",
+      "w-antara"
+     ],
+     "sentences": []
+    }
+   ]
+  },
+  {
+   "id": "e09",
+   "position": 9,
+   "title": "Common Verbs",
+   "malayTitle": "Kata Kerja Biasa",
+   "lessons": [
+    {
+     "id": "e09-l1",
+     "category": "grammar",
+     "position": 47,
+     "title": "Give, take, look for",
+     "intro": "These short verbs do a lot of work. In everyday speech they appear in this basic form. In formal Malay many of them take \"me-\", as in \"mencari\".",
+     "noteTitle": "The \"me-\" prefix",
+     "note": "\"Cari\" becomes \"mencari\", \"ambil\" becomes \"mengambil\" and \"beri\" becomes \"memberi\". The meaning stays the same. You need the long form in writing, and the short one when you chat.",
+     "minutes": 5,
+     "words": [
+      "w-buat",
+      "w-beri",
+      "w-ambil",
+      "w-cari",
+      "w-guna",
+      "w-tunggu"
+     ],
+     "sentences": []
+    },
+    {
+     "id": "e09-l2",
+     "category": "grammar",
+     "position": 48,
+     "title": "Ask, answer, remember",
+     "intro": "These verbs are about talking and thinking. You will need them in every class and meeting.",
+     "noteTitle": "Cakap, bercakap, berkata",
+     "note": "\"Cakap\" is the everyday word for \"speak\" or \"say\". The standard form for speaking is \"bercakap\": \"Saya boleh bercakap Melayu.\"",
+     "minutes": 5,
+     "words": [
+      "w-bercakap",
+      "w-tanya",
+      "w-jawab",
+      "w-bantu",
+      "w-ingat",
+      "w-lupa"
+     ],
+     "sentences": []
+    }
+   ]
+  },
+  {
+   "id": "e10",
+   "position": 10,
+   "title": "Present and Past Context",
+   "malayTitle": "Konteks Masa",
+   "lessons": [
+    {
+     "id": "e10-l1",
+     "category": "grammar",
+     "position": 49,
+     "title": "Already, still, not yet",
+     "intro": "Malay verbs never change for time. \"Saya makan\" can mean \"I eat\", \"I ate\" or \"I am eating\". Small words placed before the verb make the time clear.",
+     "noteTitle": "No tenses",
+     "note": "\"Sudah\" and \"telah\" show that something is done. \"Telah\" is formal and common in the news. \"Sedang\" shows that it is happening now. The verb after them stays the same.",
+     "minutes": 4,
+     "words": [
+      "w-sudah",
+      "w-telah",
+      "w-sedang",
+      "w-masih",
+      "w-belum"
+     ],
+     "sentences": []
+    },
+    {
+     "id": "e10-l2",
+     "category": "grammar",
+     "position": 50,
+     "title": "Before, after, later",
+     "intro": "Now talk about the future and the past. \"Akan\" marks the future, and time words such as \"tadi\" and \"nanti\" do the rest.",
+     "noteTitle": "Akan and nak",
+     "note": "\"Akan\" is neutral or formal: \"Saya akan datang.\" In everyday speech people say \"nak\" for plans: \"Saya nak pergi kedai.\"",
+     "minutes": 5,
+     "words": [
+      "w-akan",
+      "w-tadi",
+      "w-nanti",
+      "w-sebelum",
+      "w-selepas",
+      "w-dahulu"
+     ],
+     "sentences": []
+    }
+   ]
+  },
+  {
+   "id": "e11",
+   "position": 11,
+   "title": "Negation",
+   "malayTitle": "Penafian",
+   "lessons": [
+    {
+     "id": "e11-l1",
+     "category": "grammar",
+     "position": 51,
+     "title": "Tidak or bukan?",
+     "intro": "Malay has two words for \"not\". \"Tidak\" goes with actions and descriptions. \"Bukan\" goes with things and people.",
+     "noteTitle": "The simple test",
+     "note": "If \"not\" comes before a noun, use \"bukan\": \"Ini bukan kopi.\" (This is not coffee.) Before a verb or a describing word, use \"tidak\": \"Kopi ini tidak panas.\" (This coffee is not hot.)",
+     "minutes": 5,
+     "words": [
+      "w-bukan",
+      "w-tak",
+      "w-jangan",
+      "w-tidak-pernah",
+      "w-betul",
+      "w-salah"
+     ],
+     "sentences": []
+    },
+    {
+     "id": "e11-l2",
+     "category": "expressions",
+     "position": 52,
+     "title": "Saying no politely",
+     "intro": "Malaysians often soften a refusal. Instead of a plain \"no\", they give a reason or say \"maybe next time\".",
+     "noteTitle": "A soft no",
+     "note": "\"Tak apalah\" can mean \"no, thank you\". \"Tengoklah nanti\" (let's see later) usually means \"probably not\".",
+     "minutes": 4,
+     "words": [
+      "w-sibuk",
+      "w-mungkin",
+      "w-lain-kali",
+      "w-tak-payah",
+      "w-minta-maaf"
+     ],
+     "sentences": []
+    }
+   ]
+  },
+  {
+   "id": "e12",
+   "position": 12,
+   "title": "Everyday Conversations",
+   "malayTitle": "Perbualan Harian",
+   "lessons": [
+    {
+     "id": "e12-l1",
+     "category": "conversation",
+     "position": 53,
+     "title": "Small talk",
+     "intro": "Weather, weekends and how you feel: easy topics that start a friendly chat anywhere.",
+     "noteTitle": "\"Kan\" and \"ya\"",
+     "note": "\"Kan\" at the end asks for agreement: \"Panas, kan?\" (Hot, isn't it?) \"Ya\" makes a request softer: \"Tunggu, ya.\"",
+     "minutes": 5,
+     "words": [
+      "w-cuaca",
+      "w-hujan",
+      "w-hujung-minggu",
+      "w-sihat",
+      "w-penat",
+      "w-seronok"
+     ],
+     "sentences": []
+    },
+    {
+     "id": "e12-l2",
+     "category": "conversation",
+     "position": 54,
+     "title": "Making plans",
+     "intro": "Invite a friend, agree on a place and say you will be late. Now you know why the app is called \"Jom Malay\".",
+     "noteTitle": "Jom!",
+     "note": "\"Jom\" means \"let's\" or \"come on\". Put it before a verb: \"Jom makan!\" (Let's eat!) It is friendly and informal. In formal Malay, use \"mari\" or \"marilah\".",
+     "minutes": 5,
+     "words": [
+      "w-jom",
+      "w-jemput",
+      "w-datang",
+      "w-lewat",
+      "w-mesej",
+      "w-ikut"
+     ],
+     "sentences": []
+    }
+   ]
+  }
+ ]
 }

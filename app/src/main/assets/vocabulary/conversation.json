@@ -180,6 +180,591 @@
     "en": "My older brother is still single.",
     "bn": "আমার বড় ভাই এখনও অবিবাহিত।"
    }
+  },
+  {
+   "id": "w-bangun",
+   "ms": "bangun",
+   "en": "to wake up, to get up",
+   "bn": "ঘুম থেকে ওঠা",
+   "say": "bah-ngohn",
+   "level": 2,
+   "position": 196,
+   "lesson": "e01-l1",
+   "example": {
+    "ms": "Saya bangun awal hari ini.",
+    "en": "I woke up early today.",
+    "bn": "আজ আমি তাড়াতাড়ি উঠেছি।"
+   }
+  },
+  {
+   "id": "w-mandi",
+   "ms": "mandi",
+   "en": "to take a shower or bath",
+   "bn": "গোসল করা",
+   "say": "mahn-dee",
+   "level": 2,
+   "position": 197,
+   "lesson": "e01-l1",
+   "example": {
+    "ms": "Adik sedang mandi.",
+    "en": "My younger brother is taking a shower.",
+    "bn": "ছোট ভাই গোসল করছে।"
+   }
+  },
+  {
+   "id": "w-sarapan",
+   "ms": "sarapan",
+   "en": "breakfast",
+   "bn": "সকালের নাশতা",
+   "say": "sah-rah-pahn",
+   "level": 2,
+   "position": 198,
+   "lesson": "e01-l1",
+   "example": {
+    "ms": "Sarapan sudah siap.",
+    "en": "Breakfast is ready.",
+    "bn": "নাশতা তৈরি।"
+   }
+  },
+  {
+   "id": "w-pakai",
+   "ms": "pakai",
+   "en": "to wear, to use",
+   "bn": "পরা, ব্যবহার করা",
+   "say": "pah-kye",
+   "level": 2,
+   "position": 199,
+   "lesson": "e01-l1",
+   "example": {
+    "ms": "Ayah pakai baju biru.",
+    "en": "Father wears a blue shirt.",
+    "bn": "বাবা নীল জামা পরেন।"
+   }
+  },
+  {
+   "id": "w-awal",
+   "ms": "awal",
+   "en": "early",
+   "bn": "তাড়াতাড়ি, আগে",
+   "say": "ah-wahl",
+   "level": 2,
+   "position": 200,
+   "lesson": "e01-l1",
+   "example": {
+    "ms": "Bas itu sampai awal.",
+    "en": "The bus arrived early.",
+    "bn": "বাসটা আগেই পৌঁছেছে।"
+   }
+  },
+  {
+   "id": "w-balik",
+   "ms": "balik",
+   "en": "to go home, to return",
+   "bn": "বাড়ি ফেরা",
+   "say": "bah-lehk",
+   "level": 2,
+   "position": 201,
+   "lesson": "e01-l2",
+   "example": {
+    "ms": "Saya balik pukul enam.",
+    "en": "I go home at six o'clock.",
+    "bn": "আমি ছয়টায় বাড়ি ফিরি।"
+   }
+  },
+  {
+   "id": "w-masak",
+   "ms": "masak",
+   "en": "to cook",
+   "bn": "রান্না করা",
+   "say": "mah-sahk",
+   "level": 2,
+   "position": 202,
+   "lesson": "e01-l2",
+   "example": {
+    "ms": "Ibu masak kari ayam.",
+    "en": "Mother is cooking chicken curry.",
+    "bn": "মা মুরগির তরকারি রান্না করছেন।"
+   }
+  },
+  {
+   "id": "w-rehat",
+   "ms": "rehat",
+   "en": "to rest, a break",
+   "bn": "বিশ্রাম",
+   "say": "reh-haht",
+   "level": 2,
+   "position": 203,
+   "lesson": "e01-l2",
+   "example": {
+    "ms": "Jom rehat sekejap.",
+    "en": "Let's rest for a moment.",
+    "bn": "চলো একটু বিশ্রাম নিই।"
+   }
+  },
+  {
+   "id": "w-basuh",
+   "ms": "basuh",
+   "en": "to wash",
+   "bn": "ধোয়া",
+   "say": "bah-soh",
+   "level": 2,
+   "position": 204,
+   "lesson": "e01-l2",
+   "example": {
+    "ms": "Siapa basuh pinggan malam ini?",
+    "en": "Who is washing the dishes tonight?",
+    "bn": "আজ রাতে কে থালাবাসন ধোবে?"
+   }
+  },
+  {
+   "id": "w-tengok",
+   "ms": "tengok",
+   "en": "to watch, to look",
+   "bn": "দেখা",
+   "say": "teh-ngohk",
+   "level": 2,
+   "position": 205,
+   "lesson": "e01-l2",
+   "example": {
+    "ms": "Kami tengok filem Melayu.",
+    "en": "We are watching a Malay movie.",
+    "bn": "আমরা মালয় সিনেমা দেখছি।"
+   }
+  },
+  {
+   "id": "w-tidur",
+   "ms": "tidur",
+   "en": "to sleep",
+   "bn": "ঘুমানো",
+   "say": "tee-doh",
+   "level": 2,
+   "position": 206,
+   "lesson": "e01-l2",
+   "example": {
+    "ms": "Bayi itu tidur lena.",
+    "en": "The baby is sleeping soundly.",
+    "bn": "বাচ্চাটা গভীর ঘুমে।"
+   }
+  },
+  {
+   "id": "w-cuaca",
+   "ms": "cuaca",
+   "en": "weather",
+   "bn": "আবহাওয়া",
+   "say": "choo-ah-chuh",
+   "level": 2,
+   "position": 323,
+   "lesson": "e12-l1",
+   "example": {
+    "ms": "Cuaca hari ini baik.",
+    "en": "The weather is good today.",
+    "bn": "আজ আবহাওয়া ভালো।"
+   }
+  },
+  {
+   "id": "w-hujan",
+   "ms": "hujan",
+   "en": "rain, to rain",
+   "bn": "বৃষ্টি",
+   "say": "hoo-jahn",
+   "level": 2,
+   "position": 324,
+   "lesson": "e12-l1",
+   "example": {
+    "ms": "Hujan sudah berhenti.",
+    "en": "The rain has stopped.",
+    "bn": "বৃষ্টি থেমে গেছে।"
+   }
+  },
+  {
+   "id": "w-hujung-minggu",
+   "ms": "hujung minggu",
+   "en": "weekend",
+   "bn": "সপ্তাহান্ত",
+   "say": "hoo-johng meeng-goo",
+   "level": 2,
+   "position": 325,
+   "lesson": "e12-l1",
+   "example": {
+    "ms": "Hujung minggu ini saya lapang.",
+    "en": "I am free this weekend.",
+    "bn": "এই সপ্তাহান্তে আমি ফ্রি আছি।"
+   }
+  },
+  {
+   "id": "w-sihat",
+   "ms": "sihat",
+   "en": "healthy, well",
+   "bn": "সুস্থ",
+   "say": "see-haht",
+   "level": 2,
+   "position": 326,
+   "lesson": "e12-l1",
+   "example": {
+    "ms": "Awak sihat?",
+    "en": "Are you well?",
+    "bn": "তুমি সুস্থ আছ?"
+   }
+  },
+  {
+   "id": "w-penat",
+   "ms": "penat",
+   "en": "tired",
+   "bn": "ক্লান্ত",
+   "say": "puh-naht",
+   "level": 2,
+   "position": 327,
+   "lesson": "e12-l1",
+   "example": {
+    "ms": "Saya penat hari ini.",
+    "en": "I am tired today.",
+    "bn": "আজ আমি ক্লান্ত।"
+   }
+  },
+  {
+   "id": "w-seronok",
+   "ms": "seronok",
+   "en": "fun, enjoyable",
+   "bn": "মজার, আনন্দের",
+   "say": "suh-roh-nohk",
+   "level": 2,
+   "position": 328,
+   "lesson": "e12-l1",
+   "example": {
+    "ms": "Percutian kami seronok.",
+    "en": "Our holiday was fun.",
+    "bn": "আমাদের ছুটিটা মজার ছিল।"
+   }
+  },
+  {
+   "id": "w-jom",
+   "ms": "jom",
+   "en": "let's",
+   "bn": "চলো",
+   "say": "johm",
+   "level": 2,
+   "position": 329,
+   "lesson": "e12-l2",
+   "example": {
+    "ms": "Jom pergi pantai!",
+    "en": "Let's go to the beach!",
+    "bn": "চলো সৈকতে যাই!"
+   }
+  },
+  {
+   "id": "w-jemput",
+   "ms": "jemput",
+   "en": "to invite, to pick up",
+   "bn": "দাওয়াত দেওয়া, নিতে আসা",
+   "say": "juhm-poht",
+   "level": 2,
+   "position": 330,
+   "lesson": "e12-l2",
+   "example": {
+    "ms": "Saya jemput awak pukul lapan.",
+    "en": "I will pick you up at eight.",
+    "bn": "আমি আটটায় তোমাকে নিতে আসব।"
+   }
+  },
+  {
+   "id": "w-datang",
+   "ms": "datang",
+   "en": "to come",
+   "bn": "আসা",
+   "say": "dah-tahng",
+   "level": 2,
+   "position": 331,
+   "lesson": "e12-l2",
+   "example": {
+    "ms": "Ramai kawan datang semalam.",
+    "en": "Many friends came yesterday.",
+    "bn": "গতকাল অনেক বন্ধু এসেছিল।"
+   }
+  },
+  {
+   "id": "w-lewat",
+   "ms": "lewat",
+   "en": "late",
+   "bn": "দেরি",
+   "say": "leh-waht",
+   "level": 2,
+   "position": 332,
+   "lesson": "e12-l2",
+   "example": {
+    "ms": "Jangan lewat lagi!",
+    "en": "Do not be late again!",
+    "bn": "আর দেরি কোরো না!"
+   }
+  },
+  {
+   "id": "w-mesej",
+   "ms": "mesej",
+   "en": "message",
+   "bn": "মেসেজ",
+   "say": "meh-sehj",
+   "level": 2,
+   "position": 333,
+   "lesson": "e12-l2",
+   "example": {
+    "ms": "Dia hantar mesej tadi.",
+    "en": "She sent a message just now.",
+    "bn": "সে একটু আগে মেসেজ পাঠিয়েছে।"
+   }
+  },
+  {
+   "id": "w-ikut",
+   "ms": "ikut",
+   "en": "to follow, to come along",
+   "bn": "সাথে যাওয়া",
+   "say": "ee-koht",
+   "level": 2,
+   "position": 334,
+   "lesson": "e12-l2",
+   "example": {
+    "ms": "Adik mahu ikut kami.",
+    "en": "My younger brother wants to come with us.",
+    "bn": "ছোট ভাই আমাদের সাথে যেতে চায়।"
+   }
+  },
+  {
+   "id": "w-pendapat",
+   "ms": "pendapat",
+   "en": "opinion",
+   "bn": "মতামত",
+   "say": "puhn-dah-paht",
+   "level": 3,
+   "position": 368,
+   "lesson": "i05-l1",
+   "example": {
+    "ms": "Apa pendapat awak tentang filem itu?",
+    "en": "What is your opinion of that movie?",
+    "bn": "ওই সিনেমাটা নিয়ে তোমার মতামত কী?"
+   }
+  },
+  {
+   "id": "w-setuju",
+   "ms": "setuju",
+   "en": "to agree",
+   "bn": "একমত হওয়া",
+   "say": "suh-too-joo",
+   "level": 3,
+   "position": 369,
+   "lesson": "i05-l1",
+   "example": {
+    "ms": "Saya setuju dengan Aina.",
+    "en": "I agree with Aina.",
+    "bn": "আমি আইনার সাথে একমত।"
+   }
+  },
+  {
+   "id": "w-rasa",
+   "ms": "rasa",
+   "en": "to feel, to think; taste",
+   "bn": "মনে হওয়া, স্বাদ",
+   "say": "rah-suh",
+   "level": 3,
+   "position": 370,
+   "lesson": "i05-l1",
+   "example": {
+    "ms": "Saya rasa harga itu terlalu tinggi.",
+    "en": "I think that price is too high.",
+    "bn": "আমার মনে হয় দামটা বেশি।"
+   }
+  },
+  {
+   "id": "w-menarik",
+   "ms": "menarik",
+   "en": "interesting",
+   "bn": "আকর্ষণীয়, মজার",
+   "say": "muh-nah-rehk",
+   "level": 3,
+   "position": 371,
+   "lesson": "i05-l1",
+   "example": {
+    "ms": "Idea itu sangat menarik.",
+    "en": "That idea is very interesting.",
+    "bn": "আইডিয়াটা খুব আকর্ষণীয়।"
+   }
+  },
+  {
+   "id": "w-sebab",
+   "ms": "sebab",
+   "en": "reason, because",
+   "bn": "কারণ, কেননা",
+   "say": "suh-bahb",
+   "level": 3,
+   "position": 372,
+   "lesson": "i05-l2",
+   "example": {
+    "ms": "Apa sebab awak berhenti kerja?",
+    "en": "What is the reason you quit your job?",
+    "bn": "তুমি চাকরি ছাড়ার কারণ কী?"
+   }
+  },
+  {
+   "id": "w-cadangan",
+   "ms": "cadangan",
+   "en": "suggestion",
+   "bn": "প্রস্তাব",
+   "say": "chah-dah-ngahn",
+   "level": 3,
+   "position": 373,
+   "lesson": "i05-l2",
+   "example": {
+    "ms": "Terima kasih atas cadangan awak.",
+    "en": "Thank you for your suggestion.",
+    "bn": "তোমার প্রস্তাবের জন্য ধন্যবাদ।"
+   }
+  },
+  {
+   "id": "w-lebih-baik",
+   "ms": "lebih baik",
+   "en": "better",
+   "bn": "আরও ভালো",
+   "say": "luh-beh bah-ehk",
+   "level": 3,
+   "position": 374,
+   "lesson": "i05-l2",
+   "example": {
+    "ms": "Lebih baik kita pergi awal.",
+    "en": "It is better if we go early.",
+    "bn": "আমরা আগে গেলে ভালো হয়।"
+   }
+  },
+  {
+   "id": "w-penting",
+   "ms": "penting",
+   "en": "important",
+   "bn": "গুরুত্বপূর্ণ",
+   "say": "puhn-tehng",
+   "level": 3,
+   "position": 375,
+   "lesson": "i05-l2",
+   "example": {
+    "ms": "Kesihatan lebih penting daripada wang.",
+    "en": "Health is more important than money.",
+    "bn": "টাকার চেয়ে স্বাস্থ্য বেশি গুরুত্বপূর্ণ।"
+   }
+  },
+  {
+   "id": "w-demam",
+   "ms": "demam",
+   "en": "fever",
+   "bn": "জ্বর",
+   "say": "duh-mahm",
+   "level": 3,
+   "position": 402,
+   "lesson": "i09-l1",
+   "example": {
+    "ms": "Anak saya demam sejak semalam.",
+    "en": "My child has had a fever since yesterday.",
+    "bn": "আমার বাচ্চার গতকাল থেকে জ্বর।"
+   }
+  },
+  {
+   "id": "w-sakit-kepala",
+   "ms": "sakit kepala",
+   "en": "headache",
+   "bn": "মাথাব্যথা",
+   "say": "sah-keht kuh-pah-luh",
+   "level": 3,
+   "position": 403,
+   "lesson": "i09-l1",
+   "example": {
+    "ms": "Saya sakit kepala selepas kerja.",
+    "en": "I have a headache after work.",
+    "bn": "কাজের পরে আমার মাথাব্যথা করে।"
+   }
+  },
+  {
+   "id": "w-ubat",
+   "ms": "ubat",
+   "en": "medicine",
+   "bn": "ওষুধ",
+   "say": "oo-baht",
+   "level": 3,
+   "position": 404,
+   "lesson": "i09-l1",
+   "example": {
+    "ms": "Ubat ini dimakan selepas makan.",
+    "en": "This medicine is taken after meals.",
+    "bn": "এই ওষুধ খাবারের পরে খেতে হয়।"
+   }
+  },
+  {
+   "id": "w-janji-temu",
+   "ms": "janji temu",
+   "en": "appointment",
+   "bn": "অ্যাপয়েন্টমেন্ট",
+   "say": "jahn-jee tuh-moo",
+   "level": 3,
+   "position": 405,
+   "lesson": "i09-l1",
+   "example": {
+    "ms": "Saya ada janji temu dengan doktor.",
+    "en": "I have an appointment with the doctor.",
+    "bn": "ডাক্তারের সাথে আমার অ্যাপয়েন্টমেন্ট আছে।"
+   }
+  },
+  {
+   "id": "w-sawah",
+   "ms": "sawah",
+   "en": "rice field",
+   "bn": "ধানখেত",
+   "say": "sah-wah",
+   "level": 3,
+   "position": 411,
+   "lesson": "i10-l1",
+   "example": {
+    "ms": "Sawah di Kedah sangat luas.",
+    "en": "The rice fields in Kedah are vast.",
+    "bn": "কেদাহর ধানখেত বিশাল।"
+   }
+  },
+  {
+   "id": "w-sungai",
+   "ms": "sungai",
+   "en": "river",
+   "bn": "নদী",
+   "say": "soo-ngye",
+   "level": 3,
+   "position": 412,
+   "lesson": "i10-l1",
+   "example": {
+    "ms": "Kami mandi di sungai.",
+    "en": "We bathed in the river.",
+    "bn": "আমরা নদীতে গোসল করেছি।"
+   }
+  },
+  {
+   "id": "w-udara",
+   "ms": "udara",
+   "en": "air",
+   "bn": "বাতাস",
+   "say": "oo-dah-ruh",
+   "level": 3,
+   "position": 413,
+   "lesson": "i10-l1",
+   "example": {
+    "ms": "Udara pagi di sini segar.",
+    "en": "The morning air here is fresh.",
+    "bn": "এখানে সকালের বাতাস সতেজ।"
+   }
+  },
+  {
+   "id": "w-rindu",
+   "ms": "rindu",
+   "en": "to miss (someone or something)",
+   "bn": "মিস করা",
+   "say": "reen-doo",
+   "level": 3,
+   "position": 414,
+   "lesson": "i10-l1",
+   "example": {
+    "ms": "Saya rindu masakan nenek.",
+    "en": "I miss my grandmother's cooking.",
+    "bn": "আমি নানির রান্না মিস করি।"
+   }
   }
  ]
 }
