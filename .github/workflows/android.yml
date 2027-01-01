@@ -1,0 +1,162 @@
+name: Android
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+# A newer push cancels the run it replaces, to save minutes.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Build and unit tests
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - uses: android-actions/setup-android@v3
+        with:
+          packages: platform-tools
+
+      - uses: gradle/actions/setup-gradle@v5
+
+      - name: Lint and unit tests
+        run: ./gradlew lintDebug testDebugUnitTest --stacktrace
+
+      - name: Count the unit tests
+        if: always()
+        run: python3 scripts/test_summary.py "Unit tests" app/build/test-results
+
+      - name: Build the debug APK
+        run: ./gradlew assembleDebug
+
+      - name: Check that the app stays offline
+        run: bash scripts/check_offline.sh app/build/outputs/apk/debug/app-debug.apk
+
+      - name: Upload the debug APK
+        uses: actions/upload-artifact@v6
+        with:
+          name: jom-malay-debug-apk
+          path: app/build/outputs/apk/debug/app-debug.apk
+          retention-days: 14
+
+      - name: Upload reports if something failed
+        if: failure()
+        uses: actions/upload-artifact@v6
+        with:
+          name: build-reports
+          path: app/build/reports
+          retention-days: 7
+
+  emulator:
+    name: Emulator tests (API ${{ matrix.api-level }})
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        api-level: [31, 36]
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - uses: android-actions/setup-android@v3
+        with:
+          packages: platform-tools
+
+      - uses: gradle/actions/setup-gradle@v5
+
+      - name: Turn on hardware acceleration
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+
+      - name: Build before the emulator starts
+        run: ./gradlew assembleDebug assembleDebugAndroidTest --stacktrace
+
+      - name: Run tests on the emulator
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: ${{ matrix.api-level }}
+          target: google_apis
+          arch: x86_64
+          profile: pixel_6
+          cores: 4
+          ram-size: 4096M
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
+          disable-animations: true
+          # A slow emulator can show "System UI isn't responding" over the app. The setting hides
+          # such system popups. A crash in our own app still fails the tests.
+          script: |
+            adb shell settings put global hide_error_dialogs 1
+            ./gradlew connectedDebugAndroidTest --stacktrace
+
+      - name: Count the emulator tests
+        if: always()
+        run: python3 scripts/test_summary.py "Emulator tests, API ${{ matrix.api-level }}" app/build/outputs/androidTest-results
+
+      - name: Upload screenshots and test reports
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: emulator-api-${{ matrix.api-level }}
+          path: |
+            app/build/outputs/connected_android_test_additional_output
+            app/build/reports/androidTests
+          retention-days: 14
+
+  # Puts the newest screenshots on a branch of their own, so they can be viewed on GitHub
+  # without a download. The branch is replaced every time, so the repository does not grow.
+  screenshots:
+    name: Publish screenshots
+    needs: emulator
+    if: ${{ !cancelled() && (github.event_name == 'workflow_dispatch' || github.event.pull_request.head.repo.full_name == github.repository) }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v6
+        with:
+          pattern: emulator-api-*
+          path: artifacts
+
+      - name: Replace the screenshots branch
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          mkdir pages
+          find artifacts -name '*.png' -exec cp {} pages/ \;
+          cd pages
+          {
+            echo "# Newest screenshots"
+            echo
+            echo "Made by the emulator tests. This branch is replaced on every test run."
+            echo
+            for image in *.png; do echo "<img src=\"$image\" width=\"260\" alt=\"$image\">"; done
+          } > README.md
+          git init -q -b screenshots
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -qm "Screenshots from run $GITHUB_RUN_ID"
+          git push -qf "https://x-access-token:$TOKEN@github.com/$GITHUB_REPOSITORY.git" screenshots

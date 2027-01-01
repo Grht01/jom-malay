@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Bottom navigation -->
+    <string name="tab_home">Home</string>
+    <string name="tab_learn">Learn</string>
+    <string name="tab_practice">Practice</string>
+    <string name="tab_vocabulary">Vocabulary</string>
+    <string name="tab_profile">Profile</string>
+
+    <!-- Home -->
+    <string name="home_greeting">Selamat datang!</string>
+    <string name="home_question">Ready to learn Malay today?</string>
+    <string name="home_question_bn" translatable="false">আজ মালয় ভাষা শিখতে প্রস্তুত?</string>
+    <string name="home_start">Start learning</string>
+
+    <!-- Section headers: Malay title, then what the section is for -->
+    <string name="learn_title_ms" translatable="false">Belajar</string>
+    <string name="learn_body">Follow the path from your first greeting to longer conversations, one short lesson at a time.</string>
+    <string name="practice_title_ms" translatable="false">Latihan</string>
+    <string name="practice_body">Go over what you have learned with flashcards, quizzes, matching and listening.</string>
+    <string name="vocabulary_title_ms" translatable="false">Kosa kata</string>
+    <string name="vocabulary_body">Look up Malay words with their English and Bangla meanings and an example sentence.</string>
+    <string name="profile_title_ms" translatable="false">Profil</string>
+    <string name="profile_body">See your progress and set up the app the way you like it.</string>
+
+    <!-- Appearance setting -->
+    <string name="appearance_title">Appearance</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+</resources>

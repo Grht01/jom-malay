@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Only the colors Android needs before Compose starts. The full palette is in theme/Color.kt. -->
+<resources>
+    <color name="window_background">#FFFDF5</color>
+    <color name="launcher_background">#047857</color>
+</resources>
