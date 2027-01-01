@@ -12,7 +12,12 @@ val releaseKeystorePath: String? = System.getenv("JOM_KEYSTORE_PATH")
 
 android {
     namespace = "com.jommalay.learning"
-    compileSdk = 37
+    // Compose 1.13 needs the 37.1 version of the Android APIs to compile.
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 1
+        }
+    }
 
     defaultConfig {
         applicationId = "com.jommalay.learning"
