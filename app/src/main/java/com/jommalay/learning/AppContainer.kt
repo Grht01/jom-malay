@@ -15,6 +15,8 @@ import com.jommalay.learning.services.tts.MalaySpeaker
 import com.jommalay.learning.services.tts.Speaker
 import com.jommalay.learning.services.tts.VoiceStatus
 import java.time.Clock
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.withLock
 
 private val Context.settingsDataStore: DataStore<Preferences> by preferencesDataStore(name = "settings")
 
@@ -41,8 +43,10 @@ class AppContainer(
 
     val hasVoice: Boolean get() = speaker.status.value == VoiceStatus.READY
 
+    private val preparing = Mutex()
+
     /** Must finish before the first screen is shown. Very fast when nothing has changed. */
-    suspend fun prepare() {
+    suspend fun prepare() = preparing.withLock {
         progress.createUserIfNeeded()
         seeder.seedIfNeeded()
     }

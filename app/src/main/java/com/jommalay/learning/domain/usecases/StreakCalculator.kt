@@ -20,7 +20,7 @@ object StreakCalculator {
         var run = 0
         var previous: Long? = null
         studyDays.toSortedSet().forEach { day ->
-            run = if (previous != null && day == previous!! + 1) run + 1 else 1
+            run = if (previous?.plus(1) == day) run + 1 else 1
             best = maxOf(best, run)
             previous = day
         }
