@@ -71,6 +71,9 @@ jobs:
       - name: Check that the app stays offline
         run: bash scripts/check_offline.sh app/build/outputs/apk/release/app-release.apk
 
+      - name: Check the signature
+        run: bash scripts/check_signature.sh app/build/outputs/apk/release/app-release.apk
+
       - uses: actions/upload-artifact@v6
         with:
           name: jom-malay-release-apk
