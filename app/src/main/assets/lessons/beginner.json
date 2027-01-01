@@ -1,0 +1,704 @@
+{
+ "level": 1,
+ "modules": [
+  {
+   "id": "b01",
+   "position": 1,
+   "title": "Introduction to Bahasa Melayu",
+   "malayTitle": "Pengenalan Bahasa Melayu",
+   "lessons": [
+    {
+     "id": "b01-l1",
+     "category": "basics",
+     "position": 1,
+     "title": "Your first Malay words",
+     "intro": "Bahasa Melayu is the national language of Malaysia. It uses the same letters as English, words are mostly read the way they are written, and verbs never change their form. Start with six words you will use every day.",
+     "noteTitle": "\"I\" and \"you\"",
+     "note": "Use \"saya\" for \"I\" with anyone. \"Awak\" is a friendly \"you\" for people your age. With older people or strangers, Malaysians prefer a title such as \"encik\" (sir) or \"puan\" (madam).",
+     "minutes": 5,
+     "words": [
+      "w-saya",
+      "w-awak",
+      "w-ya",
+      "w-tidak",
+      "w-boleh",
+      "w-bahasa"
+     ],
+     "sentences": []
+    },
+    {
+     "id": "b01-l2",
+     "category": "basics",
+     "position": 2,
+     "title": "This, that and there is",
+     "intro": "Malay has no words for \"a\" or \"the\", and everyday sentences leave out \"is\". \"Ini buku\" is a full sentence: \"This is a book.\"",
+     "noteTitle": "No \"is\" needed",
+     "note": "English needs \"is\" in \"This is a book.\" Everyday Malay does not: \"Ini buku.\" Formal writing sometimes uses \"ialah\" or \"adalah\", but you can leave them out when you speak.",
+     "minutes": 5,
+     "words": [
+      "w-ini",
+      "w-itu",
+      "w-ada",
+      "w-orang",
+      "w-negara",
+      "w-belajar"
+     ],
+     "sentences": []
+    }
+   ]
+  },
+  {
+   "id": "b02",
+   "position": 2,
+   "title": "Malay Alphabet and Pronunciation",
+   "malayTitle": "Abjad dan Sebutan",
+   "lessons": [
+    {
+     "id": "b02-l1",
+     "category": "basics",
+     "position": 3,
+     "title": "The vowels",
+     "intro": "Malay has five vowel letters. \"A\" is \"ah\", \"i\" is \"ee\", \"u\" is \"oo\" and \"o\" is \"oh\". Only \"e\" has two sounds: a weak \"uh\" in \"emas\", and a clear \"eh\" in \"ekor\".",
+     "noteTitle": "Two kinds of \"e\"",
+     "note": "Most words use the weak \"uh\" sound, as in \"emas\" (uh-mahs). Some use \"eh\", as in \"ekor\" (eh-koh). The spelling is the same, so check the guide next to each new word.",
+     "minutes": 5,
+     "words": [
+      "w-api",
+      "w-ikan",
+      "w-ular",
+      "w-emas",
+      "w-ekor",
+      "w-otak"
+     ],
+     "sentences": []
+    },
+    {
+     "id": "b02-l2",
+     "category": "basics",
+     "position": 4,
+     "title": "Special consonants",
+     "intro": "Most consonants sound as they do in English. Learn these four: \"c\" is always \"ch\", \"ng\" is the sound in \"singer\", \"ny\" is the sound in \"canyon\", and \"sy\" is \"sh\".",
+     "noteTitle": "Hard \"g\" and soft \"c\"",
+     "note": "\"G\" is always hard, as in \"go\". \"C\" is never \"k\" or \"s\": \"cawan\" starts like \"chart\".",
+     "minutes": 5,
+     "words": [
+      "w-cawan",
+      "w-bunga",
+      "w-nyamuk",
+      "w-syarikat",
+      "w-gigi",
+      "w-jari"
+     ],
+     "sentences": []
+    },
+    {
+     "id": "b02-l3",
+     "category": "basics",
+     "position": 5,
+     "title": "How words end",
+     "intro": "In Kuala Lumpur, the end of a word often changes its sound. A final \"a\" becomes \"uh\", so \"saya\" is \"sah-yuh\". A final \"r\" is silent, and a final \"k\" is cut off short.",
+     "noteTitle": "Two ways to speak",
+     "note": "Some Malaysians, especially in Sabah, Sarawak and the far north, say the final \"a\" as \"ah\". Both are understood everywhere. This app teaches the style you hear on most Malaysian TV.",
+     "minutes": 5,
+     "words": [
+      "w-kereta",
+      "w-cerita",
+      "w-besar",
+      "w-budak",
+      "w-sejuk",
+      "w-kasut"
+     ],
+     "sentences": []
+    }
+   ]
+  },
+  {
+   "id": "b03",
+   "position": 3,
+   "title": "Basic Greetings",
+   "malayTitle": "Salam dan Sapaan",
+   "lessons": [
+    {
+     "id": "b03-l1",
+     "category": "basics",
+     "position": 6,
+     "title": "Greetings through the day",
+     "intro": "\"Selamat\" means \"safe\". Add a time of day and you have a greeting: \"selamat pagi\" is \"good morning\".",
+     "noteTitle": "When to use which",
+     "note": "Say \"selamat pagi\" until about noon, \"selamat tengah hari\" around lunch, \"selamat petang\" in the afternoon, and \"selamat malam\" at night. Unlike \"good night\" in English, \"selamat malam\" can also greet someone.",
+     "minutes": 5,
+     "words": [
+      "w-selamat-pagi",
+      "w-selamat-tengah-hari",
+      "w-selamat-petang",
+      "w-selamat-malam",
+      "w-selamat-datang",
+      "w-apa-khabar"
+     ],
+     "sentences": []
+    },
+    {
+     "id": "b03-l2",
+     "category": "basics",
+     "position": 7,
+     "title": "Meeting and leaving",
+     "intro": "Malay has two ways to say goodbye, and it depends on who is leaving. This lesson also gives you the friendly words people use in between.",
+     "noteTitle": "Two goodbyes",
+     "note": "If you are staying, say \"selamat jalan\" (safe journey) to the person who leaves. If you are leaving, say \"selamat tinggal\" to the person who stays. With friends, \"jumpa lagi\" works for both.",
+     "minutes": 5,
+     "words": [
+      "w-helo",
+      "w-khabar-baik",
+      "w-selamat-jalan",
+      "w-selamat-tinggal",
+      "w-jumpa-lagi",
+      "w-kawan"
+     ],
+     "sentences": []
+    },
+    {
+     "id": "b03-l3",
+     "category": "expressions",
+     "position": 8,
+     "title": "Please, thank you and sorry",
+     "intro": "Polite words open doors in Malaysia. These six will help you in shops, offices and homes.",
+     "noteTitle": "Three kinds of \"please\"",
+     "note": "\"Tolong\" asks for help: \"Tolong saya.\" \"Sila\" invites someone to do something: \"Sila masuk.\" When you order food, a polite voice and \"terima kasih\" are enough.",
+     "minutes": 5,
+     "words": [
+      "w-terima-kasih",
+      "w-sama-sama",
+      "w-maaf",
+      "w-tolong",
+      "w-sila",
+      "w-tak-apa"
+     ],
+     "sentences": []
+    }
+   ]
+  },
+  {
+   "id": "b04",
+   "position": 4,
+   "title": "Introducing Yourself",
+   "malayTitle": "Memperkenalkan Diri",
+   "lessons": [
+    {
+     "id": "b04-l1",
+     "category": "conversation",
+     "position": 9,
+     "title": "My name is",
+     "intro": "To say \"my\", put the word after the thing: \"nama saya\" is \"name my\", which means \"my name\". The same order works for everything you own.",
+     "noteTitle": "The owner comes second",
+     "note": "\"Nama saya\" (my name), \"buku awak\" (your book), \"rumah Ali\" (Ali's house). Malay does not need an extra word like \"of\" or \"'s\".",
+     "minutes": 5,
+     "words": [
+      "w-nama",
+      "w-dari",
+      "w-tinggal",
+      "w-umur",
+      "w-gembira",
+      "w-jumpa"
+     ],
+     "sentences": []
+    },
+    {
+     "id": "b04-l2",
+     "category": "conversation",
+     "position": 10,
+     "title": "What do you do?",
+     "intro": "Now say what you do. Put the job straight after \"saya\": \"Saya pelajar\" means \"I am a student.\"",
+     "noteTitle": "Cikgu or guru?",
+     "note": "\"Guru\" is the word for the job. \"Cikgu\" is what you call a teacher when you speak to them, and people use it for the job in everyday speech too.",
+     "minutes": 5,
+     "words": [
+      "w-pelajar",
+      "w-cikgu",
+      "w-kerja",
+      "w-doktor",
+      "w-universiti",
+      "w-bujang"
+     ],
+     "sentences": []
+    }
+   ]
+  },
+  {
+   "id": "b05",
+   "position": 5,
+   "title": "Numbers 1 to 100",
+   "malayTitle": "Nombor 1 hingga 100",
+   "lessons": [
+    {
+     "id": "b05-l1",
+     "category": "numbers",
+     "position": 11,
+     "title": "One to ten",
+     "intro": "Ten words build every number up to one hundred. Say them aloud until they feel easy.",
+     "noteTitle": "Counting people and things",
+     "note": "Malay often puts a counting word between the number and the thing. Use \"orang\" for people: \"dua orang pelajar\" (two students). You will learn more of these later.",
+     "minutes": 7,
+     "words": [
+      "w-satu",
+      "w-dua",
+      "w-tiga",
+      "w-empat",
+      "w-lima",
+      "w-enam",
+      "w-tujuh",
+      "w-lapan",
+      "w-sembilan",
+      "w-sepuluh"
+     ],
+     "sentences": []
+    },
+    {
+     "id": "b05-l2",
+     "category": "numbers",
+     "position": 12,
+     "title": "Eleven to nineteen",
+     "intro": "For the teens, put \"belas\" after the number: \"dua belas\" is twelve. Eleven is special: it is \"sebelas\", not \"satu belas\".",
+     "noteTitle": "The short \"se\"",
+     "note": "\"Se\" is a short form of \"satu\". You see it in \"sepuluh\" (ten), \"sebelas\" (eleven) and \"seratus\" (one hundred).",
+     "minutes": 5,
+     "words": [
+      "w-sebelas",
+      "w-dua-belas",
+      "w-lima-belas",
+      "w-enam-belas",
+      "w-lapan-belas",
+      "w-nombor"
+     ],
+     "sentences": [
+      {
+       "ms": "Tiga belas, empat belas, tujuh belas, sembilan belas.",
+       "en": "Thirteen, fourteen, seventeen, nineteen.",
+       "bn": "তেরো, চৌদ্দ, সতেরো, উনিশ।"
+      }
+     ]
+    },
+    {
+     "id": "b05-l3",
+     "category": "numbers",
+     "position": 13,
+     "title": "Twenty to one hundred",
+     "intro": "For the tens, use \"puluh\": \"dua puluh\" is twenty. Then add the small number: \"dua puluh satu\" is twenty-one.",
+     "noteTitle": "Build any number",
+     "note": "47 is \"empat puluh tujuh\". 99 is \"sembilan puluh sembilan\". 100 is \"seratus\".",
+     "minutes": 5,
+     "words": [
+      "w-dua-puluh",
+      "w-tiga-puluh",
+      "w-lima-puluh",
+      "w-tujuh-puluh-lima",
+      "w-seratus",
+      "w-berapa"
+     ],
+     "sentences": [
+      {
+       "ms": "Empat puluh tujuh, lapan puluh dua, sembilan puluh sembilan.",
+       "en": "Forty-seven, eighty-two, ninety-nine.",
+       "bn": "সাতচল্লিশ, বিরাশি, নিরানব্বই।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b06",
+   "position": 6,
+   "title": "Days and Months",
+   "malayTitle": "Hari dan Bulan",
+   "lessons": [
+    {
+     "id": "b06-l1",
+     "category": "numbers",
+     "position": 14,
+     "title": "Days of the week",
+     "intro": "Put \"hari\" (day) before the name: \"hari Isnin\" is Monday. In most of Malaysia the weekend is Saturday and Sunday.",
+     "noteTitle": "Names from Arabic",
+     "note": "The names of most days came into Malay from Arabic, so \"Khamis\", \"Jumaat\" and \"Sabtu\" may sound familiar. \"Ahad\" comes from the Arabic word for \"one\".",
+     "minutes": 6,
+     "words": [
+      "w-hari",
+      "w-isnin",
+      "w-selasa",
+      "w-rabu",
+      "w-khamis",
+      "w-jumaat",
+      "w-sabtu",
+      "w-ahad"
+     ],
+     "sentences": []
+    },
+    {
+     "id": "b06-l2",
+     "category": "numbers",
+     "position": 15,
+     "title": "Months of the year",
+     "intro": "The months look a lot like English. Put \"bulan\" before the name: \"bulan Mei\" is the month of May.",
+     "noteTitle": "Writing a date",
+     "note": "The day comes first, then the month and the year: \"31 Ogos 1957\". Malaysia celebrates its independence on that date every year.",
+     "minutes": 6,
+     "words": [
+      "w-bulan",
+      "w-tahun",
+      "w-januari",
+      "w-mac",
+      "w-jun",
+      "w-julai",
+      "w-ogos",
+      "w-disember"
+     ],
+     "sentences": [
+      {
+       "ms": "Februari, April, Mei, September, Oktober, November.",
+       "en": "February, April, May, September, October, November.",
+       "bn": "ফেব্রুয়ারি, এপ্রিল, মে, সেপ্টেম্বর, অক্টোবর, নভেম্বর।"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b07",
+   "position": 7,
+   "title": "Colors",
+   "malayTitle": "Warna",
+   "lessons": [
+    {
+     "id": "b07-l1",
+     "category": "basics",
+     "position": 16,
+     "title": "Basic colors",
+     "intro": "Colors come after the thing they describe: \"baju merah\" is \"a red shirt\". The word order is always thing first, then description.",
+     "noteTitle": "Describing words come second",
+     "note": "English says \"red shirt\". Malay says \"baju merah\" (shirt red). This is true for all describing words: \"rumah besar\" (big house), \"kopi panas\" (hot coffee).",
+     "minutes": 5,
+     "words": [
+      "w-warna",
+      "w-merah",
+      "w-biru",
+      "w-kuning",
+      "w-hijau",
+      "w-putih",
+      "w-hitam"
+     ],
+     "sentences": []
+    },
+    {
+     "id": "b07-l2",
+     "category": "basics",
+     "position": 17,
+     "title": "More colors and shades",
+     "intro": "Learn a few more colors, then make them lighter or darker with \"muda\" (young) and \"tua\" (old).",
+     "noteTitle": "Young and old colors",
+     "note": "\"Biru muda\" is light blue, and \"biru tua\" is dark blue. Literally they are \"young blue\" and \"old blue\".",
+     "minutes": 5,
+     "words": [
+      "w-oren",
+      "w-ungu",
+      "w-kelabu",
+      "w-coklat",
+      "w-muda",
+      "w-tua"
+     ],
+     "sentences": []
+    }
+   ]
+  },
+  {
+   "id": "b08",
+   "position": 8,
+   "title": "Family Members",
+   "malayTitle": "Ahli Keluarga",
+   "lessons": [
+    {
+     "id": "b08-l1",
+     "category": "family",
+     "position": 18,
+     "title": "My close family",
+     "intro": "Age matters more than gender in Malay family words. You need to know who is older: \"abang\" is an older brother, and \"adik\" is any younger brother or sister.",
+     "noteTitle": "Adik covers both",
+     "note": "\"Adik lelaki\" is a younger brother and \"adik perempuan\" is a younger sister. People often just say \"adik\".",
+     "minutes": 5,
+     "words": [
+      "w-keluarga",
+      "w-ibu",
+      "w-ayah",
+      "w-abang",
+      "w-kakak",
+      "w-adik"
+     ],
+     "sentences": []
+    },
+    {
+     "id": "b08-l2",
+     "category": "family",
+     "position": 19,
+     "title": "The wider family",
+     "intro": "Malaysians also use family words for people who are not relatives. You can call a friendly shop owner \"mak cik\" (auntie) or \"pak cik\" (uncle).",
+     "noteTitle": "Polite names for strangers",
+     "note": "\"Pak cik\" and \"mak cik\" suit people about your parents' age. Use \"abang\" or \"kakak\" for people a little older than you.",
+     "minutes": 5,
+     "words": [
+      "w-datuk",
+      "w-nenek",
+      "w-anak",
+      "w-suami",
+      "w-isteri",
+      "w-pak-cik",
+      "w-mak-cik"
+     ],
+     "sentences": []
+    }
+   ]
+  },
+  {
+   "id": "b09",
+   "position": 9,
+   "title": "Common Objects",
+   "malayTitle": "Benda Biasa",
+   "lessons": [
+    {
+     "id": "b09-l1",
+     "category": "basics",
+     "position": 20,
+     "title": "Things in your bag",
+     "intro": "Look in your bag. These are the things most people carry.",
+     "noteTitle": "One thing, many things",
+     "note": "Malay does not add \"-s\". \"Buku\" can be one book or many. To show there are many, repeat the word (\"buku-buku\") or use a number (\"tiga buah buku\").",
+     "minutes": 5,
+     "words": [
+      "w-buku",
+      "w-pen",
+      "w-beg",
+      "w-telefon",
+      "w-kunci",
+      "w-duit",
+      "w-payung"
+     ],
+     "sentences": []
+    },
+    {
+     "id": "b09-l2",
+     "category": "basics",
+     "position": 21,
+     "title": "Things at home",
+     "intro": "Name the things around you at home. Put \"di\" before a place to say where something is.",
+     "noteTitle": "In, on and under",
+     "note": "\"Di dalam\" is \"inside\", \"di atas\" is \"on top of\" and \"di bawah\" is \"under\": \"di bawah kerusi\" (under the chair).",
+     "minutes": 5,
+     "words": [
+      "w-rumah",
+      "w-meja",
+      "w-kerusi",
+      "w-pintu",
+      "w-tingkap",
+      "w-bilik",
+      "w-lampu"
+     ],
+     "sentences": []
+    }
+   ]
+  },
+  {
+   "id": "b10",
+   "position": 10,
+   "title": "Food and Drinks",
+   "malayTitle": "Makanan dan Minuman",
+   "lessons": [
+    {
+     "id": "b10-l1",
+     "category": "food",
+     "position": 22,
+     "title": "Eating and drinking",
+     "intro": "Food is a favorite topic in Malaysia. People often greet each other with \"Dah makan?\", which means \"Have you eaten?\"",
+     "noteTitle": "\"Dah makan?\"",
+     "note": "This is a friendly greeting, not always an invitation. You can answer \"Dah\" (I have) or \"Belum\" (not yet).",
+     "minutes": 5,
+     "words": [
+      "w-makan",
+      "w-minum",
+      "w-nasi",
+      "w-air",
+      "w-ayam",
+      "w-sayur",
+      "w-lapar"
+     ],
+     "sentences": []
+    },
+    {
+     "id": "b10-l2",
+     "category": "food",
+     "position": 23,
+     "title": "Drinks at the kopitiam",
+     "intro": "A \"kopitiam\" is an old-style coffee shop. Order a drink here and you will need to say how sweet and how cold.",
+     "noteTitle": "Ais and kosong",
+     "note": "Add \"ais\" for a drink with ice: \"teh ais\". Say \"kurang manis\" for less sweet, or \"kosong\" (empty) for no sugar and no milk.",
+     "minutes": 5,
+     "words": [
+      "w-kopi",
+      "w-teh",
+      "w-susu",
+      "w-gula",
+      "w-ais",
+      "w-manis",
+      "w-panas"
+     ],
+     "sentences": []
+    },
+    {
+     "id": "b10-l3",
+     "category": "food",
+     "position": 24,
+     "title": "How does it taste?",
+     "intro": "Praise the food and people will smile. Learn the words for taste, and the fruit you will find at every market.",
+     "noteTitle": "Sedap!",
+     "note": "\"Sedap\" is the best word for tasty food. Say \"Sedapnya!\" to mean \"How delicious!\" The ending \"-nya\" adds feeling.",
+     "minutes": 5,
+     "words": [
+      "w-sedap",
+      "w-pedas",
+      "w-masam",
+      "w-masin",
+      "w-buah",
+      "w-pisang",
+      "w-telur"
+     ],
+     "sentences": []
+    }
+   ]
+  },
+  {
+   "id": "b11",
+   "position": 11,
+   "title": "Basic Questions",
+   "malayTitle": "Soalan Asas",
+   "lessons": [
+    {
+     "id": "b11-l1",
+     "category": "grammar",
+     "position": 25,
+     "title": "What, who and which",
+     "intro": "Questions are simple in Malay: keep the normal word order and use a question word. In everyday speech the question word can come first or last.",
+     "noteTitle": "Two places for the question",
+     "note": "\"Apa nama awak?\" and \"Nama awak apa?\" both ask \"What is your name?\" The second sounds more relaxed.",
+     "minutes": 5,
+     "words": [
+      "w-apa",
+      "w-siapa",
+      "w-yang-mana",
+      "w-dia",
+      "w-mahu",
+      "w-tahu"
+     ],
+     "sentences": []
+    },
+    {
+     "id": "b11-l2",
+     "category": "grammar",
+     "position": 26,
+     "title": "Where and when",
+     "intro": "Ask about places and times. \"Di mana\" asks where something is, and \"ke mana\" asks where someone is going.",
+     "noteTitle": "Di, ke and dari",
+     "note": "\"Di mana\" is \"where (at)\", \"ke mana\" is \"where to\", and \"dari mana\" is \"where from\". The small word tells you the direction.",
+     "minutes": 5,
+     "words": [
+      "w-di-mana",
+      "w-ke-mana",
+      "w-bila",
+      "w-tandas",
+      "w-sini",
+      "w-sana"
+     ],
+     "sentences": []
+    },
+    {
+     "id": "b11-l3",
+     "category": "grammar",
+     "position": 27,
+     "title": "Why, how and yes-or-no",
+     "intro": "Ask \"why\" and \"how\", and learn how to turn any sentence into a yes-or-no question.",
+     "noteTitle": "Yes-or-no questions",
+     "note": "Raise your voice at the end: \"Awak lapar?\" In formal Malay, start with \"adakah\": \"Adakah awak lapar?\" People also add \"ke\" at the end: \"Lapar ke?\"",
+     "minutes": 5,
+     "words": [
+      "w-kenapa",
+      "w-kerana",
+      "w-bagaimana",
+      "w-faham",
+      "w-soalan",
+      "w-jawapan"
+     ],
+     "sentences": []
+    }
+   ]
+  },
+  {
+   "id": "b12",
+   "position": 12,
+   "title": "Basic Sentence Formation",
+   "malayTitle": "Pembentukan Ayat Asas",
+   "lessons": [
+    {
+     "id": "b12-l1",
+     "category": "grammar",
+     "position": 28,
+     "title": "Who does what",
+     "intro": "The basic order is the same as in English: who, then the action, then the thing. \"Saya baca buku\" is \"I read a book.\" The verb never changes, whoever does it.",
+     "noteTitle": "One form for everyone",
+     "note": "\"Saya baca\", \"dia baca\", \"mereka baca\": the verb stays the same. Formal Malay adds a prefix, as in \"membaca\", and you will meet that later.",
+     "minutes": 5,
+     "words": [
+      "w-kami",
+      "w-kita",
+      "w-mereka",
+      "w-baca",
+      "w-tulis",
+      "w-dengar"
+     ],
+     "sentences": []
+    },
+    {
+     "id": "b12-l2",
+     "category": "grammar",
+     "position": 29,
+     "title": "Describing things",
+     "intro": "Describe things by putting the word after them. Add \"yang\" to point at one of several: \"yang besar\" is \"the big one\".",
+     "noteTitle": "Using \"sangat\"",
+     "note": "\"Sangat\" means \"very\" and comes before the describing word: \"sangat cantik\". In speech, people often say \"cantik sangat\" or \"cantiknya\".",
+     "minutes": 5,
+     "words": [
+      "w-kecil",
+      "w-cantik",
+      "w-baharu",
+      "w-lama",
+      "w-bersih",
+      "w-kotor"
+     ],
+     "sentences": []
+    },
+    {
+     "id": "b12-l3",
+     "category": "grammar",
+     "position": 30,
+     "title": "Joining ideas",
+     "intro": "Small linking words turn short sentences into real conversation. Learn \"and\", \"but\", \"or\" and \"with\".",
+     "noteTitle": "Use \"dengan\" for \"with\"",
+     "note": "\"Saya pergi dengan Ali\" is \"I go with Ali.\" \"Dengan\" also shows how you do something: \"dengan kereta\" is \"by car\".",
+     "minutes": 5,
+     "words": [
+      "w-dan",
+      "w-tetapi",
+      "w-atau",
+      "w-dengan",
+      "w-suka",
+      "w-pergi"
+     ],
+     "sentences": []
+    }
+   ]
+  }
+ ]
+}

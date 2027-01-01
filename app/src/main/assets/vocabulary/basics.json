@@ -1,0 +1,1040 @@
+{
+ "category": "basics",
+ "words": [
+  {
+   "id": "w-saya",
+   "ms": "saya",
+   "en": "I, me",
+   "bn": "আমি",
+   "say": "sah-yuh",
+   "level": 1,
+   "position": 1,
+   "lesson": "b01-l1",
+   "example": {
+    "ms": "Saya suka bahasa Melayu.",
+    "en": "I like the Malay language.",
+    "bn": "আমি মালয় ভাষা পছন্দ করি।"
+   }
+  },
+  {
+   "id": "w-awak",
+   "ms": "awak",
+   "en": "you (friendly)",
+   "bn": "তুমি",
+   "say": "ah-wahk",
+   "level": 1,
+   "position": 2,
+   "lesson": "b01-l1",
+   "example": {
+    "ms": "Awak mahu kopi?",
+    "en": "Do you want coffee?",
+    "bn": "তুমি কি কফি চাও?"
+   }
+  },
+  {
+   "id": "w-ya",
+   "ms": "ya",
+   "en": "yes",
+   "bn": "হ্যাঁ",
+   "say": "yah",
+   "level": 1,
+   "position": 3,
+   "lesson": "b01-l1",
+   "example": {
+    "ms": "Ya, saya faham.",
+    "en": "Yes, I understand.",
+    "bn": "হ্যাঁ, আমি বুঝেছি।"
+   }
+  },
+  {
+   "id": "w-tidak",
+   "ms": "tidak",
+   "en": "no, not",
+   "bn": "না",
+   "say": "tee-dahk",
+   "level": 1,
+   "position": 4,
+   "lesson": "b01-l1",
+   "example": {
+    "ms": "Saya tidak lapar.",
+    "en": "I am not hungry.",
+    "bn": "আমার ক্ষুধা নেই।"
+   }
+  },
+  {
+   "id": "w-boleh",
+   "ms": "boleh",
+   "en": "can, may",
+   "bn": "পারা",
+   "say": "boh-leh",
+   "level": 1,
+   "position": 5,
+   "lesson": "b01-l1",
+   "example": {
+    "ms": "Awak boleh cuba.",
+    "en": "You can try.",
+    "bn": "তুমি চেষ্টা করতে পারো।"
+   }
+  },
+  {
+   "id": "w-bahasa",
+   "ms": "bahasa",
+   "en": "language",
+   "bn": "ভাষা",
+   "say": "bah-hah-suh",
+   "level": 1,
+   "position": 6,
+   "lesson": "b01-l1",
+   "example": {
+    "ms": "Bahasa Melayu mudah.",
+    "en": "The Malay language is easy.",
+    "bn": "মালয় ভাষা সহজ।"
+   }
+  },
+  {
+   "id": "w-ini",
+   "ms": "ini",
+   "en": "this",
+   "bn": "এটা",
+   "say": "ee-nee",
+   "level": 1,
+   "position": 7,
+   "lesson": "b01-l2",
+   "example": {
+    "ms": "Ini buku saya.",
+    "en": "This is my book.",
+    "bn": "এটা আমার বই।"
+   }
+  },
+  {
+   "id": "w-itu",
+   "ms": "itu",
+   "en": "that",
+   "bn": "ওটা",
+   "say": "ee-too",
+   "level": 1,
+   "position": 8,
+   "lesson": "b01-l2",
+   "example": {
+    "ms": "Itu rumah Aina.",
+    "en": "That is Aina's house.",
+    "bn": "ওটা আইনার বাড়ি।"
+   }
+  },
+  {
+   "id": "w-ada",
+   "ms": "ada",
+   "en": "there is, to have",
+   "bn": "আছে",
+   "say": "ah-duh",
+   "level": 1,
+   "position": 9,
+   "lesson": "b01-l2",
+   "example": {
+    "ms": "Saya ada soalan.",
+    "en": "I have a question.",
+    "bn": "আমার একটা প্রশ্ন আছে।"
+   }
+  },
+  {
+   "id": "w-orang",
+   "ms": "orang",
+   "en": "person, people",
+   "bn": "মানুষ",
+   "say": "oh-rahng",
+   "level": 1,
+   "position": 10,
+   "lesson": "b01-l2",
+   "example": {
+    "ms": "Orang itu baik.",
+    "en": "That person is kind.",
+    "bn": "ওই মানুষটা ভালো।"
+   }
+  },
+  {
+   "id": "w-negara",
+   "ms": "negara",
+   "en": "country",
+   "bn": "দেশ",
+   "say": "nuh-gah-ruh",
+   "level": 1,
+   "position": 11,
+   "lesson": "b01-l2",
+   "example": {
+    "ms": "Malaysia negara yang cantik.",
+    "en": "Malaysia is a beautiful country.",
+    "bn": "মালয়েশিয়া একটা সুন্দর দেশ।"
+   }
+  },
+  {
+   "id": "w-belajar",
+   "ms": "belajar",
+   "en": "to study, to learn",
+   "bn": "শেখা",
+   "say": "buh-lah-jah",
+   "level": 1,
+   "position": 12,
+   "lesson": "b01-l2",
+   "example": {
+    "ms": "Saya belajar bahasa Melayu.",
+    "en": "I am learning Malay.",
+    "bn": "আমি মালয় ভাষা শিখছি।"
+   }
+  },
+  {
+   "id": "w-api",
+   "ms": "api",
+   "en": "fire",
+   "bn": "আগুন",
+   "say": "ah-pee",
+   "level": 1,
+   "position": 13,
+   "lesson": "b02-l1",
+   "example": {
+    "ms": "Api itu panas.",
+    "en": "The fire is hot.",
+    "bn": "আগুনটা গরম।"
+   }
+  },
+  {
+   "id": "w-ikan",
+   "ms": "ikan",
+   "en": "fish",
+   "bn": "মাছ",
+   "say": "ee-kahn",
+   "level": 1,
+   "position": 14,
+   "lesson": "b02-l1",
+   "example": {
+    "ms": "Kucing suka ikan.",
+    "en": "Cats like fish.",
+    "bn": "বিড়াল মাছ পছন্দ করে।"
+   }
+  },
+  {
+   "id": "w-ular",
+   "ms": "ular",
+   "en": "snake",
+   "bn": "সাপ",
+   "say": "oo-lah",
+   "level": 1,
+   "position": 15,
+   "lesson": "b02-l1",
+   "example": {
+    "ms": "Saya takut ular.",
+    "en": "I am afraid of snakes.",
+    "bn": "আমি সাপ ভয় পাই।"
+   }
+  },
+  {
+   "id": "w-emas",
+   "ms": "emas",
+   "en": "gold",
+   "bn": "সোনা",
+   "say": "uh-mahs",
+   "level": 1,
+   "position": 16,
+   "lesson": "b02-l1",
+   "example": {
+    "ms": "Cincin ini emas.",
+    "en": "This ring is gold.",
+    "bn": "এই আংটিটা সোনার।"
+   }
+  },
+  {
+   "id": "w-ekor",
+   "ms": "ekor",
+   "en": "tail",
+   "bn": "লেজ",
+   "say": "eh-koh",
+   "level": 1,
+   "position": 17,
+   "lesson": "b02-l1",
+   "example": {
+    "ms": "Ekor monyet panjang.",
+    "en": "A monkey's tail is long.",
+    "bn": "বানরের লেজ লম্বা।"
+   }
+  },
+  {
+   "id": "w-otak",
+   "ms": "otak",
+   "en": "brain",
+   "bn": "মস্তিষ্ক",
+   "say": "oh-tahk",
+   "level": 1,
+   "position": 18,
+   "lesson": "b02-l1",
+   "example": {
+    "ms": "Otak kita perlu rehat.",
+    "en": "Our brain needs rest.",
+    "bn": "আমাদের মস্তিষ্কের বিশ্রাম দরকার।"
+   }
+  },
+  {
+   "id": "w-cawan",
+   "ms": "cawan",
+   "en": "cup",
+   "bn": "কাপ",
+   "say": "chah-wahn",
+   "level": 1,
+   "position": 19,
+   "lesson": "b02-l2",
+   "example": {
+    "ms": "Cawan ini kosong.",
+    "en": "This cup is empty.",
+    "bn": "এই কাপটা খালি।"
+   }
+  },
+  {
+   "id": "w-bunga",
+   "ms": "bunga",
+   "en": "flower",
+   "bn": "ফুল",
+   "say": "boo-nguh",
+   "level": 1,
+   "position": 20,
+   "lesson": "b02-l2",
+   "example": {
+    "ms": "Bunga itu wangi.",
+    "en": "That flower smells nice.",
+    "bn": "ফুলটার সুন্দর গন্ধ।"
+   }
+  },
+  {
+   "id": "w-nyamuk",
+   "ms": "nyamuk",
+   "en": "mosquito",
+   "bn": "মশা",
+   "say": "nyah-mohk",
+   "level": 1,
+   "position": 21,
+   "lesson": "b02-l2",
+   "example": {
+    "ms": "Ada nyamuk di sini.",
+    "en": "There are mosquitoes here.",
+    "bn": "এখানে মশা আছে।"
+   }
+  },
+  {
+   "id": "w-syarikat",
+   "ms": "syarikat",
+   "en": "company",
+   "bn": "কোম্পানি",
+   "say": "shah-ree-kaht",
+   "level": 1,
+   "position": 22,
+   "lesson": "b02-l2",
+   "example": {
+    "ms": "Syarikat itu besar.",
+    "en": "That company is big.",
+    "bn": "ওই কোম্পানিটা বড়।"
+   }
+  },
+  {
+   "id": "w-gigi",
+   "ms": "gigi",
+   "en": "tooth, teeth",
+   "bn": "দাঁত",
+   "say": "gee-gee",
+   "level": 1,
+   "position": 23,
+   "lesson": "b02-l2",
+   "example": {
+    "ms": "Saya gosok gigi.",
+    "en": "I brush my teeth.",
+    "bn": "আমি দাঁত মাজি।"
+   }
+  },
+  {
+   "id": "w-jari",
+   "ms": "jari",
+   "en": "finger",
+   "bn": "আঙুল",
+   "say": "jah-ree",
+   "level": 1,
+   "position": 24,
+   "lesson": "b02-l2",
+   "example": {
+    "ms": "Jari saya sakit.",
+    "en": "My finger hurts.",
+    "bn": "আমার আঙুল ব্যথা করছে।"
+   }
+  },
+  {
+   "id": "w-kereta",
+   "ms": "kereta",
+   "en": "car",
+   "bn": "গাড়ি",
+   "say": "kuh-reh-tuh",
+   "level": 1,
+   "position": 25,
+   "lesson": "b02-l3",
+   "example": {
+    "ms": "Kereta itu baharu.",
+    "en": "That car is new.",
+    "bn": "গাড়িটা নতুন।"
+   }
+  },
+  {
+   "id": "w-cerita",
+   "ms": "cerita",
+   "en": "story",
+   "bn": "গল্প",
+   "say": "chuh-ree-tuh",
+   "level": 1,
+   "position": 26,
+   "lesson": "b02-l3",
+   "example": {
+    "ms": "Saya suka cerita ini.",
+    "en": "I like this story.",
+    "bn": "আমার এই গল্পটা ভালো লাগে।"
+   }
+  },
+  {
+   "id": "w-besar",
+   "ms": "besar",
+   "en": "big",
+   "bn": "বড়",
+   "say": "buh-sah",
+   "level": 1,
+   "position": 27,
+   "lesson": "b02-l3",
+   "example": {
+    "ms": "Rumah itu besar.",
+    "en": "That house is big.",
+    "bn": "ওই বাড়িটা বড়।"
+   }
+  },
+  {
+   "id": "w-budak",
+   "ms": "budak",
+   "en": "child, kid",
+   "bn": "ছোট ছেলেমেয়ে",
+   "say": "boo-dahk",
+   "level": 1,
+   "position": 28,
+   "lesson": "b02-l3",
+   "example": {
+    "ms": "Budak itu comel.",
+    "en": "That child is cute.",
+    "bn": "বাচ্চাটা খুব মিষ্টি।"
+   }
+  },
+  {
+   "id": "w-sejuk",
+   "ms": "sejuk",
+   "en": "cold",
+   "bn": "ঠান্ডা",
+   "say": "suh-johk",
+   "level": 1,
+   "position": 29,
+   "lesson": "b02-l3",
+   "example": {
+    "ms": "Air ini sejuk.",
+    "en": "This water is cold.",
+    "bn": "এই পানিটা ঠান্ডা।"
+   }
+  },
+  {
+   "id": "w-kasut",
+   "ms": "kasut",
+   "en": "shoes",
+   "bn": "জুতা",
+   "say": "kah-soht",
+   "level": 1,
+   "position": 30,
+   "lesson": "b02-l3",
+   "example": {
+    "ms": "Kasut saya hitam.",
+    "en": "My shoes are black.",
+    "bn": "আমার জুতা কালো।"
+   }
+  },
+  {
+   "id": "w-selamat-pagi",
+   "ms": "selamat pagi",
+   "en": "good morning",
+   "bn": "শুভ সকাল",
+   "say": "suh-lah-maht pah-gee",
+   "level": 1,
+   "position": 31,
+   "lesson": "b03-l1",
+   "example": {
+    "ms": "Selamat pagi, cikgu.",
+    "en": "Good morning, teacher.",
+    "bn": "শুভ সকাল, স্যার।"
+   }
+  },
+  {
+   "id": "w-selamat-tengah-hari",
+   "ms": "selamat tengah hari",
+   "en": "good day (around noon)",
+   "bn": "শুভ দুপুর",
+   "say": "suh-lah-maht tuh-ngah hah-ree",
+   "level": 1,
+   "position": 32,
+   "lesson": "b03-l1",
+   "example": {
+    "ms": "Selamat tengah hari, puan.",
+    "en": "Good day, madam.",
+    "bn": "শুভ দুপুর, ম্যাডাম।"
+   }
+  },
+  {
+   "id": "w-selamat-petang",
+   "ms": "selamat petang",
+   "en": "good afternoon",
+   "bn": "শুভ বিকাল",
+   "say": "suh-lah-maht puh-tahng",
+   "level": 1,
+   "position": 33,
+   "lesson": "b03-l1",
+   "example": {
+    "ms": "Selamat petang, encik.",
+    "en": "Good afternoon, sir.",
+    "bn": "শুভ বিকাল, স্যার।"
+   }
+  },
+  {
+   "id": "w-selamat-malam",
+   "ms": "selamat malam",
+   "en": "good evening, good night",
+   "bn": "শুভ সন্ধ্যা, শুভ রাত্রি",
+   "say": "suh-lah-maht mah-lahm",
+   "level": 1,
+   "position": 34,
+   "lesson": "b03-l1",
+   "example": {
+    "ms": "Selamat malam, semua.",
+    "en": "Good evening, everyone.",
+    "bn": "সবাইকে শুভ সন্ধ্যা।"
+   }
+  },
+  {
+   "id": "w-selamat-datang",
+   "ms": "selamat datang",
+   "en": "welcome",
+   "bn": "স্বাগতম",
+   "say": "suh-lah-maht dah-tahng",
+   "level": 1,
+   "position": 35,
+   "lesson": "b03-l1",
+   "example": {
+    "ms": "Selamat datang ke Malaysia!",
+    "en": "Welcome to Malaysia!",
+    "bn": "মালয়েশিয়ায় স্বাগতম!"
+   }
+  },
+  {
+   "id": "w-apa-khabar",
+   "ms": "apa khabar",
+   "en": "how are you",
+   "bn": "কেমন আছেন",
+   "say": "ah-puh khah-bah",
+   "level": 1,
+   "position": 36,
+   "lesson": "b03-l1",
+   "example": {
+    "ms": "Apa khabar, Encik Ali?",
+    "en": "How are you, Mr. Ali?",
+    "bn": "কেমন আছেন, আলি সাহেব?"
+   }
+  },
+  {
+   "id": "w-helo",
+   "ms": "helo",
+   "en": "hello",
+   "bn": "হ্যালো",
+   "say": "heh-loh",
+   "level": 1,
+   "position": 37,
+   "lesson": "b03-l2",
+   "example": {
+    "ms": "Helo, nama saya Rahat.",
+    "en": "Hello, my name is Rahat.",
+    "bn": "হ্যালো, আমার নাম রাহাত।"
+   }
+  },
+  {
+   "id": "w-khabar-baik",
+   "ms": "khabar baik",
+   "en": "I am fine",
+   "bn": "ভালো আছি",
+   "say": "khah-bah bah-ehk",
+   "level": 1,
+   "position": 38,
+   "lesson": "b03-l2",
+   "example": {
+    "ms": "Khabar baik, terima kasih.",
+    "en": "I am fine, thank you.",
+    "bn": "ভালো আছি, ধন্যবাদ।"
+   }
+  },
+  {
+   "id": "w-selamat-jalan",
+   "ms": "selamat jalan",
+   "en": "goodbye (to someone leaving)",
+   "bn": "ভালোভাবে যাবেন",
+   "say": "suh-lah-maht jah-lahn",
+   "level": 1,
+   "position": 39,
+   "lesson": "b03-l2",
+   "example": {
+    "ms": "Selamat jalan, kawan!",
+    "en": "Goodbye, my friend!",
+    "bn": "ভালোভাবে যেও, বন্ধু!"
+   }
+  },
+  {
+   "id": "w-selamat-tinggal",
+   "ms": "selamat tinggal",
+   "en": "goodbye (to someone staying)",
+   "bn": "বিদায়",
+   "say": "suh-lah-maht teeng-gahl",
+   "level": 1,
+   "position": 40,
+   "lesson": "b03-l2",
+   "example": {
+    "ms": "Selamat tinggal, mak.",
+    "en": "Goodbye, Mom.",
+    "bn": "বিদায়, মা।"
+   }
+  },
+  {
+   "id": "w-jumpa-lagi",
+   "ms": "jumpa lagi",
+   "en": "see you again",
+   "bn": "আবার দেখা হবে",
+   "say": "joom-puh lah-gee",
+   "level": 1,
+   "position": 41,
+   "lesson": "b03-l2",
+   "example": {
+    "ms": "Jumpa lagi esok.",
+    "en": "See you again tomorrow.",
+    "bn": "কাল আবার দেখা হবে।"
+   }
+  },
+  {
+   "id": "w-kawan",
+   "ms": "kawan",
+   "en": "friend",
+   "bn": "বন্ধু",
+   "say": "kah-wahn",
+   "level": 1,
+   "position": 42,
+   "lesson": "b03-l2",
+   "example": {
+    "ms": "Aina kawan saya.",
+    "en": "Aina is my friend.",
+    "bn": "আইনা আমার বন্ধু।"
+   }
+  },
+  {
+   "id": "w-warna",
+   "ms": "warna",
+   "en": "color",
+   "bn": "রং",
+   "say": "wahr-nuh",
+   "level": 1,
+   "position": 99,
+   "lesson": "b07-l1",
+   "example": {
+    "ms": "Warna ini cantik.",
+    "en": "This color is beautiful.",
+    "bn": "এই রংটা সুন্দর।"
+   }
+  },
+  {
+   "id": "w-merah",
+   "ms": "merah",
+   "en": "red",
+   "bn": "লাল",
+   "say": "meh-rah",
+   "level": 1,
+   "position": 100,
+   "lesson": "b07-l1",
+   "example": {
+    "ms": "Baju merah itu mahal.",
+    "en": "That red shirt is expensive.",
+    "bn": "ওই লাল জামাটা দামি।"
+   }
+  },
+  {
+   "id": "w-biru",
+   "ms": "biru",
+   "en": "blue",
+   "bn": "নীল",
+   "say": "bee-roo",
+   "level": 1,
+   "position": 101,
+   "lesson": "b07-l1",
+   "example": {
+    "ms": "Langit warna biru.",
+    "en": "The sky is blue.",
+    "bn": "আকাশ নীল।"
+   }
+  },
+  {
+   "id": "w-kuning",
+   "ms": "kuning",
+   "en": "yellow",
+   "bn": "হলুদ",
+   "say": "koo-nehng",
+   "level": 1,
+   "position": 102,
+   "lesson": "b07-l1",
+   "example": {
+    "ms": "Pisang ini kuning.",
+    "en": "This banana is yellow.",
+    "bn": "এই কলাটা হলুদ।"
+   }
+  },
+  {
+   "id": "w-hijau",
+   "ms": "hijau",
+   "en": "green",
+   "bn": "সবুজ",
+   "say": "hee-jow",
+   "level": 1,
+   "position": 103,
+   "lesson": "b07-l1",
+   "example": {
+    "ms": "Saya suka teh hijau.",
+    "en": "I like green tea.",
+    "bn": "আমি সবুজ চা পছন্দ করি।"
+   }
+  },
+  {
+   "id": "w-putih",
+   "ms": "putih",
+   "en": "white",
+   "bn": "সাদা",
+   "say": "poo-teh",
+   "level": 1,
+   "position": 104,
+   "lesson": "b07-l1",
+   "example": {
+    "ms": "Kucing putih itu comel.",
+    "en": "That white cat is cute.",
+    "bn": "ওই সাদা বিড়ালটা খুব মিষ্টি।"
+   }
+  },
+  {
+   "id": "w-hitam",
+   "ms": "hitam",
+   "en": "black",
+   "bn": "কালো",
+   "say": "hee-tahm",
+   "level": 1,
+   "position": 105,
+   "lesson": "b07-l1",
+   "example": {
+    "ms": "Saya minum kopi hitam.",
+    "en": "I drink black coffee.",
+    "bn": "আমি কালো কফি খাই।"
+   }
+  },
+  {
+   "id": "w-oren",
+   "ms": "oren",
+   "en": "orange (color)",
+   "bn": "কমলা রং",
+   "say": "oh-rehn",
+   "level": 1,
+   "position": 106,
+   "lesson": "b07-l2",
+   "example": {
+    "ms": "Beg oren itu saya punya.",
+    "en": "That orange bag is mine.",
+    "bn": "ওই কমলা ব্যাগটা আমার।"
+   }
+  },
+  {
+   "id": "w-ungu",
+   "ms": "ungu",
+   "en": "purple",
+   "bn": "বেগুনি",
+   "say": "oo-ngoo",
+   "level": 1,
+   "position": 107,
+   "lesson": "b07-l2",
+   "example": {
+    "ms": "Bunga ungu itu cantik.",
+    "en": "That purple flower is beautiful.",
+    "bn": "ওই বেগুনি ফুলটা সুন্দর।"
+   }
+  },
+  {
+   "id": "w-kelabu",
+   "ms": "kelabu",
+   "en": "gray",
+   "bn": "ধূসর",
+   "say": "kuh-lah-boo",
+   "level": 1,
+   "position": 108,
+   "lesson": "b07-l2",
+   "example": {
+    "ms": "Langit kelabu hari ini.",
+    "en": "The sky is gray today.",
+    "bn": "আজ আকাশ ধূসর।"
+   }
+  },
+  {
+   "id": "w-coklat",
+   "ms": "coklat",
+   "en": "brown, chocolate",
+   "bn": "বাদামি",
+   "say": "chohk-laht",
+   "level": 1,
+   "position": 109,
+   "lesson": "b07-l2",
+   "example": {
+    "ms": "Kasut coklat ini selesa.",
+    "en": "These brown shoes are comfortable.",
+    "bn": "এই বাদামি জুতাটা আরামদায়ক।"
+   }
+  },
+  {
+   "id": "w-muda",
+   "ms": "muda",
+   "en": "young, light (color)",
+   "bn": "হালকা, তরুণ",
+   "say": "moo-duh",
+   "level": 1,
+   "position": 110,
+   "lesson": "b07-l2",
+   "example": {
+    "ms": "Saya pilih warna biru muda.",
+    "en": "I choose light blue.",
+    "bn": "আমি হালকা নীল রং বেছে নিচ্ছি।"
+   }
+  },
+  {
+   "id": "w-tua",
+   "ms": "tua",
+   "en": "old, dark (color)",
+   "bn": "গাঢ়, বৃদ্ধ",
+   "say": "too-uh",
+   "level": 1,
+   "position": 111,
+   "lesson": "b07-l2",
+   "example": {
+    "ms": "Keretanya warna hijau tua.",
+    "en": "His car is dark green.",
+    "bn": "তার গাড়িটা গাঢ় সবুজ।"
+   }
+  },
+  {
+   "id": "w-buku",
+   "ms": "buku",
+   "en": "book",
+   "bn": "বই",
+   "say": "boo-koo",
+   "level": 1,
+   "position": 125,
+   "lesson": "b09-l1",
+   "example": {
+    "ms": "Buku ini menarik.",
+    "en": "This book is interesting.",
+    "bn": "এই বইটা মজার।"
+   }
+  },
+  {
+   "id": "w-pen",
+   "ms": "pen",
+   "en": "pen",
+   "bn": "কলম",
+   "say": "pehn",
+   "level": 1,
+   "position": 126,
+   "lesson": "b09-l1",
+   "example": {
+    "ms": "Boleh pinjam pen?",
+    "en": "May I borrow a pen?",
+    "bn": "একটা কলম ধার দেবেন?"
+   }
+  },
+  {
+   "id": "w-beg",
+   "ms": "beg",
+   "en": "bag",
+   "bn": "ব্যাগ",
+   "say": "behg",
+   "level": 1,
+   "position": 127,
+   "lesson": "b09-l1",
+   "example": {
+    "ms": "Beg saya berat.",
+    "en": "My bag is heavy.",
+    "bn": "আমার ব্যাগটা ভারী।"
+   }
+  },
+  {
+   "id": "w-telefon",
+   "ms": "telefon",
+   "en": "phone",
+   "bn": "ফোন",
+   "say": "teh-luh-fohn",
+   "level": 1,
+   "position": 128,
+   "lesson": "b09-l1",
+   "example": {
+    "ms": "Telefon saya rosak.",
+    "en": "My phone is broken.",
+    "bn": "আমার ফোনটা নষ্ট।"
+   }
+  },
+  {
+   "id": "w-kunci",
+   "ms": "kunci",
+   "en": "key",
+   "bn": "চাবি",
+   "say": "koon-chee",
+   "level": 1,
+   "position": 129,
+   "lesson": "b09-l1",
+   "example": {
+    "ms": "Kunci kereta di atas meja.",
+    "en": "The car key is on the table.",
+    "bn": "গাড়ির চাবি টেবিলের উপর।"
+   }
+  },
+  {
+   "id": "w-duit",
+   "ms": "duit",
+   "en": "money",
+   "bn": "টাকা",
+   "say": "doo-eht",
+   "level": 1,
+   "position": 130,
+   "lesson": "b09-l1",
+   "example": {
+    "ms": "Saya tidak ada duit kecil.",
+    "en": "I do not have small change.",
+    "bn": "আমার কাছে খুচরা টাকা নেই।"
+   }
+  },
+  {
+   "id": "w-payung",
+   "ms": "payung",
+   "en": "umbrella",
+   "bn": "ছাতা",
+   "say": "pah-yohng",
+   "level": 1,
+   "position": 131,
+   "lesson": "b09-l1",
+   "example": {
+    "ms": "Bawa payung, nanti hujan.",
+    "en": "Bring an umbrella, it will rain later.",
+    "bn": "ছাতা নাও, পরে বৃষ্টি হবে।"
+   }
+  },
+  {
+   "id": "w-rumah",
+   "ms": "rumah",
+   "en": "house, home",
+   "bn": "বাড়ি",
+   "say": "roo-mah",
+   "level": 1,
+   "position": 132,
+   "lesson": "b09-l2",
+   "example": {
+    "ms": "Rumah saya kecil.",
+    "en": "My house is small.",
+    "bn": "আমার বাড়িটা ছোট।"
+   }
+  },
+  {
+   "id": "w-meja",
+   "ms": "meja",
+   "en": "table",
+   "bn": "টেবিল",
+   "say": "meh-juh",
+   "level": 1,
+   "position": 133,
+   "lesson": "b09-l2",
+   "example": {
+    "ms": "Meja ini baharu.",
+    "en": "This table is new.",
+    "bn": "এই টেবিলটা নতুন।"
+   }
+  },
+  {
+   "id": "w-kerusi",
+   "ms": "kerusi",
+   "en": "chair",
+   "bn": "চেয়ার",
+   "say": "kuh-roo-see",
+   "level": 1,
+   "position": 134,
+   "lesson": "b09-l2",
+   "example": {
+    "ms": "Kucing tidur di bawah kerusi.",
+    "en": "The cat sleeps under the chair.",
+    "bn": "বিড়ালটা চেয়ারের নিচে ঘুমায়।"
+   }
+  },
+  {
+   "id": "w-pintu",
+   "ms": "pintu",
+   "en": "door",
+   "bn": "দরজা",
+   "say": "peen-too",
+   "level": 1,
+   "position": 135,
+   "lesson": "b09-l2",
+   "example": {
+    "ms": "Pintu itu terbuka.",
+    "en": "That door is open.",
+    "bn": "দরজাটা খোলা।"
+   }
+  },
+  {
+   "id": "w-tingkap",
+   "ms": "tingkap",
+   "en": "window",
+   "bn": "জানালা",
+   "say": "teeng-kahp",
+   "level": 1,
+   "position": 136,
+   "lesson": "b09-l2",
+   "example": {
+    "ms": "Tolong buka tingkap.",
+    "en": "Please open the window.",
+    "bn": "জানালাটা একটু খুলে দিন।"
+   }
+  },
+  {
+   "id": "w-bilik",
+   "ms": "bilik",
+   "en": "room",
+   "bn": "ঘর",
+   "say": "bee-lehk",
+   "level": 1,
+   "position": 137,
+   "lesson": "b09-l2",
+   "example": {
+    "ms": "Bilik saya kemas.",
+    "en": "My room is tidy.",
+    "bn": "আমার ঘরটা গোছানো।"
+   }
+  },
+  {
+   "id": "w-lampu",
+   "ms": "lampu",
+   "en": "lamp, light",
+   "bn": "বাতি",
+   "say": "lahm-poo",
+   "level": 1,
+   "position": 138,
+   "lesson": "b09-l2",
+   "example": {
+    "ms": "Tolong tutup lampu.",
+    "en": "Please turn off the light.",
+    "bn": "বাতিটা একটু বন্ধ করে দিন।"
+   }
+  }
+ ]
+}

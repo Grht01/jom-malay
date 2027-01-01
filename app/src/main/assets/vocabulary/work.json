@@ -1,0 +1,260 @@
+{
+ "category": "work",
+ "words": [
+  {
+   "id": "w-mesyuarat",
+   "ms": "mesyuarat",
+   "en": "meeting",
+   "bn": "মিটিং",
+   "say": "muh-shoo-ah-raht",
+   "level": 3,
+   "position": 351,
+   "lesson": "i03-l1",
+   "example": {
+    "ms": "Mesyuarat ditunda ke hari Rabu.",
+    "en": "The meeting has been postponed to Wednesday.",
+    "bn": "মিটিং বুধবার পর্যন্ত পিছিয়েছে।"
+   }
+  },
+  {
+   "id": "w-laporan",
+   "ms": "laporan",
+   "en": "report",
+   "bn": "প্রতিবেদন",
+   "say": "lah-poh-rahn",
+   "level": 3,
+   "position": 352,
+   "lesson": "i03-l1",
+   "example": {
+    "ms": "Laporan itu perlu siap esok.",
+    "en": "The report must be ready tomorrow.",
+    "bn": "প্রতিবেদনটা কাল তৈরি হতে হবে।"
+   }
+  },
+  {
+   "id": "w-tarikh-akhir",
+   "ms": "tarikh akhir",
+   "en": "deadline",
+   "bn": "শেষ তারিখ",
+   "say": "tah-rehkh ah-kheh",
+   "level": 3,
+   "position": 353,
+   "lesson": "i03-l1",
+   "example": {
+    "ms": "Tarikh akhir ialah hari Jumaat.",
+    "en": "The deadline is Friday.",
+    "bn": "শেষ তারিখ শুক্রবার।"
+   }
+  },
+  {
+   "id": "w-hantar",
+   "ms": "hantar",
+   "en": "to send",
+   "bn": "পাঠানো",
+   "say": "hahn-tah",
+   "level": 3,
+   "position": 354,
+   "lesson": "i03-l1",
+   "example": {
+    "ms": "Saya sudah hantar e-mel itu.",
+    "en": "I have already sent that email.",
+    "bn": "আমি ইমেইলটা পাঠিয়ে দিয়েছি।"
+   }
+  },
+  {
+   "id": "w-temu-duga",
+   "ms": "temu duga",
+   "en": "job interview",
+   "bn": "চাকরির ইন্টারভিউ",
+   "say": "tuh-moo doo-guh",
+   "level": 3,
+   "position": 355,
+   "lesson": "i03-l2",
+   "example": {
+    "ms": "Saya ada temu duga pada hari Isnin.",
+    "en": "I have a job interview on Monday.",
+    "bn": "সোমবার আমার চাকরির ইন্টারভিউ আছে।"
+   }
+  },
+  {
+   "id": "w-majikan",
+   "ms": "majikan",
+   "en": "employer",
+   "bn": "নিয়োগকর্তা",
+   "say": "mah-jee-kahn",
+   "level": 3,
+   "position": 356,
+   "lesson": "i03-l2",
+   "example": {
+    "ms": "Majikan saya sangat adil.",
+    "en": "My employer is very fair.",
+    "bn": "আমার নিয়োগকর্তা খুব ন্যায্য।"
+   }
+  },
+  {
+   "id": "w-rakan-sekerja",
+   "ms": "rakan sekerja",
+   "en": "colleague",
+   "bn": "সহকর্মী",
+   "say": "rah-kahn suh-kuhr-juh",
+   "level": 3,
+   "position": 357,
+   "lesson": "i03-l2",
+   "example": {
+    "ms": "Rakan sekerja saya ramah.",
+    "en": "My colleagues are friendly.",
+    "bn": "আমার সহকর্মীরা মিশুক।"
+   }
+  },
+  {
+   "id": "w-gaji",
+   "ms": "gaji",
+   "en": "salary",
+   "bn": "বেতন",
+   "say": "gah-jee",
+   "level": 3,
+   "position": 358,
+   "lesson": "i03-l2",
+   "example": {
+    "ms": "Gaji dibayar pada hujung bulan.",
+    "en": "Salaries are paid at the end of the month.",
+    "bn": "মাসের শেষে বেতন দেওয়া হয়।"
+   }
+  },
+  {
+   "id": "w-pengalaman",
+   "ms": "pengalaman",
+   "en": "experience",
+   "bn": "অভিজ্ঞতা",
+   "say": "puh-ngah-lah-mahn",
+   "level": 3,
+   "position": 359,
+   "lesson": "i03-l2",
+   "example": {
+    "ms": "Dia ada pengalaman lima tahun.",
+    "en": "He has five years of experience.",
+    "bn": "তার পাঁচ বছরের অভিজ্ঞতা আছে।"
+   }
+  },
+  {
+   "id": "w-maklumat",
+   "ms": "maklumat",
+   "en": "information",
+   "bn": "তথ্য",
+   "say": "mahk-loo-maht",
+   "level": 3,
+   "position": 376,
+   "lesson": "i06-l1",
+   "example": {
+    "ms": "Maklumat itu ada di laman web.",
+    "en": "That information is on the website.",
+    "bn": "তথ্যটা ওয়েবসাইটে আছে।"
+   }
+  },
+  {
+   "id": "w-borang",
+   "ms": "borang",
+   "en": "form",
+   "bn": "ফরম",
+   "say": "boh-rahng",
+   "level": 3,
+   "position": 377,
+   "lesson": "i06-l1",
+   "example": {
+    "ms": "Sila isi borang ini.",
+    "en": "Please fill in this form.",
+    "bn": "এই ফরমটা পূরণ করুন।"
+   }
+  },
+  {
+   "id": "w-syarat",
+   "ms": "syarat",
+   "en": "condition, requirement",
+   "bn": "শর্ত",
+   "say": "shah-raht",
+   "level": 3,
+   "position": 378,
+   "lesson": "i06-l1",
+   "example": {
+    "ms": "Apakah syarat permohonan ini?",
+    "en": "What are the requirements for this application?",
+    "bn": "এই আবেদনের শর্ত কী?"
+   }
+  },
+  {
+   "id": "w-salinan",
+   "ms": "salinan",
+   "en": "copy",
+   "bn": "কপি, অনুলিপি",
+   "say": "sah-lee-nahn",
+   "level": 3,
+   "position": 379,
+   "lesson": "i06-l1",
+   "example": {
+    "ms": "Bawa dua salinan pasport.",
+    "en": "Bring two copies of your passport.",
+    "bn": "পাসপোর্টের দুটি কপি আনুন।"
+   }
+  },
+  {
+   "id": "w-tuan",
+   "ms": "tuan",
+   "en": "sir (formal)",
+   "bn": "জনাব",
+   "say": "too-ahn",
+   "level": 3,
+   "position": 389,
+   "lesson": "i07-l2",
+   "example": {
+    "ms": "Tuan, saya ingin bertanya.",
+    "en": "Sir, I would like to ask something.",
+    "bn": "জনাব, আমি একটা কথা জানতে চাই।"
+   }
+  },
+  {
+   "id": "w-ingin",
+   "ms": "ingin",
+   "en": "to wish, would like",
+   "bn": "ইচ্ছা করা",
+   "say": "ee-ngehn",
+   "level": 3,
+   "position": 390,
+   "lesson": "i07-l2",
+   "example": {
+    "ms": "Saya ingin memohon jawatan itu.",
+    "en": "I would like to apply for that position.",
+    "bn": "আমি ওই পদে আবেদন করতে ইচ্ছুক।"
+   }
+  },
+  {
+   "id": "w-sekian",
+   "ms": "sekian",
+   "en": "that is all (closing)",
+   "bn": "এখানেই শেষ",
+   "say": "suh-kee-ahn",
+   "level": 3,
+   "position": 391,
+   "lesson": "i07-l2",
+   "example": {
+    "ms": "Sekian, terima kasih.",
+    "en": "That is all, thank you.",
+    "bn": "এখানেই শেষ করছি, ধন্যবাদ।"
+   }
+  },
+  {
+   "id": "w-lampiran",
+   "ms": "lampiran",
+   "en": "attachment",
+   "bn": "সংযুক্তি",
+   "say": "lahm-pee-rahn",
+   "level": 3,
+   "position": 392,
+   "lesson": "i07-l2",
+   "example": {
+    "ms": "Sila rujuk lampiran.",
+    "en": "Please see the attachment.",
+    "bn": "সংযুক্তি দেখুন।"
+   }
+  }
+ ]
+}

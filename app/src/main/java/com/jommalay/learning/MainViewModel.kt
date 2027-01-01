@@ -5,22 +5,41 @@ import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.viewModelScope
 import androidx.lifecycle.viewmodel.initializer
 import androidx.lifecycle.viewmodel.viewModelFactory
-import com.jommalay.learning.data.settings.SettingsStore
-import com.jommalay.learning.domain.models.ThemeMode
-import kotlinx.coroutines.flow.SharingStarted
+import com.jommalay.learning.domain.models.AppSettings
+import com.jommalay.learning.presentation.voiceReady
+import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
-import kotlinx.coroutines.flow.stateIn
+import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.launch
 
-/** Holds the theme while the activity is recreated, so the screen never goes blank in between. */
-class MainViewModel(settings: SettingsStore) : ViewModel() {
+/** Prepares the app, and keeps the settings while the activity is recreated. */
+class MainViewModel(private val container: AppContainer) : ViewModel() {
 
-    /** Null only during the first few milliseconds after the app starts. */
-    val themeMode: StateFlow<ThemeMode?> = settings.themeMode
-        .stateIn(viewModelScope, SharingStarted.Eagerly, null)
+    private val _settings = MutableStateFlow<AppSettings?>(null)
+
+    /** Null until the lessons are in the database and the settings have been read. */
+    val settings: StateFlow<AppSettings?> = _settings.asStateFlow()
+
+    init {
+        viewModelScope.launch {
+            container.prepare()
+            container.settingsStore.settings.collect { _settings.value = it }
+        }
+    }
+
+    /** The user may come back on a new day, or after installing a Malay voice. */
+    fun resumed() {
+        container.progress.refreshToday()
+        container.speaker.refresh()
+        viewModelScope.launch {
+            container.prepare()
+            container.progress.prepareChallenge(container.voiceReady())
+        }
+    }
 
     companion object {
-        fun factory(settings: SettingsStore): ViewModelProvider.Factory = viewModelFactory {
-            initializer { MainViewModel(settings) }
+        fun factory(container: AppContainer): ViewModelProvider.Factory = viewModelFactory {
+            initializer { MainViewModel(container) }
         }
     }
 }

@@ -1,0 +1,455 @@
+{
+ "category": "family",
+ "words": [
+  {
+   "id": "w-keluarga",
+   "ms": "keluarga",
+   "en": "family",
+   "bn": "পরিবার",
+   "say": "kuh-loo-ahr-guh",
+   "level": 1,
+   "position": 112,
+   "lesson": "b08-l1",
+   "example": {
+    "ms": "Keluarga saya besar.",
+    "en": "My family is big.",
+    "bn": "আমার পরিবার বড়।"
+   }
+  },
+  {
+   "id": "w-ibu",
+   "ms": "ibu",
+   "en": "mother",
+   "bn": "মা",
+   "say": "ee-boo",
+   "level": 1,
+   "position": 113,
+   "lesson": "b08-l1",
+   "example": {
+    "ms": "Ibu saya pandai memasak.",
+    "en": "My mother is good at cooking.",
+    "bn": "আমার মা ভালো রান্না করেন।"
+   }
+  },
+  {
+   "id": "w-ayah",
+   "ms": "ayah",
+   "en": "father",
+   "bn": "বাবা",
+   "say": "ah-yah",
+   "level": 1,
+   "position": 114,
+   "lesson": "b08-l1",
+   "example": {
+    "ms": "Ayah saya suka memancing.",
+    "en": "My father likes fishing.",
+    "bn": "আমার বাবা মাছ ধরতে ভালোবাসেন।"
+   }
+  },
+  {
+   "id": "w-abang",
+   "ms": "abang",
+   "en": "older brother",
+   "bn": "বড় ভাই",
+   "say": "ah-bahng",
+   "level": 1,
+   "position": 115,
+   "lesson": "b08-l1",
+   "example": {
+    "ms": "Abang saya tinggi.",
+    "en": "My older brother is tall.",
+    "bn": "আমার বড় ভাই লম্বা।"
+   }
+  },
+  {
+   "id": "w-kakak",
+   "ms": "kakak",
+   "en": "older sister",
+   "bn": "বড় বোন",
+   "say": "kah-kahk",
+   "level": 1,
+   "position": 116,
+   "lesson": "b08-l1",
+   "example": {
+    "ms": "Kakak saya belajar di Ipoh.",
+    "en": "My older sister studies in Ipoh.",
+    "bn": "আমার বড় বোন ইপোতে পড়ে।"
+   }
+  },
+  {
+   "id": "w-adik",
+   "ms": "adik",
+   "en": "younger brother or sister",
+   "bn": "ছোট ভাই বা বোন",
+   "say": "ah-dehk",
+   "level": 1,
+   "position": 117,
+   "lesson": "b08-l1",
+   "example": {
+    "ms": "Adik saya suka kartun.",
+    "en": "My younger brother likes cartoons.",
+    "bn": "আমার ছোট ভাই কার্টুন পছন্দ করে।"
+   }
+  },
+  {
+   "id": "w-datuk",
+   "ms": "datuk",
+   "en": "grandfather",
+   "bn": "দাদা, নানা",
+   "say": "dah-tohk",
+   "level": 1,
+   "position": 118,
+   "lesson": "b08-l2",
+   "example": {
+    "ms": "Datuk suka minum teh.",
+    "en": "Grandfather likes to drink tea.",
+    "bn": "দাদু চা খেতে ভালোবাসেন।"
+   }
+  },
+  {
+   "id": "w-nenek",
+   "ms": "nenek",
+   "en": "grandmother",
+   "bn": "দাদি, নানি",
+   "say": "neh-nehk",
+   "level": 1,
+   "position": 119,
+   "lesson": "b08-l2",
+   "example": {
+    "ms": "Nenek tinggal di kampung.",
+    "en": "Grandmother lives in the village.",
+    "bn": "নানি গ্রামে থাকেন।"
+   }
+  },
+  {
+   "id": "w-anak",
+   "ms": "anak",
+   "en": "child (son or daughter)",
+   "bn": "সন্তান",
+   "say": "ah-nahk",
+   "level": 1,
+   "position": 120,
+   "lesson": "b08-l2",
+   "example": {
+    "ms": "Dia ada dua orang anak.",
+    "en": "She has two children.",
+    "bn": "তার দুটি সন্তান আছে।"
+   }
+  },
+  {
+   "id": "w-suami",
+   "ms": "suami",
+   "en": "husband",
+   "bn": "স্বামী",
+   "say": "soo-ah-mee",
+   "level": 1,
+   "position": 121,
+   "lesson": "b08-l2",
+   "example": {
+    "ms": "Suami Aina seorang doktor.",
+    "en": "Aina's husband is a doctor.",
+    "bn": "আইনার স্বামী একজন ডাক্তার।"
+   }
+  },
+  {
+   "id": "w-isteri",
+   "ms": "isteri",
+   "en": "wife",
+   "bn": "স্ত্রী",
+   "say": "ees-tuh-ree",
+   "level": 1,
+   "position": 122,
+   "lesson": "b08-l2",
+   "example": {
+    "ms": "Isteri saya dari Johor.",
+    "en": "My wife is from Johor.",
+    "bn": "আমার স্ত্রী জোহর থেকে।"
+   }
+  },
+  {
+   "id": "w-pak-cik",
+   "ms": "pak cik",
+   "en": "uncle",
+   "bn": "চাচা, মামা",
+   "say": "pahk chehk",
+   "level": 1,
+   "position": 123,
+   "lesson": "b08-l2",
+   "example": {
+    "ms": "Pak cik saya ada kedai.",
+    "en": "My uncle has a shop.",
+    "bn": "আমার চাচার একটা দোকান আছে।"
+   }
+  },
+  {
+   "id": "w-mak-cik",
+   "ms": "mak cik",
+   "en": "aunt",
+   "bn": "খালা, ফুফু",
+   "say": "mahk chehk",
+   "level": 1,
+   "position": 124,
+   "lesson": "b08-l2",
+   "example": {
+    "ms": "Mak cik saya baik hati.",
+    "en": "My aunt is kind.",
+    "bn": "আমার খালা খুব দয়ালু।"
+   }
+  },
+  {
+   "id": "w-tinggi",
+   "ms": "tinggi",
+   "en": "tall, high",
+   "bn": "লম্বা, উঁচু",
+   "say": "teeng-gee",
+   "level": 2,
+   "position": 266,
+   "lesson": "e07-l1",
+   "example": {
+    "ms": "Ravi lebih tinggi daripada saya.",
+    "en": "Ravi is taller than me.",
+    "bn": "রবি আমার চেয়ে লম্বা।"
+   }
+  },
+  {
+   "id": "w-rendah",
+   "ms": "rendah",
+   "en": "short, low",
+   "bn": "খাটো, নিচু",
+   "say": "ruhn-dah",
+   "level": 2,
+   "position": 267,
+   "lesson": "e07-l1",
+   "example": {
+    "ms": "Meja itu rendah.",
+    "en": "That table is low.",
+    "bn": "ওই টেবিলটা নিচু।"
+   }
+  },
+  {
+   "id": "w-kurus",
+   "ms": "kurus",
+   "en": "thin",
+   "bn": "রোগা",
+   "say": "koo-rohs",
+   "level": 2,
+   "position": 268,
+   "lesson": "e07-l1",
+   "example": {
+    "ms": "Kucing itu kurus.",
+    "en": "That cat is thin.",
+    "bn": "ওই বিড়ালটা রোগা।"
+   }
+  },
+  {
+   "id": "w-rambut",
+   "ms": "rambut",
+   "en": "hair",
+   "bn": "চুল",
+   "say": "rahm-boht",
+   "level": 2,
+   "position": 269,
+   "lesson": "e07-l1",
+   "example": {
+    "ms": "Rambut Hana panjang.",
+    "en": "Hana's hair is long.",
+    "bn": "হানার চুল লম্বা।"
+   }
+  },
+  {
+   "id": "w-mata",
+   "ms": "mata",
+   "en": "eye",
+   "bn": "চোখ",
+   "say": "mah-tuh",
+   "level": 2,
+   "position": 270,
+   "lesson": "e07-l1",
+   "example": {
+    "ms": "Mata bayi itu besar.",
+    "en": "That baby's eyes are big.",
+    "bn": "বাচ্চাটার চোখ বড়।"
+   }
+  },
+  {
+   "id": "w-cermin-mata",
+   "ms": "cermin mata",
+   "en": "glasses",
+   "bn": "চশমা",
+   "say": "chuhr-mehn mah-tuh",
+   "level": 2,
+   "position": 271,
+   "lesson": "e07-l1",
+   "example": {
+    "ms": "Datuk pakai cermin mata.",
+    "en": "Grandfather wears glasses.",
+    "bn": "দাদু চশমা পরেন।"
+   }
+  },
+  {
+   "id": "w-baik-hati",
+   "ms": "baik hati",
+   "en": "kind",
+   "bn": "দয়ালু",
+   "say": "bah-ehk hah-tee",
+   "level": 2,
+   "position": 272,
+   "lesson": "e07-l2",
+   "example": {
+    "ms": "Jiran saya baik hati.",
+    "en": "My neighbor is kind.",
+    "bn": "আমার প্রতিবেশী দয়ালু।"
+   }
+  },
+  {
+   "id": "w-rajin",
+   "ms": "rajin",
+   "en": "hardworking",
+   "bn": "পরিশ্রমী",
+   "say": "rah-jeen",
+   "level": 2,
+   "position": 273,
+   "lesson": "e07-l2",
+   "example": {
+    "ms": "Aina pelajar yang rajin.",
+    "en": "Aina is a hardworking student.",
+    "bn": "আইনা পরিশ্রমী ছাত্রী।"
+   }
+  },
+  {
+   "id": "w-malas",
+   "ms": "malas",
+   "en": "lazy",
+   "bn": "অলস",
+   "say": "mah-lahs",
+   "level": 2,
+   "position": 274,
+   "lesson": "e07-l2",
+   "example": {
+    "ms": "Saya malas memasak hari ini.",
+    "en": "I do not feel like cooking today.",
+    "bn": "আজ আমার রান্না করতে ইচ্ছে করছে না।"
+   }
+  },
+  {
+   "id": "w-pandai",
+   "ms": "pandai",
+   "en": "clever, good at",
+   "bn": "চালাক, দক্ষ",
+   "say": "pahn-dye",
+   "level": 2,
+   "position": 275,
+   "lesson": "e07-l2",
+   "example": {
+    "ms": "Mei pandai melukis.",
+    "en": "Mei is good at drawing.",
+    "bn": "মেই ভালো আঁকতে পারে।"
+   }
+  },
+  {
+   "id": "w-pemalu",
+   "ms": "pemalu",
+   "en": "shy",
+   "bn": "লাজুক",
+   "say": "puh-mah-loo",
+   "level": 2,
+   "position": 276,
+   "lesson": "e07-l2",
+   "example": {
+    "ms": "Adik saya pemalu.",
+    "en": "My younger sister is shy.",
+    "bn": "আমার ছোট বোন লাজুক।"
+   }
+  },
+  {
+   "id": "w-kelakar",
+   "ms": "kelakar",
+   "en": "funny",
+   "bn": "মজার, হাসির",
+   "say": "kuh-lah-kah",
+   "level": 2,
+   "position": 277,
+   "lesson": "e07-l2",
+   "example": {
+    "ms": "Cerita itu sangat kelakar.",
+    "en": "That story is very funny.",
+    "bn": "গল্পটা খুব মজার।"
+   }
+  },
+  {
+   "id": "w-rumah-terbuka",
+   "ms": "rumah terbuka",
+   "en": "open house (festival visit)",
+   "bn": "উৎসবে সবার জন্য খোলা বাড়ি",
+   "say": "roo-mah tuhr-boo-kuh",
+   "level": 3,
+   "position": 406,
+   "lesson": "i09-l2",
+   "example": {
+    "ms": "Kami buat rumah terbuka pada hari Sabtu.",
+    "en": "We are having an open house on Saturday.",
+    "bn": "শনিবার আমরা বাড়িতে সবাইকে দাওয়াত দিচ্ছি।"
+   }
+  },
+  {
+   "id": "w-jiran",
+   "ms": "jiran",
+   "en": "neighbor",
+   "bn": "প্রতিবেশী",
+   "say": "jee-rahn",
+   "level": 3,
+   "position": 407,
+   "lesson": "i09-l2",
+   "example": {
+    "ms": "Jiran kami dari Sabah.",
+    "en": "Our neighbors are from Sabah.",
+    "bn": "আমাদের প্রতিবেশীরা সাবাহ থেকে।"
+   }
+  },
+  {
+   "id": "w-kuih",
+   "ms": "kuih",
+   "en": "traditional cake or snack",
+   "bn": "পিঠা",
+   "say": "koo-eh",
+   "level": 3,
+   "position": 408,
+   "lesson": "i09-l2",
+   "example": {
+    "ms": "Kuih ini ibu yang buat.",
+    "en": "My mother made these cakes.",
+    "bn": "এই পিঠা মা বানিয়েছেন।"
+   }
+  },
+  {
+   "id": "w-tetamu",
+   "ms": "tetamu",
+   "en": "guest",
+   "bn": "অতিথি",
+   "say": "tuh-tah-moo",
+   "level": 3,
+   "position": 409,
+   "lesson": "i09-l2",
+   "example": {
+    "ms": "Tetamu sudah mula sampai.",
+    "en": "The guests have started to arrive.",
+    "bn": "অতিথিরা আসতে শুরু করেছে।"
+   }
+  },
+  {
+   "id": "w-jemput-makan",
+   "ms": "jemput makan",
+   "en": "please help yourself (to food)",
+   "bn": "নিন, খেয়ে নিন",
+   "say": "juhm-poht mah-kahn",
+   "level": 3,
+   "position": 410,
+   "lesson": "i09-l2",
+   "example": {
+    "ms": "Jemput makan, jangan malu.",
+    "en": "Please help yourself, do not be shy.",
+    "bn": "নিন, খান, লজ্জা করবেন না।"
+   }
+  }
+ ]
+}

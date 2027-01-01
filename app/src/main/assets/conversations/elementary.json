@@ -1,0 +1,562 @@
+{
+ "conversations": [
+  {
+   "id": "c11",
+   "title": "What time do you wake up?",
+   "setting": "Two housemates talk about their mornings",
+   "formal": false,
+   "category": "conversation",
+   "lines": [
+    {
+     "who": "Hana",
+     "ms": "Awak bangun pukul berapa?",
+     "en": "What time do you wake up?",
+     "bn": "তুমি কয়টায় ওঠো?"
+    },
+    {
+     "who": "Mei",
+     "ms": "Pukul enam. Saya suka bangun awal.",
+     "en": "Six o'clock. I like waking up early.",
+     "bn": "ছয়টায়। আমার তাড়াতাড়ি উঠতে ভালো লাগে।"
+    },
+    {
+     "who": "Hana",
+     "ms": "Awalnya! Lepas itu buat apa?",
+     "en": "So early! What do you do after that?",
+     "bn": "এত সকালে! তারপর কী করো?"
+    },
+    {
+     "who": "Mei",
+     "ms": "Saya mandi, kemudian buat sarapan.",
+     "en": "I take a shower, then make breakfast.",
+     "bn": "গোসল করি, তারপর নাশতা বানাই।"
+    },
+    {
+     "who": "Hana",
+     "ms": "Esok buat untuk saya juga, ya!",
+     "en": "Make some for me too tomorrow!",
+     "bn": "কাল আমার জন্যও বানিও!"
+    }
+   ],
+   "lesson": "e01-l1",
+   "level": 2,
+   "position": 11
+  },
+  {
+   "id": "c12",
+   "title": "Happy birthday",
+   "setting": "Zul finds out it is Siti's birthday",
+   "formal": false,
+   "category": "numbers",
+   "lines": [
+    {
+     "who": "Zul",
+     "ms": "Siti, bila hari jadi awak?",
+     "en": "Siti, when is your birthday?",
+     "bn": "সিতি, তোমার জন্মদিন কবে?"
+    },
+    {
+     "who": "Siti",
+     "ms": "Hari ini!",
+     "en": "It is today!",
+     "bn": "আজকেই!"
+    },
+    {
+     "who": "Zul",
+     "ms": "Betul? Selamat hari jadi!",
+     "en": "Really? Happy birthday!",
+     "bn": "সত্যি? শুভ জন্মদিন!"
+    },
+    {
+     "who": "Siti",
+     "ms": "Terima kasih. Malam ini kami makan di luar. Awak nak ikut?",
+     "en": "Thank you. We are eating out tonight. Do you want to come along?",
+     "bn": "ধন্যবাদ। আজ রাতে আমরা বাইরে খাব। তুমি আসবে?"
+    },
+    {
+     "who": "Zul",
+     "ms": "Nak! Pukul berapa?",
+     "en": "Yes! What time?",
+     "bn": "আসব! কয়টায়?"
+    },
+    {
+     "who": "Siti",
+     "ms": "Pukul lapan. Jangan lewat!",
+     "en": "Eight o'clock. Do not be late!",
+     "bn": "আটটায়। দেরি কোরো না!"
+    }
+   ],
+   "lesson": "e02-l2",
+   "level": 2,
+   "position": 12
+  },
+  {
+   "id": "c13",
+   "title": "At the night market",
+   "setting": "Mei buys a bag at a pasar malam",
+   "formal": false,
+   "category": "shopping",
+   "lines": [
+    {
+     "who": "Mei",
+     "ms": "Bang, beg ini berapa?",
+     "en": "Brother, how much is this bag?",
+     "bn": "ভাই, এই ব্যাগটা কত?"
+    },
+    {
+     "who": "Penjual",
+     "ms": "Lima puluh ringgit, dik.",
+     "en": "Fifty ringgit, sis.",
+     "bn": "পঞ্চাশ রিঙ্গিত, আপু।"
+    },
+    {
+     "who": "Mei",
+     "ms": "Mahalnya! Boleh kurang sikit?",
+     "en": "So expensive! Can you lower it a little?",
+     "bn": "অনেক দামি! একটু কম হবে?"
+    },
+    {
+     "who": "Penjual",
+     "ms": "Empat puluh lima, boleh.",
+     "en": "Forty-five is fine.",
+     "bn": "পঁয়তাল্লিশ, চলবে।"
+    },
+    {
+     "who": "Mei",
+     "ms": "Empat puluh, saya ambil dua.",
+     "en": "Forty, and I will take two.",
+     "bn": "চল্লিশ করুন, দুটো নেব।"
+    },
+    {
+     "who": "Penjual",
+     "ms": "Okey, boleh. Warna apa?",
+     "en": "Okay, deal. Which color?",
+     "bn": "ঠিক আছে। কোন রং?"
+    },
+    {
+     "who": "Mei",
+     "ms": "Hitam satu, merah satu.",
+     "en": "One black, one red.",
+     "bn": "একটা কালো, একটা লাল।"
+    }
+   ],
+   "lesson": "e03-l1",
+   "level": 2,
+   "position": 13
+  },
+  {
+   "id": "c14",
+   "title": "Dinner for two",
+   "setting": "Farid and Nurul order at a restaurant",
+   "formal": true,
+   "category": "food",
+   "lines": [
+    {
+     "who": "Pelayan",
+     "ms": "Selamat malam. Berapa orang?",
+     "en": "Good evening. How many people?",
+     "bn": "শুভ সন্ধ্যা। কতজন?"
+    },
+    {
+     "who": "Farid",
+     "ms": "Dua orang. Boleh tengok menu?",
+     "en": "Two people. May we see the menu?",
+     "bn": "দুজন। মেনুটা দেখতে পারি?"
+    },
+    {
+     "who": "Pelayan",
+     "ms": "Ini menunya, encik. Mahu minum apa?",
+     "en": "Here is the menu, sir. What would you like to drink?",
+     "bn": "এই যে মেনু, স্যার। কী পান করবেন?"
+    },
+    {
+     "who": "Nurul",
+     "ms": "Jus oren dua. Ikan bakar ini pedas?",
+     "en": "Two orange juices. Is this grilled fish spicy?",
+     "bn": "দুটো কমলার জুস। এই গ্রিলড মাছটা কি ঝাল?"
+    },
+    {
+     "who": "Pelayan",
+     "ms": "Sedikit saja, puan.",
+     "en": "Only a little, madam.",
+     "bn": "সামান্য, ম্যাডাম।"
+    },
+    {
+     "who": "Farid",
+     "ms": "Baik, ikan bakar satu dan nasi putih dua.",
+     "en": "All right, one grilled fish and two plain rice.",
+     "bn": "ঠিক আছে, একটা গ্রিলড মাছ আর দুটো সাদা ভাত।"
+    },
+    {
+     "who": "Pelayan",
+     "ms": "Terima kasih. Sila tunggu sebentar.",
+     "en": "Thank you. Please wait a moment.",
+     "bn": "ধন্যবাদ। একটু অপেক্ষা করুন।"
+    }
+   ],
+   "lesson": "e04-l1",
+   "level": 2,
+   "position": 14
+  },
+  {
+   "id": "c15",
+   "title": "Where is the museum?",
+   "setting": "Rahat asks a stranger for the way",
+   "formal": true,
+   "category": "travel",
+   "lines": [
+    {
+     "who": "Rahat",
+     "ms": "Maaf puan, tumpang tanya. Muzium di mana?",
+     "en": "Excuse me, madam, may I ask? Where is the museum?",
+     "bn": "মাফ করবেন ম্যাডাম, একটু জিজ্ঞেস করি। জাদুঘর কোথায়?"
+    },
+    {
+     "who": "Puan",
+     "ms": "Jalan terus, kemudian belok kanan di lampu isyarat.",
+     "en": "Go straight on, then turn right at the traffic light.",
+     "bn": "সোজা যান, তারপর ট্রাফিক লাইটে ডানে মোড় নিন।"
+    },
+    {
+     "who": "Rahat",
+     "ms": "Jauh tak dari sini?",
+     "en": "Is it far from here?",
+     "bn": "এখান থেকে কি দূরে?"
+    },
+    {
+     "who": "Puan",
+     "ms": "Tak jauh. Lima minit jalan kaki.",
+     "en": "Not far. Five minutes on foot.",
+     "bn": "দূরে না। হেঁটে পাঁচ মিনিট।"
+    },
+    {
+     "who": "Rahat",
+     "ms": "Terima kasih banyak, puan.",
+     "en": "Thank you very much, madam.",
+     "bn": "অনেক ধন্যবাদ, ম্যাডাম।"
+    }
+   ],
+   "lesson": "e05-l1",
+   "level": 2,
+   "position": 15
+  },
+  {
+   "id": "c16",
+   "title": "At the ticket counter",
+   "setting": "Ravi buys a train ticket to Ipoh",
+   "formal": true,
+   "category": "travel",
+   "lines": [
+    {
+     "who": "Ravi",
+     "ms": "Selamat pagi. Tiket ke Ipoh, satu.",
+     "en": "Good morning. One ticket to Ipoh.",
+     "bn": "শুভ সকাল। ইপোর একটা টিকিট।"
+    },
+    {
+     "who": "Petugas",
+     "ms": "Sehala atau pergi balik?",
+     "en": "One way or return?",
+     "bn": "শুধু যাওয়া, নাকি যাওয়া-আসা?"
+    },
+    {
+     "who": "Ravi",
+     "ms": "Pergi balik. Kereta api pukul berapa?",
+     "en": "Return. What time is the train?",
+     "bn": "যাওয়া-আসা। ট্রেন কয়টায়?"
+    },
+    {
+     "who": "Petugas",
+     "ms": "Pukul sepuluh, di platform tiga.",
+     "en": "Ten o'clock, at platform three.",
+     "bn": "দশটায়, তিন নম্বর প্ল্যাটফর্মে।"
+    },
+    {
+     "who": "Ravi",
+     "ms": "Berapa semuanya?",
+     "en": "How much is it altogether?",
+     "bn": "সব মিলিয়ে কত?"
+    },
+    {
+     "who": "Petugas",
+     "ms": "Tujuh puluh ringgit.",
+     "en": "Seventy ringgit.",
+     "bn": "সত্তর রিঙ্গিত।"
+    }
+   ],
+   "lesson": "e06-l1",
+   "level": 2,
+   "position": 16
+  },
+  {
+   "id": "c17",
+   "title": "The new classmate",
+   "setting": "Aina and Ali talk about someone new",
+   "formal": false,
+   "category": "family",
+   "lines": [
+    {
+     "who": "Ali",
+     "ms": "Awak dah jumpa budak baru itu?",
+     "en": "Have you met the new kid?",
+     "bn": "নতুন ছেলেটার সাথে দেখা হয়েছে?"
+    },
+    {
+     "who": "Aina",
+     "ms": "Yang tinggi, pakai cermin mata?",
+     "en": "The tall one with glasses?",
+     "bn": "লম্বা, চশমা পরা?"
+    },
+    {
+     "who": "Ali",
+     "ms": "Ya, namanya Amir. Dia kelakar!",
+     "en": "Yes, his name is Amir. He is funny!",
+     "bn": "হ্যাঁ, ওর নাম আমির। ও খুব মজার!"
+    },
+    {
+     "who": "Aina",
+     "ms": "Betul ke? Nampak macam pemalu.",
+     "en": "Really? He looks shy.",
+     "bn": "সত্যি? দেখে তো লাজুক মনে হয়।"
+    },
+    {
+     "who": "Ali",
+     "ms": "Mula-mula saja. Dia juga pandai main gitar.",
+     "en": "Only at first. He is also good at the guitar.",
+     "bn": "শুধু প্রথমে। ও ভালো গিটারও বাজায়।"
+    }
+   ],
+   "lesson": "e07-l2",
+   "level": 2,
+   "position": 17
+  },
+  {
+   "id": "c18",
+   "title": "Where are my keys?",
+   "setting": "Amir cannot find his keys",
+   "formal": false,
+   "category": "travel",
+   "lines": [
+    {
+     "who": "Amir",
+     "ms": "Nampak kunci saya tak?",
+     "en": "Have you seen my keys?",
+     "bn": "আমার চাবি দেখেছ?"
+    },
+    {
+     "who": "Kakak",
+     "ms": "Cuba tengok di atas meja.",
+     "en": "Try looking on the table.",
+     "bn": "টেবিলের উপরে দেখো।"
+    },
+    {
+     "who": "Amir",
+     "ms": "Tak ada. Di dalam laci pun tak ada.",
+     "en": "Not there. Not in the drawer either.",
+     "bn": "নেই। ড্রয়ারেও নেই।"
+    },
+    {
+     "who": "Kakak",
+     "ms": "Di bawah sofa?",
+     "en": "Under the sofa?",
+     "bn": "সোফার নিচে?"
+    },
+    {
+     "who": "Amir",
+     "ms": "Ha, jumpa! Terima kasih, kak.",
+     "en": "Ah, found them! Thanks, sis.",
+     "bn": "এই তো, পেয়েছি! ধন্যবাদ, আপু।"
+    }
+   ],
+   "lesson": "e08-l2",
+   "level": 2,
+   "position": 18
+  },
+  {
+   "id": "c19",
+   "title": "Can you help me?",
+   "setting": "Rahat asks a classmate about homework",
+   "formal": false,
+   "category": "grammar",
+   "lines": [
+    {
+     "who": "Rahat",
+     "ms": "Siti, boleh tanya sesuatu?",
+     "en": "Siti, can I ask something?",
+     "bn": "সিতি, একটা কথা জিজ্ঞেস করতে পারি?"
+    },
+    {
+     "who": "Siti",
+     "ms": "Boleh. Apa dia?",
+     "en": "Sure. What is it?",
+     "bn": "অবশ্যই। কী?"
+    },
+    {
+     "who": "Rahat",
+     "ms": "Saya tak faham soalan nombor tiga.",
+     "en": "I do not understand question number three.",
+     "bn": "আমি তিন নম্বর প্রশ্নটা বুঝতে পারছি না।"
+    },
+    {
+     "who": "Siti",
+     "ms": "Oh, yang itu. Mari saya tunjukkan.",
+     "en": "Oh, that one. Let me show you.",
+     "bn": "ও, ওটা। এসো, দেখাই।"
+    },
+    {
+     "who": "Rahat",
+     "ms": "Wah, senang rupanya!",
+     "en": "Wow, it is easy after all!",
+     "bn": "বাহ, আসলে তো সহজ!"
+    },
+    {
+     "who": "Siti",
+     "ms": "Kan? Kalau lupa, tanya saja.",
+     "en": "See? If you forget, just ask.",
+     "bn": "দেখলে? ভুলে গেলে জিজ্ঞেস কোরো।"
+    }
+   ],
+   "lesson": "e09-l2",
+   "level": 2,
+   "position": 19
+  },
+  {
+   "id": "c20",
+   "title": "Are you coming?",
+   "setting": "Hana calls Zul about dinner",
+   "formal": false,
+   "category": "grammar",
+   "lines": [
+    {
+     "who": "Hana",
+     "ms": "Zul, awak dah sampai?",
+     "en": "Zul, have you arrived?",
+     "bn": "জুল, পৌঁছে গেছ?"
+    },
+    {
+     "who": "Zul",
+     "ms": "Belum. Saya masih dalam bas.",
+     "en": "Not yet. I am still on the bus.",
+     "bn": "না, এখনও। আমি এখনও বাসে।"
+    },
+    {
+     "who": "Hana",
+     "ms": "Kami sedang pesan makanan. Awak nak apa?",
+     "en": "We are ordering food now. What do you want?",
+     "bn": "আমরা খাবার অর্ডার করছি। তুমি কী খাবে?"
+    },
+    {
+     "who": "Zul",
+     "ms": "Nasi goreng, terima kasih. Saya akan sampai sekejap lagi.",
+     "en": "Fried rice, thanks. I will be there soon.",
+     "bn": "ফ্রাইড রাইস, ধন্যবাদ। আমি একটু পরেই পৌঁছাব।"
+    },
+    {
+     "who": "Hana",
+     "ms": "Okey. Jumpa nanti!",
+     "en": "Okay. See you later!",
+     "bn": "ঠিক আছে। পরে দেখা হবে!"
+    }
+   ],
+   "lesson": "e10-l2",
+   "level": 2,
+   "position": 20
+  },
+  {
+   "id": "c21",
+   "title": "Maybe next time",
+   "setting": "Mei turns down an invitation",
+   "formal": false,
+   "category": "expressions",
+   "lines": [
+    {
+     "who": "Aina",
+     "ms": "Mei, jom tengok wayang malam ini!",
+     "en": "Mei, let's watch a movie tonight!",
+     "bn": "মেই, চলো আজ রাতে সিনেমা দেখি!"
+    },
+    {
+     "who": "Mei",
+     "ms": "Alamak, malam ini saya sibuk.",
+     "en": "Oh no, I am busy tonight.",
+     "bn": "আহা, আজ রাতে আমি ব্যস্ত।"
+    },
+    {
+     "who": "Aina",
+     "ms": "Esok?",
+     "en": "Tomorrow?",
+     "bn": "কাল?"
+    },
+    {
+     "who": "Mei",
+     "ms": "Esok pun tak boleh. Saya ada peperiksaan.",
+     "en": "I cannot tomorrow either. I have an exam.",
+     "bn": "কালও পারব না। আমার পরীক্ষা আছে।"
+    },
+    {
+     "who": "Aina",
+     "ms": "Tak apa. Lain kali, ya?",
+     "en": "That is okay. Another time, then?",
+     "bn": "সমস্যা নেই। অন্য সময়, কেমন?"
+    },
+    {
+     "who": "Mei",
+     "ms": "Ya, lain kali pasti boleh. Maaf, ya!",
+     "en": "Yes, next time for sure. Sorry!",
+     "bn": "হ্যাঁ, পরের বার অবশ্যই। দুঃখিত!"
+    }
+   ],
+   "lesson": "e11-l2",
+   "level": 2,
+   "position": 21
+  },
+  {
+   "id": "c22",
+   "title": "Let's go to the beach",
+   "setting": "Friends plan their weekend",
+   "formal": false,
+   "category": "conversation",
+   "lines": [
+    {
+     "who": "Zul",
+     "ms": "Hujung minggu ini awak buat apa?",
+     "en": "What are you doing this weekend?",
+     "bn": "এই সপ্তাহান্তে কী করছ?"
+    },
+    {
+     "who": "Siti",
+     "ms": "Tak ada apa-apa. Kenapa?",
+     "en": "Nothing. Why?",
+     "bn": "কিছু না। কেন?"
+    },
+    {
+     "who": "Zul",
+     "ms": "Jom pergi Port Dickson!",
+     "en": "Let's go to Port Dickson!",
+     "bn": "চলো পোর্ট ডিকসন যাই!"
+    },
+    {
+     "who": "Siti",
+     "ms": "Jom! Naik apa?",
+     "en": "Let's do it! How are we getting there?",
+     "bn": "চলো! কীসে যাব?"
+    },
+    {
+     "who": "Zul",
+     "ms": "Naik kereta saya. Saya jemput awak pukul tujuh pagi.",
+     "en": "In my car. I will pick you up at seven in the morning.",
+     "bn": "আমার গাড়িতে। সকাল সাতটায় তোমাকে নিতে আসব।"
+    },
+    {
+     "who": "Siti",
+     "ms": "Awalnya! Okey, saya bawa makanan.",
+     "en": "So early! Okay, I will bring food.",
+     "bn": "এত সকালে! ঠিক আছে, আমি খাবার আনব।"
+    }
+   ],
+   "lesson": "e12-l2",
+   "level": 2,
+   "position": 22
+  }
+ ]
+}

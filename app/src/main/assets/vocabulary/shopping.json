@@ -1,0 +1,230 @@
+{
+ "category": "shopping",
+ "words": [
+  {
+   "id": "w-harga",
+   "ms": "harga",
+   "en": "price",
+   "bn": "দাম",
+   "say": "hahr-guh",
+   "level": 2,
+   "position": 219,
+   "lesson": "e03-l1",
+   "example": {
+    "ms": "Berapa harga beg ini?",
+    "en": "How much is this bag?",
+    "bn": "এই ব্যাগটার দাম কত?"
+   }
+  },
+  {
+   "id": "w-murah",
+   "ms": "murah",
+   "en": "cheap",
+   "bn": "সস্তা",
+   "say": "moo-rah",
+   "level": 2,
+   "position": 220,
+   "lesson": "e03-l1",
+   "example": {
+    "ms": "Buah di sini murah.",
+    "en": "Fruit is cheap here.",
+    "bn": "এখানে ফল সস্তা।"
+   }
+  },
+  {
+   "id": "w-mahal",
+   "ms": "mahal",
+   "en": "expensive",
+   "bn": "দামি",
+   "say": "mah-hahl",
+   "level": 2,
+   "position": 221,
+   "lesson": "e03-l1",
+   "example": {
+    "ms": "Jam tangan itu mahal.",
+    "en": "That watch is expensive.",
+    "bn": "ওই হাতঘড়িটা দামি।"
+   }
+  },
+  {
+   "id": "w-bayar",
+   "ms": "bayar",
+   "en": "to pay",
+   "bn": "দাম দেওয়া",
+   "say": "bah-yah",
+   "level": 2,
+   "position": 222,
+   "lesson": "e03-l1",
+   "example": {
+    "ms": "Boleh bayar dengan kad?",
+    "en": "Can I pay by card?",
+    "bn": "কার্ডে দাম দেওয়া যাবে?"
+   }
+  },
+  {
+   "id": "w-beli",
+   "ms": "beli",
+   "en": "to buy",
+   "bn": "কেনা",
+   "say": "buh-lee",
+   "level": 2,
+   "position": 223,
+   "lesson": "e03-l1",
+   "example": {
+    "ms": "Saya beli roti dan susu.",
+    "en": "I bought bread and milk.",
+    "bn": "আমি রুটি আর দুধ কিনেছি।"
+   }
+  },
+  {
+   "id": "w-kedai",
+   "ms": "kedai",
+   "en": "shop",
+   "bn": "দোকান",
+   "say": "kuh-dye",
+   "level": 2,
+   "position": 224,
+   "lesson": "e03-l1",
+   "example": {
+    "ms": "Kedai itu jual kasut.",
+    "en": "That shop sells shoes.",
+    "bn": "ওই দোকানে জুতা বিক্রি হয়।"
+   }
+  },
+  {
+   "id": "w-baju",
+   "ms": "baju",
+   "en": "shirt, clothes",
+   "bn": "জামা",
+   "say": "bah-joo",
+   "level": 2,
+   "position": 225,
+   "lesson": "e03-l2",
+   "example": {
+    "ms": "Baju ini terlalu besar.",
+    "en": "This shirt is too big.",
+    "bn": "এই জামাটা বেশি বড়।"
+   }
+  },
+  {
+   "id": "w-saiz",
+   "ms": "saiz",
+   "en": "size",
+   "bn": "সাইজ",
+   "say": "sah-eez",
+   "level": 2,
+   "position": 226,
+   "lesson": "e03-l2",
+   "example": {
+    "ms": "Ada saiz kecil?",
+    "en": "Do you have a small size?",
+    "bn": "ছোট সাইজ আছে?"
+   }
+  },
+  {
+   "id": "w-cuba",
+   "ms": "cuba",
+   "en": "to try",
+   "bn": "চেষ্টা করা",
+   "say": "choo-buh",
+   "level": 2,
+   "position": 227,
+   "lesson": "e03-l2",
+   "example": {
+    "ms": "Boleh saya cuba kasut ini?",
+    "en": "May I try these shoes?",
+    "bn": "আমি কি এই জুতাটা পরে দেখতে পারি?"
+   }
+  },
+  {
+   "id": "w-tukar",
+   "ms": "tukar",
+   "en": "to exchange, to change",
+   "bn": "বদলানো",
+   "say": "too-kah",
+   "level": 2,
+   "position": 228,
+   "lesson": "e03-l2",
+   "example": {
+    "ms": "Saya mahu tukar baju ini.",
+    "en": "I want to exchange this shirt.",
+    "bn": "আমি এই জামাটা বদলাতে চাই।"
+   }
+  },
+  {
+   "id": "w-resit",
+   "ms": "resit",
+   "en": "receipt",
+   "bn": "রসিদ",
+   "say": "ruh-seet",
+   "level": 2,
+   "position": 229,
+   "lesson": "e03-l2",
+   "example": {
+    "ms": "Tolong beri saya resit.",
+    "en": "Please give me the receipt.",
+    "bn": "আমাকে রসিদটা দিন।"
+   }
+  },
+  {
+   "id": "w-sewa",
+   "ms": "sewa",
+   "en": "rent, to rent",
+   "bn": "ভাড়া",
+   "say": "seh-wuh",
+   "level": 3,
+   "position": 380,
+   "lesson": "i06-l2",
+   "example": {
+    "ms": "Sewa bilik ini lima ratus ringgit sebulan.",
+    "en": "The rent for this room is five hundred ringgit a month.",
+    "bn": "এই ঘরের ভাড়া মাসে পাঁচশো রিঙ্গিত।"
+   }
+  },
+  {
+   "id": "w-deposit",
+   "ms": "deposit",
+   "en": "deposit",
+   "bn": "জামানত",
+   "say": "deh-poh-seet",
+   "level": 3,
+   "position": 381,
+   "lesson": "i06-l2",
+   "example": {
+    "ms": "Deposit dibayar sekali sahaja.",
+    "en": "The deposit is paid only once.",
+    "bn": "জামানত একবারই দিতে হয়।"
+   }
+  },
+  {
+   "id": "w-perabot",
+   "ms": "perabot",
+   "en": "furniture",
+   "bn": "আসবাবপত্র",
+   "say": "puh-rah-boht",
+   "level": 3,
+   "position": 382,
+   "lesson": "i06-l2",
+   "example": {
+    "ms": "Rumah itu lengkap dengan perabot.",
+    "en": "That house is fully furnished.",
+    "bn": "বাড়িটা আসবাবপত্রসহ।"
+   }
+  },
+  {
+   "id": "w-tawaran",
+   "ms": "tawaran",
+   "en": "offer",
+   "bn": "অফার",
+   "say": "tah-wah-rahn",
+   "level": 3,
+   "position": 383,
+   "lesson": "i06-l2",
+   "example": {
+    "ms": "Tawaran ini sampai hari Ahad sahaja.",
+    "en": "This offer lasts only until Sunday.",
+    "bn": "এই অফার শুধু রবিবার পর্যন্ত।"
+   }
+  }
+ ]
+}

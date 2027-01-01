@@ -33,6 +33,9 @@ jobs:
 
       - uses: gradle/actions/setup-gradle@v5
 
+      - name: Check that the lesson files are up to date
+        run: python3 scripts/malay_sounds.py && python3 scripts/build_content.py --check
+
       - name: Lint and unit tests
         run: ./gradlew lintDebug testDebugUnitTest --stacktrace
 
@@ -42,6 +45,14 @@ jobs:
 
       - name: Build the debug APK
         run: ./gradlew assembleDebug
+
+      - name: Check that the database schema is saved in the project
+        run: |
+          git add -A app/schemas
+          if ! git diff --cached --exit-code -- app/schemas; then
+            echo "::error::The database schema changed. Commit app/schemas, and add a migration if the app was already released."
+            exit 1
+          fi
 
       - name: Check that the app stays offline
         run: bash scripts/check_offline.sh app/build/outputs/apk/debug/app-debug.apk
@@ -91,7 +102,9 @@ jobs:
           sudo udevadm trigger --name-match=kvm
 
       - name: Build before the emulator starts
-        run: ./gradlew assembleDebug assembleDebugAndroidTest --stacktrace
+        env:
+          JOM_TEST_RELEASE: "true"
+        run: ./gradlew assembleDebug assembleDebugAndroidTest assembleRelease --stacktrace
 
       - name: Run tests on the emulator
         uses: reactivecircus/android-emulator-runner@v2
@@ -109,6 +122,7 @@ jobs:
           script: |
             adb shell settings put global hide_error_dialogs 1
             ./gradlew connectedDebugAndroidTest --stacktrace
+            bash scripts/smoke_release.sh app/build/outputs/apk/release/app-release.apk
 
       - name: Count the emulator tests
         if: always()

@@ -1,0 +1,650 @@
+{
+ "category": "travel",
+ "words": [
+  {
+   "id": "w-kiri",
+   "ms": "kiri",
+   "en": "left",
+   "bn": "বাম",
+   "say": "kee-ree",
+   "level": 2,
+   "position": 242,
+   "lesson": "e05-l1",
+   "example": {
+    "ms": "Belok kiri di depan.",
+    "en": "Turn left ahead.",
+    "bn": "সামনে বামে মোড় নিন।"
+   }
+  },
+  {
+   "id": "w-kanan",
+   "ms": "kanan",
+   "en": "right (direction)",
+   "bn": "ডান",
+   "say": "kah-nahn",
+   "level": 2,
+   "position": 243,
+   "lesson": "e05-l1",
+   "example": {
+    "ms": "Hotel itu di sebelah kanan.",
+    "en": "The hotel is on the right.",
+    "bn": "হোটেলটা ডান দিকে।"
+   }
+  },
+  {
+   "id": "w-terus",
+   "ms": "terus",
+   "en": "straight on",
+   "bn": "সোজা",
+   "say": "tuh-rohs",
+   "level": 2,
+   "position": 244,
+   "lesson": "e05-l1",
+   "example": {
+    "ms": "Jalan terus sampai masjid.",
+    "en": "Go straight on until the mosque.",
+    "bn": "মসজিদ পর্যন্ত সোজা যান।"
+   }
+  },
+  {
+   "id": "w-jalan",
+   "ms": "jalan",
+   "en": "road, to walk",
+   "bn": "রাস্তা, হাঁটা",
+   "say": "jah-lahn",
+   "level": 2,
+   "position": 245,
+   "lesson": "e05-l1",
+   "example": {
+    "ms": "Jalan ini sempit.",
+    "en": "This road is narrow.",
+    "bn": "এই রাস্তাটা সরু।"
+   }
+  },
+  {
+   "id": "w-simpang",
+   "ms": "simpang",
+   "en": "junction",
+   "bn": "মোড়",
+   "say": "seem-pahng",
+   "level": 2,
+   "position": 246,
+   "lesson": "e05-l1",
+   "example": {
+    "ms": "Berhenti di simpang itu.",
+    "en": "Stop at that junction.",
+    "bn": "ওই মোড়ে থামুন।"
+   }
+  },
+  {
+   "id": "w-lampu-isyarat",
+   "ms": "lampu isyarat",
+   "en": "traffic light",
+   "bn": "ট্রাফিক লাইট",
+   "say": "lahm-poo ee-shah-raht",
+   "level": 2,
+   "position": 247,
+   "lesson": "e05-l1",
+   "example": {
+    "ms": "Lampu isyarat itu rosak.",
+    "en": "That traffic light is broken.",
+    "bn": "ওই ট্রাফিক লাইটটা নষ্ট।"
+   }
+  },
+  {
+   "id": "w-jauh",
+   "ms": "jauh",
+   "en": "far",
+   "bn": "দূরে",
+   "say": "jah-oh",
+   "level": 2,
+   "position": 248,
+   "lesson": "e05-l2",
+   "example": {
+    "ms": "Rumah saya jauh.",
+    "en": "My house is far away.",
+    "bn": "আমার বাড়ি দূরে।"
+   }
+  },
+  {
+   "id": "w-dekat",
+   "ms": "dekat",
+   "en": "near",
+   "bn": "কাছে",
+   "say": "duh-kaht",
+   "level": 2,
+   "position": 249,
+   "lesson": "e05-l2",
+   "example": {
+    "ms": "Stesen itu dekat.",
+    "en": "The station is near.",
+    "bn": "স্টেশনটা কাছেই।"
+   }
+  },
+  {
+   "id": "w-sebelah",
+   "ms": "sebelah",
+   "en": "next to, side",
+   "bn": "পাশে",
+   "say": "suh-buh-lah",
+   "level": 2,
+   "position": 250,
+   "lesson": "e05-l2",
+   "example": {
+    "ms": "Bank di sebelah pasar.",
+    "en": "The bank is next to the market.",
+    "bn": "ব্যাংক বাজারের পাশে।"
+   }
+  },
+  {
+   "id": "w-depan",
+   "ms": "depan",
+   "en": "front, next",
+   "bn": "সামনে",
+   "say": "duh-pahn",
+   "level": 2,
+   "position": 251,
+   "lesson": "e05-l2",
+   "example": {
+    "ms": "Jumpa di depan sekolah.",
+    "en": "Meet in front of the school.",
+    "bn": "স্কুলের সামনে দেখা হবে।"
+   }
+  },
+  {
+   "id": "w-belakang",
+   "ms": "belakang",
+   "en": "behind, back",
+   "bn": "পেছনে",
+   "say": "buh-lah-kahng",
+   "level": 2,
+   "position": 252,
+   "lesson": "e05-l2",
+   "example": {
+    "ms": "Tandas di belakang kedai.",
+    "en": "The toilet is behind the shop.",
+    "bn": "টয়লেট দোকানের পেছনে।"
+   }
+  },
+  {
+   "id": "w-peta",
+   "ms": "peta",
+   "en": "map",
+   "bn": "মানচিত্র",
+   "say": "peh-tuh",
+   "level": 2,
+   "position": 253,
+   "lesson": "e05-l2",
+   "example": {
+    "ms": "Peta ini lama.",
+    "en": "This map is old.",
+    "bn": "এই মানচিত্রটা পুরোনো।"
+   }
+  },
+  {
+   "id": "w-bas",
+   "ms": "bas",
+   "en": "bus",
+   "bn": "বাস",
+   "say": "bahs",
+   "level": 2,
+   "position": 254,
+   "lesson": "e06-l1",
+   "example": {
+    "ms": "Bas ini penuh.",
+    "en": "This bus is full.",
+    "bn": "এই বাসটা ভরা।"
+   }
+  },
+  {
+   "id": "w-kereta-api",
+   "ms": "kereta api",
+   "en": "train",
+   "bn": "ট্রেন",
+   "say": "kuh-reh-tuh ah-pee",
+   "level": 2,
+   "position": 255,
+   "lesson": "e06-l1",
+   "example": {
+    "ms": "Kereta api itu lewat.",
+    "en": "That train is late.",
+    "bn": "ট্রেনটা দেরি করছে।"
+   }
+  },
+  {
+   "id": "w-stesen",
+   "ms": "stesen",
+   "en": "station",
+   "bn": "স্টেশন",
+   "say": "steh-sehn",
+   "level": 2,
+   "position": 256,
+   "lesson": "e06-l1",
+   "example": {
+    "ms": "Stesen MRT di hadapan.",
+    "en": "The MRT station is ahead.",
+    "bn": "এমআরটি স্টেশন সামনে।"
+   }
+  },
+  {
+   "id": "w-tiket",
+   "ms": "tiket",
+   "en": "ticket",
+   "bn": "টিকিট",
+   "say": "tee-keht",
+   "level": 2,
+   "position": 257,
+   "lesson": "e06-l1",
+   "example": {
+    "ms": "Tiket saya hilang.",
+    "en": "My ticket is lost.",
+    "bn": "আমার টিকিট হারিয়ে গেছে।"
+   }
+  },
+  {
+   "id": "w-naik",
+   "ms": "naik",
+   "en": "to get on, to take (transport)",
+   "bn": "চড়া, ওঠা",
+   "say": "nah-ehk",
+   "level": 2,
+   "position": 258,
+   "lesson": "e06-l1",
+   "example": {
+    "ms": "Kami naik LRT ke KL.",
+    "en": "We take the LRT to KL.",
+    "bn": "আমরা এলআরটিতে কেএল যাই।"
+   }
+  },
+  {
+   "id": "w-turun",
+   "ms": "turun",
+   "en": "to get off, to go down",
+   "bn": "নামা",
+   "say": "too-rohn",
+   "level": 2,
+   "position": 259,
+   "lesson": "e06-l1",
+   "example": {
+    "ms": "Saya turun di Ipoh.",
+    "en": "I get off at Ipoh.",
+    "bn": "আমি ইপোতে নামব।"
+   }
+  },
+  {
+   "id": "w-teksi",
+   "ms": "teksi",
+   "en": "taxi",
+   "bn": "ট্যাক্সি",
+   "say": "tehk-see",
+   "level": 2,
+   "position": 260,
+   "lesson": "e06-l2",
+   "example": {
+    "ms": "Teksi itu kosong.",
+    "en": "That taxi is free.",
+    "bn": "ওই ট্যাক্সিটা খালি।"
+   }
+  },
+  {
+   "id": "w-lapangan-terbang",
+   "ms": "lapangan terbang",
+   "en": "airport",
+   "bn": "বিমানবন্দর",
+   "say": "lah-pah-ngahn tuhr-bahng",
+   "level": 2,
+   "position": 261,
+   "lesson": "e06-l2",
+   "example": {
+    "ms": "Lapangan terbang jauh dari bandar.",
+    "en": "The airport is far from the city.",
+    "bn": "বিমানবন্দর শহর থেকে দূরে।"
+   }
+  },
+  {
+   "id": "w-pemandu",
+   "ms": "pemandu",
+   "en": "driver",
+   "bn": "চালক",
+   "say": "puh-mahn-doo",
+   "level": 2,
+   "position": 262,
+   "lesson": "e06-l2",
+   "example": {
+    "ms": "Pemandu itu ramah.",
+    "en": "That driver is friendly.",
+    "bn": "চালকটা মিশুক।"
+   }
+  },
+  {
+   "id": "w-laju",
+   "ms": "laju",
+   "en": "fast",
+   "bn": "দ্রুত",
+   "say": "lah-joo",
+   "level": 2,
+   "position": 263,
+   "lesson": "e06-l2",
+   "example": {
+    "ms": "Jangan pandu laju.",
+    "en": "Do not drive fast.",
+    "bn": "দ্রুত গাড়ি চালিও না।"
+   }
+  },
+  {
+   "id": "w-sesak",
+   "ms": "sesak",
+   "en": "crowded, jammed",
+   "bn": "ভিড়, জ্যাম",
+   "say": "suh-sahk",
+   "level": 2,
+   "position": 264,
+   "lesson": "e06-l2",
+   "example": {
+    "ms": "Jalan raya sesak pagi ini.",
+    "en": "The roads are jammed this morning.",
+    "bn": "আজ সকালে রাস্তায় জ্যাম।"
+   }
+  },
+  {
+   "id": "w-bagasi",
+   "ms": "bagasi",
+   "en": "luggage",
+   "bn": "লাগেজ",
+   "say": "bah-gah-see",
+   "level": 2,
+   "position": 265,
+   "lesson": "e06-l2",
+   "example": {
+    "ms": "Bagasi saya berat.",
+    "en": "My luggage is heavy.",
+    "bn": "আমার লাগেজ ভারী।"
+   }
+  },
+  {
+   "id": "w-bandar",
+   "ms": "bandar",
+   "en": "town, city",
+   "bn": "শহর",
+   "say": "bahn-dah",
+   "level": 2,
+   "position": 278,
+   "lesson": "e08-l1",
+   "example": {
+    "ms": "Saya kerja di bandar.",
+    "en": "I work in the city.",
+    "bn": "আমি শহরে কাজ করি।"
+   }
+  },
+  {
+   "id": "w-kampung",
+   "ms": "kampung",
+   "en": "village, hometown",
+   "bn": "গ্রাম",
+   "say": "kahm-pohng",
+   "level": 2,
+   "position": 279,
+   "lesson": "e08-l1",
+   "example": {
+    "ms": "Kampung kami tenang.",
+    "en": "Our village is peaceful.",
+    "bn": "আমাদের গ্রাম শান্ত।"
+   }
+  },
+  {
+   "id": "w-pasar",
+   "ms": "pasar",
+   "en": "market",
+   "bn": "বাজার",
+   "say": "pah-sah",
+   "level": 2,
+   "position": 280,
+   "lesson": "e08-l1",
+   "example": {
+    "ms": "Ibu pergi ke pasar.",
+    "en": "Mother goes to the market.",
+    "bn": "মা বাজারে যান।"
+   }
+  },
+  {
+   "id": "w-hospital",
+   "ms": "hospital",
+   "en": "hospital",
+   "bn": "হাসপাতাল",
+   "say": "hohs-pee-tahl",
+   "level": 2,
+   "position": 281,
+   "lesson": "e08-l1",
+   "example": {
+    "ms": "Hospital itu besar.",
+    "en": "That hospital is big.",
+    "bn": "ওই হাসপাতালটা বড়।"
+   }
+  },
+  {
+   "id": "w-masjid",
+   "ms": "masjid",
+   "en": "mosque",
+   "bn": "মসজিদ",
+   "say": "mahs-jeed",
+   "level": 2,
+   "position": 282,
+   "lesson": "e08-l1",
+   "example": {
+    "ms": "Masjid biru itu terkenal.",
+    "en": "That blue mosque is famous.",
+    "bn": "ওই নীল মসজিদটা বিখ্যাত।"
+   }
+  },
+  {
+   "id": "w-pejabat",
+   "ms": "pejabat",
+   "en": "office",
+   "bn": "অফিস",
+   "say": "puh-jah-baht",
+   "level": 2,
+   "position": 283,
+   "lesson": "e08-l1",
+   "example": {
+    "ms": "Pejabat saya di tingkat lima.",
+    "en": "My office is on the fifth floor.",
+    "bn": "আমার অফিস পাঁচ তলায়।"
+   }
+  },
+  {
+   "id": "w-di-dalam",
+   "ms": "di dalam",
+   "en": "inside",
+   "bn": "ভেতরে",
+   "say": "dee dah-lahm",
+   "level": 2,
+   "position": 284,
+   "lesson": "e08-l2",
+   "example": {
+    "ms": "Kunci di dalam beg.",
+    "en": "The key is inside the bag.",
+    "bn": "চাবি ব্যাগের ভেতরে।"
+   }
+  },
+  {
+   "id": "w-di-luar",
+   "ms": "di luar",
+   "en": "outside",
+   "bn": "বাইরে",
+   "say": "dee loo-ah",
+   "level": 2,
+   "position": 285,
+   "lesson": "e08-l2",
+   "example": {
+    "ms": "Kami tunggu di luar.",
+    "en": "We are waiting outside.",
+    "bn": "আমরা বাইরে অপেক্ষা করছি।"
+   }
+  },
+  {
+   "id": "w-di-atas",
+   "ms": "di atas",
+   "en": "on, on top of",
+   "bn": "উপরে",
+   "say": "dee ah-tahs",
+   "level": 2,
+   "position": 286,
+   "lesson": "e08-l2",
+   "example": {
+    "ms": "Buku itu di atas meja.",
+    "en": "The book is on the table.",
+    "bn": "বইটা টেবিলের উপরে।"
+   }
+  },
+  {
+   "id": "w-di-bawah",
+   "ms": "di bawah",
+   "en": "under, below",
+   "bn": "নিচে",
+   "say": "dee bah-wah",
+   "level": 2,
+   "position": 287,
+   "lesson": "e08-l2",
+   "example": {
+    "ms": "Kasut di bawah katil.",
+    "en": "The shoes are under the bed.",
+    "bn": "জুতা খাটের নিচে।"
+   }
+  },
+  {
+   "id": "w-antara",
+   "ms": "antara",
+   "en": "between",
+   "bn": "মাঝখানে",
+   "say": "ahn-tah-ruh",
+   "level": 2,
+   "position": 288,
+   "lesson": "e08-l2",
+   "example": {
+    "ms": "Kedai itu antara bank dan kafe.",
+    "en": "The shop is between the bank and the café.",
+    "bn": "দোকানটা ব্যাংক আর ক্যাফের মাঝখানে।"
+   }
+  },
+  {
+   "id": "w-tempah",
+   "ms": "tempah",
+   "en": "to book",
+   "bn": "বুক করা",
+   "say": "tuhm-pah",
+   "level": 3,
+   "position": 360,
+   "lesson": "i04-l1",
+   "example": {
+    "ms": "Saya mahu tempah bilik untuk dua malam.",
+    "en": "I want to book a room for two nights.",
+    "bn": "আমি দুই রাতের জন্য একটা ঘর বুক করতে চাই।"
+   }
+  },
+  {
+   "id": "w-pelancong",
+   "ms": "pelancong",
+   "en": "tourist",
+   "bn": "পর্যটক",
+   "say": "puh-lahn-chohng",
+   "level": 3,
+   "position": 361,
+   "lesson": "i04-l1",
+   "example": {
+    "ms": "Ramai pelancong datang ke Langkawi.",
+    "en": "Many tourists come to Langkawi.",
+    "bn": "অনেক পর্যটক লাংকাউইতে আসে।"
+   }
+  },
+  {
+   "id": "w-penginapan",
+   "ms": "penginapan",
+   "en": "accommodation",
+   "bn": "থাকার জায়গা",
+   "say": "puh-ngee-nah-pahn",
+   "level": 3,
+   "position": 362,
+   "lesson": "i04-l1",
+   "example": {
+    "ms": "Penginapan di sini murah dan bersih.",
+    "en": "Accommodation here is cheap and clean.",
+    "bn": "এখানে থাকার জায়গা সস্তা আর পরিষ্কার।"
+   }
+  },
+  {
+   "id": "w-termasuk",
+   "ms": "termasuk",
+   "en": "included, including",
+   "bn": "সহ, অন্তর্ভুক্ত",
+   "say": "tuhr-mah-sohk",
+   "level": 3,
+   "position": 363,
+   "lesson": "i04-l1",
+   "example": {
+    "ms": "Harga ini termasuk sarapan.",
+    "en": "This price includes breakfast.",
+    "bn": "এই দামে নাশতা অন্তর্ভুক্ত।"
+   }
+  },
+  {
+   "id": "w-hilang",
+   "ms": "hilang",
+   "en": "lost, missing",
+   "bn": "হারিয়ে যাওয়া",
+   "say": "hee-lahng",
+   "level": 3,
+   "position": 364,
+   "lesson": "i04-l2",
+   "example": {
+    "ms": "Pasport saya hilang.",
+    "en": "My passport is missing.",
+    "bn": "আমার পাসপোর্ট হারিয়ে গেছে।"
+   }
+  },
+  {
+   "id": "w-kecemasan",
+   "ms": "kecemasan",
+   "en": "emergency",
+   "bn": "জরুরি অবস্থা",
+   "say": "kuh-chuh-mah-sahn",
+   "level": 3,
+   "position": 365,
+   "lesson": "i04-l2",
+   "example": {
+    "ms": "Ini kecemasan!",
+    "en": "This is an emergency!",
+    "bn": "এটা জরুরি অবস্থা!"
+   }
+  },
+  {
+   "id": "w-balai-polis",
+   "ms": "balai polis",
+   "en": "police station",
+   "bn": "থানা",
+   "say": "bah-lye poh-lees",
+   "level": 3,
+   "position": 366,
+   "lesson": "i04-l2",
+   "example": {
+    "ms": "Balai polis di mana?",
+    "en": "Where is the police station?",
+    "bn": "থানা কোথায়?"
+   }
+  },
+  {
+   "id": "w-curi",
+   "ms": "curi",
+   "en": "to steal",
+   "bn": "চুরি করা",
+   "say": "choo-ree",
+   "level": 3,
+   "position": 367,
+   "lesson": "i04-l2",
+   "example": {
+    "ms": "Orang itu curi beg saya.",
+    "en": "That person stole my bag.",
+    "bn": "ওই লোকটা আমার ব্যাগ চুরি করেছে।"
+   }
+  }
+ ]
+}

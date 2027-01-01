@@ -1,0 +1,471 @@
+{
+ "level": 3,
+ "modules": [
+  {
+   "id": "i01",
+   "position": 1,
+   "title": "Complex Sentence Formation",
+   "malayTitle": "Ayat Kompleks",
+   "lessons": [
+    {
+     "id": "i01-l1",
+     "category": "grammar",
+     "position": 55,
+     "title": "If, when and so that",
+     "intro": "Join two ideas in one sentence with \"jika\" or \"kalau\" (if), \"apabila\" (when) and \"supaya\" (so that). The word order inside each part stays the same.",
+     "noteTitle": "Kalau and jika",
+     "note": "\"Kalau\" is the everyday word for \"if\". \"Jika\" is standard and fits writing. \"Bila\" is a question word, so for \"when\" in the middle of a sentence, use \"apabila\" in formal Malay.",
+     "minutes": 4,
+     "words": [
+      "w-kalau",
+      "w-jika",
+      "w-apabila",
+      "w-supaya"
+     ],
+     "sentences": []
+    },
+    {
+     "id": "i01-l2",
+     "category": "grammar",
+     "position": 56,
+     "title": "Although, while, therefore",
+     "intro": "These words show contrast, two things at once, and a result. The little word \"yang\" adds more detail to a noun.",
+     "noteTitle": "What \"yang\" does",
+     "note": "\"Orang yang duduk di sana\" is \"the person who is sitting there\". \"Yang\" works for \"who\", \"which\" and \"that\".",
+     "minutes": 4,
+     "words": [
+      "w-walaupun",
+      "w-sambil",
+      "w-oleh-itu",
+      "w-yang"
+     ],
+     "sentences": []
+    }
+   ]
+  },
+  {
+   "id": "i02",
+   "position": 2,
+   "title": "Common Malay Expressions",
+   "malayTitle": "Ungkapan Biasa Melayu",
+   "lessons": [
+    {
+     "id": "i02-l1",
+     "category": "expressions",
+     "position": 57,
+     "title": "Sounding like a local",
+     "intro": "Small words give Malaysian speech its flavor. Learn what they do before you use them, and keep them for informal talk.",
+     "noteTitle": "The famous \"lah\"",
+     "note": "\"Lah\" adds warmth or emphasis: \"Okey lah\", \"Jom lah\". It does not change the meaning. Too many sound strange, so copy how your friends use it.",
+     "minutes": 4,
+     "words": [
+      "w-sekejap",
+      "w-alamak",
+      "w-tak-kisah",
+      "w-memang"
+     ],
+     "sentences": []
+    },
+    {
+     "id": "i02-l2",
+     "category": "expressions",
+     "position": 58,
+     "title": "Idioms with a picture",
+     "intro": "Malay idioms, called \"simpulan bahasa\", paint a picture with two words. You cannot translate them word by word.",
+     "noteTitle": "Learn them whole",
+     "note": "\"Buah tangan\" looks like \"hand fruit\", but it is a small gift from a trip. Idioms like these appear in school exams, newspapers and daily talk.",
+     "minutes": 4,
+     "words": [
+      "w-buah-tangan",
+      "w-ringan-tulang",
+      "w-cakar-ayam",
+      "w-besar-hati"
+     ],
+     "sentences": []
+    }
+   ]
+  },
+  {
+   "id": "i03",
+   "position": 3,
+   "title": "Workplace Conversations",
+   "malayTitle": "Perbualan di Tempat Kerja",
+   "lessons": [
+    {
+     "id": "i03-l1",
+     "category": "work",
+     "position": 59,
+     "title": "Meetings and deadlines",
+     "intro": "Office Malay is more formal than street Malay. Use \"encik\", \"puan\" or a person's title, and the full forms of words.",
+     "noteTitle": "Polite requests at work",
+     "note": "Start with \"Boleh tolong...\" or \"Mohon...\": \"Mohon hantar laporan hari ini\" (Kindly send the report today). \"Mohon\" is common in emails.",
+     "minutes": 4,
+     "words": [
+      "w-mesyuarat",
+      "w-laporan",
+      "w-tarikh-akhir",
+      "w-hantar"
+     ],
+     "sentences": []
+    },
+    {
+     "id": "i03-l2",
+     "category": "work",
+     "position": 60,
+     "title": "Looking for a job",
+     "intro": "Talk about your employer, your colleagues and your salary, and prepare for an interview.",
+     "noteTitle": "Talking about yourself in an interview",
+     "note": "Use \"saya\", speak in full sentences and avoid short forms such as \"tak\" and \"nak\". Say \"tidak\" and \"mahu\" instead.",
+     "minutes": 4,
+     "words": [
+      "w-temu-duga",
+      "w-majikan",
+      "w-rakan-sekerja",
+      "w-gaji",
+      "w-pengalaman"
+     ],
+     "sentences": []
+    }
+   ]
+  },
+  {
+   "id": "i04",
+   "position": 4,
+   "title": "Travel Conversations",
+   "malayTitle": "Perbualan Semasa Melancong",
+   "lessons": [
+    {
+     "id": "i04-l1",
+     "category": "travel",
+     "position": 61,
+     "title": "Booking a room",
+     "intro": "Book a place to stay, ask what is included and say how long you will be there.",
+     "noteTitle": "Nights, not days",
+     "note": "Hotels count nights: \"tiga malam\" (three nights). Ask \"Sarapan termasuk?\" to find out if breakfast is included.",
+     "minutes": 4,
+     "words": [
+      "w-tempah",
+      "w-pelancong",
+      "w-penginapan",
+      "w-termasuk"
+     ],
+     "sentences": []
+    },
+    {
+     "id": "i04-l2",
+     "category": "travel",
+     "position": 62,
+     "title": "When something goes wrong",
+     "intro": "Most trips go smoothly. If yours does not, these words help you get help fast. In Malaysia, the emergency number is 999.",
+     "noteTitle": "Calling for help",
+     "note": "\"Tolong!\" on its own means \"Help!\" To ask someone to call the police, say \"Tolong telefon polis.\"",
+     "minutes": 4,
+     "words": [
+      "w-hilang",
+      "w-kecemasan",
+      "w-balai-polis",
+      "w-curi"
+     ],
+     "sentences": []
+    }
+   ]
+  },
+  {
+   "id": "i05",
+   "position": 5,
+   "title": "Expressing Opinions",
+   "malayTitle": "Memberi Pendapat",
+   "lessons": [
+    {
+     "id": "i05-l1",
+     "category": "conversation",
+     "position": 63,
+     "title": "I think, I agree",
+     "intro": "Share what you think without sounding too strong. Malaysians often soften an opinion with \"rasa\" (feel) or \"mungkin\" (maybe).",
+     "noteTitle": "Disagreeing gently",
+     "note": "Start with something you accept: \"Betul, tetapi...\" (True, but...). \"Saya kurang setuju\" (I agree less) is softer than \"Saya tidak setuju\".",
+     "minutes": 4,
+     "words": [
+      "w-pendapat",
+      "w-setuju",
+      "w-rasa",
+      "w-menarik"
+     ],
+     "sentences": []
+    },
+    {
+     "id": "i05-l2",
+     "category": "conversation",
+     "position": 64,
+     "title": "Reasons and suggestions",
+     "intro": "An opinion needs a reason. Use \"sebab\" to explain and \"cadangan\" to suggest something better.",
+     "noteTitle": "Sebab and kerana",
+     "note": "Both mean \"because\". \"Kerana\" is standard, and \"sebab\" is relaxed. \"Sebab\" is also the noun \"reason\": \"Apa sebabnya?\" (What is the reason?)",
+     "minutes": 4,
+     "words": [
+      "w-sebab",
+      "w-cadangan",
+      "w-lebih-baik",
+      "w-penting"
+     ],
+     "sentences": []
+    }
+   ]
+  },
+  {
+   "id": "i06",
+   "position": 6,
+   "title": "Asking for Information",
+   "malayTitle": "Meminta Maklumat",
+   "lessons": [
+    {
+     "id": "i06-l1",
+     "category": "work",
+     "position": 65,
+     "title": "At the counter",
+     "intro": "Government offices, banks and universities use formal Malay. These phrases help you ask for what you need.",
+     "noteTitle": "A polite opening",
+     "note": "\"Boleh saya tahu...\" (May I know...) fits any counter: \"Boleh saya tahu waktu pejabat?\" (May I know the office hours?)",
+     "minutes": 4,
+     "words": [
+      "w-maklumat",
+      "w-borang",
+      "w-syarat",
+      "w-salinan"
+     ],
+     "sentences": []
+    },
+    {
+     "id": "i06-l2",
+     "category": "shopping",
+     "position": 66,
+     "title": "Renting a room",
+     "intro": "Looking for a place to live? Ask about the rent, the deposit and what comes with the room.",
+     "noteTitle": "What to ask",
+     "note": "Useful questions: \"Berapa sewa sebulan?\" (How much is the rent per month?) and \"Bil air dan elektrik termasuk?\" (Are water and electricity included?)",
+     "minutes": 4,
+     "words": [
+      "w-sewa",
+      "w-deposit",
+      "w-perabot",
+      "w-tawaran"
+     ],
+     "sentences": []
+    }
+   ]
+  },
+  {
+   "id": "i07",
+   "position": 7,
+   "title": "Formal and Informal Malay",
+   "malayTitle": "Bahasa Formal dan Tidak Formal",
+   "lessons": [
+    {
+     "id": "i07-l1",
+     "category": "expressions",
+     "position": 67,
+     "title": "Two ways to say it",
+     "intro": "You already know many everyday words. Each has a standard partner for writing, work and speeches. Learn them in pairs.",
+     "noteTitle": "Pairs to remember",
+     "note": "nak / hendak (want), tak / tidak (not), macam mana / bagaimana (how), kenapa / mengapa (why), dah / sudah (already), kat / di (at).",
+     "minutes": 4,
+     "words": [
+      "w-nak",
+      "w-hendak",
+      "w-macam-mana",
+      "w-mengapa",
+      "w-anda"
+     ],
+     "sentences": []
+    },
+    {
+     "id": "i07-l2",
+     "category": "work",
+     "position": 68,
+     "title": "Letters and emails",
+     "intro": "Formal letters in Malay follow a fixed pattern. Once you know the set phrases, you can write one for almost any purpose.",
+     "noteTitle": "The frame of a letter",
+     "note": "Start with \"Tuan/Puan,\" and a subject line. Close the message with \"Sekian, terima kasih.\" and sign with \"Yang benar,\" above your name.",
+     "minutes": 4,
+     "words": [
+      "w-tuan",
+      "w-ingin",
+      "w-sekian",
+      "w-lampiran"
+     ],
+     "sentences": []
+    }
+   ]
+  },
+  {
+   "id": "i08",
+   "position": 8,
+   "title": "Malay Grammar",
+   "malayTitle": "Tatabahasa Melayu",
+   "lessons": [
+    {
+     "id": "i08-l1",
+     "category": "grammar",
+     "position": 69,
+     "title": "One root, many words",
+     "intro": "Malay builds words from a root. From \"baca\" (read) come \"membaca\" (to read), \"pembaca\" (reader) and \"bacaan\" (reading material). Spot the root and you can guess the meaning.",
+     "noteTitle": "Useful patterns",
+     "note": "\"me-\" makes an active verb, \"ber-\" is often about having or doing, \"pe-\" is often a person, and \"-an\" makes a thing. \"Makan\" (eat) gives \"makanan\" (food), and \"minum\" (drink) gives \"minuman\" (a drink).",
+     "minutes": 4,
+     "words": [
+      "w-membaca",
+      "w-pembaca",
+      "w-makanan",
+      "w-minuman",
+      "w-bermain"
+     ],
+     "sentences": []
+    },
+    {
+     "id": "i08-l2",
+     "category": "grammar",
+     "position": 70,
+     "title": "Ialah, adalah and the passive",
+     "intro": "Formal Malay sometimes puts a linking word where English has \"is\". Which one you need depends on what comes next. You will also learn sentences such as \"This was made in Malaysia.\"",
+     "noteTitle": "Ialah or adalah?",
+     "note": "Use \"ialah\" before a noun: \"Ini ialah buku sejarah.\" Use \"adalah\" before a describing phrase or a phrase with \"untuk\", \"kepada\" or \"di\": \"Hadiah ini adalah untuk ibu.\" In everyday speech, leave both out.",
+     "minutes": 4,
+     "words": [
+      "w-ialah",
+      "w-adalah",
+      "w-dibuat",
+      "w-oleh"
+     ],
+     "sentences": []
+    }
+   ]
+  },
+  {
+   "id": "i09",
+   "position": 9,
+   "title": "Longer Conversations",
+   "malayTitle": "Perbualan Panjang",
+   "lessons": [
+    {
+     "id": "i09-l1",
+     "category": "conversation",
+     "position": 71,
+     "title": "At the clinic",
+     "intro": "Describe how you feel, answer the doctor's questions and understand simple instructions. In a real emergency, call 999.",
+     "noteTitle": "Saying what hurts",
+     "note": "Put the body part after \"sakit\": \"sakit kepala\" (headache), \"sakit perut\" (stomachache), \"sakit gigi\" (toothache).",
+     "minutes": 4,
+     "words": [
+      "w-demam",
+      "w-sakit-kepala",
+      "w-ubat",
+      "w-janji-temu"
+     ],
+     "sentences": []
+    },
+    {
+     "id": "i09-l2",
+     "category": "family",
+     "position": 72,
+     "title": "An open house",
+     "intro": "During festivals, Malaysians open their homes to friends, neighbors and colleagues of every background. Here is what to say when you visit.",
+     "noteTitle": "Visiting a home",
+     "note": "Take off your shoes at the door. Accept a drink, even if you only sip it. Greet older people first.",
+     "minutes": 4,
+     "words": [
+      "w-rumah-terbuka",
+      "w-jiran",
+      "w-kuih",
+      "w-tetamu",
+      "w-jemput-makan"
+     ],
+     "sentences": []
+    }
+   ]
+  },
+  {
+   "id": "i10",
+   "position": 10,
+   "title": "Reading Comprehension",
+   "malayTitle": "Kefahaman Membaca",
+   "lessons": [
+    {
+     "id": "i10-l1",
+     "category": "conversation",
+     "position": 73,
+     "title": "A morning in the village",
+     "intro": "Time to read a short text. You will see it after the new words. Read it once without the translation in mind, then check what you understood.",
+     "noteTitle": "How to read a new text",
+     "note": "Do not stop at every unknown word. Look for who, where and when first. Then read again and guess the rest from the root of each word.",
+     "minutes": 4,
+     "words": [
+      "w-sawah",
+      "w-sungai",
+      "w-udara",
+      "w-rindu"
+     ],
+     "sentences": [
+      {
+       "ms": "Setiap cuti sekolah, Amir balik ke kampung neneknya di Kedah.",
+       "en": "Every school holiday, Amir goes back to his grandmother's village in Kedah.",
+       "bn": "প্রতিটি স্কুল ছুটিতে আমির কেদাহতে নানির গ্রামে যায়।"
+      },
+      {
+       "ms": "Dia bangun awal kerana udara pagi di sana segar.",
+       "en": "He wakes up early because the morning air there is fresh.",
+       "bn": "সে তাড়াতাড়ি ওঠে, কারণ সেখানে সকালের বাতাস সতেজ।"
+      },
+      {
+       "ms": "Selepas sarapan, dia berjalan di tepi sawah dan memancing di sungai.",
+       "en": "After breakfast, he walks beside the rice fields and fishes in the river.",
+       "bn": "নাশতার পরে সে ধানখেতের পাশে হাঁটে আর নদীতে মাছ ধরে।"
+      },
+      {
+       "ms": "Apabila cuti tamat, dia sudah mula rindu masakan nenek.",
+       "en": "When the holiday ends, he already begins to miss his grandmother's cooking.",
+       "bn": "ছুটি শেষ হতেই সে নানির রান্না মিস করতে শুরু করে।"
+      }
+     ]
+    },
+    {
+     "id": "i10-l2",
+     "category": "expressions",
+     "position": 74,
+     "title": "One country, many festivals",
+     "intro": "Your last reading text is about festivals. When you finish this lesson, you have completed the whole course. Tahniah!",
+     "noteTitle": "Keep going",
+     "note": "Read Malay news headlines, watch Malay films and talk to people. Five minutes a day keeps the language alive. \"Sikit-sikit, lama-lama jadi bukit\": little by little, it becomes a hill.",
+     "minutes": 4,
+     "words": [
+      "w-budaya",
+      "w-masyarakat",
+      "w-sambut",
+      "w-pelbagai"
+     ],
+     "sentences": [
+      {
+       "ms": "Malaysia terkenal dengan pelbagai perayaan sepanjang tahun.",
+       "en": "Malaysia is known for its many festivals throughout the year.",
+       "bn": "মালয়েশিয়া সারা বছরের নানা উৎসবের জন্য পরিচিত।"
+      },
+      {
+       "ms": "Orang ramai menyambut Hari Raya, Tahun Baharu Cina, Deepavali dan Krismas.",
+       "en": "People celebrate Hari Raya, Chinese New Year, Deepavali and Christmas.",
+       "bn": "মানুষ ঈদ, চীনা নববর্ষ, দীপাবলি আর বড়দিন উদযাপন করে।"
+      },
+      {
+       "ms": "Semasa perayaan, ramai keluarga membuat rumah terbuka.",
+       "en": "During festivals, many families hold open houses.",
+       "bn": "উৎসবের সময় অনেক পরিবার বাড়িতে সবাইকে দাওয়াত দেয়।"
+      },
+      {
+       "ms": "Jiran dan rakan sekerja datang untuk makan bersama.",
+       "en": "Neighbors and colleagues come to eat together.",
+       "bn": "প্রতিবেশী আর সহকর্মীরা একসাথে খেতে আসে।"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

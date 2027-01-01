@@ -17,14 +17,13 @@ import androidx.navigation.NavGraph.Companion.findStartDestination
 import androidx.navigation.NavHostController
 import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
-import com.jommalay.learning.AppContainer
 import com.jommalay.learning.presentation.components.JomNavigationBar
 import com.jommalay.learning.presentation.components.JomNavigationRail
 import com.jommalay.learning.presentation.theme.Sizes
 
 /** The frame around every screen: tabs at the bottom on phones, at the side on wide screens. */
 @Composable
-fun JomMalayRoot(container: AppContainer) {
+fun JomMalayRoot() {
     val navController = rememberNavController()
     val currentEntry by navController.currentBackStackEntryAsState()
     val selected = TopLevelDestination.entries.firstOrNull { tab ->
@@ -38,21 +37,21 @@ fun JomMalayRoot(container: AppContainer) {
     ) {
         val wide = maxWidth >= Sizes.railBreakpoint
         Row(Modifier.fillMaxSize()) {
-            if (wide) {
+            // Lessons and other full screens have no tab, so they get the whole window.
+            if (wide && selected != null) {
                 JomNavigationRail(selected = selected, onSelect = navController::openTab)
             }
             Scaffold(
                 modifier = Modifier.weight(1f),
                 containerColor = MaterialTheme.colorScheme.background,
                 bottomBar = {
-                    if (!wide) {
+                    if (!wide && selected != null) {
                         JomNavigationBar(selected = selected, onSelect = navController::openTab)
                     }
                 },
             ) { padding ->
                 JomNavHost(
                     navController = navController,
-                    container = container,
                     modifier = Modifier
                         .padding(padding)
                         .consumeWindowInsets(padding),

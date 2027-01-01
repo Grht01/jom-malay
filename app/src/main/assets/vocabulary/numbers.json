@@ -1,0 +1,755 @@
+{
+ "category": "numbers",
+ "words": [
+  {
+   "id": "w-satu",
+   "ms": "satu",
+   "en": "one",
+   "bn": "এক",
+   "say": "sah-too",
+   "level": 1,
+   "position": 61,
+   "lesson": "b05-l1",
+   "example": {
+    "ms": "Saya ada satu soalan.",
+    "en": "I have one question.",
+    "bn": "আমার একটা প্রশ্ন আছে।"
+   }
+  },
+  {
+   "id": "w-dua",
+   "ms": "dua",
+   "en": "two",
+   "bn": "দুই",
+   "say": "doo-uh",
+   "level": 1,
+   "position": 62,
+   "lesson": "b05-l1",
+   "example": {
+    "ms": "Dua kopi, terima kasih.",
+    "en": "Two coffees, thank you.",
+    "bn": "দুটো কফি, ধন্যবাদ।"
+   }
+  },
+  {
+   "id": "w-tiga",
+   "ms": "tiga",
+   "en": "three",
+   "bn": "তিন",
+   "say": "tee-guh",
+   "level": 1,
+   "position": 63,
+   "lesson": "b05-l1",
+   "example": {
+    "ms": "Ali ada tiga kucing.",
+    "en": "Ali has three cats.",
+    "bn": "আলির তিনটা বিড়াল আছে।"
+   }
+  },
+  {
+   "id": "w-empat",
+   "ms": "empat",
+   "en": "four",
+   "bn": "চার",
+   "say": "uhm-paht",
+   "level": 1,
+   "position": 64,
+   "lesson": "b05-l1",
+   "example": {
+    "ms": "Meja ini ada empat kaki.",
+    "en": "This table has four legs.",
+    "bn": "এই টেবিলের চারটা পা।"
+   }
+  },
+  {
+   "id": "w-lima",
+   "ms": "lima",
+   "en": "five",
+   "bn": "পাঁচ",
+   "say": "lee-muh",
+   "level": 1,
+   "position": 65,
+   "lesson": "b05-l1",
+   "example": {
+    "ms": "Saya tunggu lima minit.",
+    "en": "I waited five minutes.",
+    "bn": "আমি পাঁচ মিনিট অপেক্ষা করেছি।"
+   }
+  },
+  {
+   "id": "w-enam",
+   "ms": "enam",
+   "en": "six",
+   "bn": "ছয়",
+   "say": "uh-nahm",
+   "level": 1,
+   "position": 66,
+   "lesson": "b05-l1",
+   "example": {
+    "ms": "Kelas mula pukul enam.",
+    "en": "The class starts at six o'clock.",
+    "bn": "ক্লাস ছয়টায় শুরু হয়।"
+   }
+  },
+  {
+   "id": "w-tujuh",
+   "ms": "tujuh",
+   "en": "seven",
+   "bn": "সাত",
+   "say": "too-joh",
+   "level": 1,
+   "position": 67,
+   "lesson": "b05-l1",
+   "example": {
+    "ms": "Seminggu ada tujuh hari.",
+    "en": "A week has seven days.",
+    "bn": "এক সপ্তাহে সাত দিন।"
+   }
+  },
+  {
+   "id": "w-lapan",
+   "ms": "lapan",
+   "en": "eight",
+   "bn": "আট",
+   "say": "lah-pahn",
+   "level": 1,
+   "position": 68,
+   "lesson": "b05-l1",
+   "example": {
+    "ms": "Saya bangun pukul lapan.",
+    "en": "I wake up at eight o'clock.",
+    "bn": "আমি আটটায় ঘুম থেকে উঠি।"
+   }
+  },
+  {
+   "id": "w-sembilan",
+   "ms": "sembilan",
+   "en": "nine",
+   "bn": "নয়",
+   "say": "suhm-bee-lahn",
+   "level": 1,
+   "position": 69,
+   "lesson": "b05-l1",
+   "example": {
+    "ms": "Kedai buka pukul sembilan.",
+    "en": "The shop opens at nine o'clock.",
+    "bn": "দোকান নয়টায় খোলে।"
+   }
+  },
+  {
+   "id": "w-sepuluh",
+   "ms": "sepuluh",
+   "en": "ten",
+   "bn": "দশ",
+   "say": "suh-poo-loh",
+   "level": 1,
+   "position": 70,
+   "lesson": "b05-l1",
+   "example": {
+    "ms": "Ini sepuluh ringgit.",
+    "en": "This is ten ringgit.",
+    "bn": "এটা দশ রিঙ্গিত।"
+   }
+  },
+  {
+   "id": "w-sebelas",
+   "ms": "sebelas",
+   "en": "eleven",
+   "bn": "এগারো",
+   "say": "suh-buh-lahs",
+   "level": 1,
+   "position": 71,
+   "lesson": "b05-l2",
+   "example": {
+    "ms": "Ada sebelas pemain.",
+    "en": "There are eleven players.",
+    "bn": "এগারোজন খেলোয়াড় আছে।"
+   }
+  },
+  {
+   "id": "w-dua-belas",
+   "ms": "dua belas",
+   "en": "twelve",
+   "bn": "বারো",
+   "say": "doo-uh buh-lahs",
+   "level": 1,
+   "position": 72,
+   "lesson": "b05-l2",
+   "example": {
+    "ms": "Setahun ada dua belas bulan.",
+    "en": "A year has twelve months.",
+    "bn": "এক বছরে বারো মাস।"
+   }
+  },
+  {
+   "id": "w-lima-belas",
+   "ms": "lima belas",
+   "en": "fifteen",
+   "bn": "পনেরো",
+   "say": "lee-muh buh-lahs",
+   "level": 1,
+   "position": 73,
+   "lesson": "b05-l2",
+   "example": {
+    "ms": "Tunggu lima belas minit.",
+    "en": "Wait fifteen minutes.",
+    "bn": "পনেরো মিনিট অপেক্ষা করুন।"
+   }
+  },
+  {
+   "id": "w-enam-belas",
+   "ms": "enam belas",
+   "en": "sixteen",
+   "bn": "ষোলো",
+   "say": "uh-nahm buh-lahs",
+   "level": 1,
+   "position": 74,
+   "lesson": "b05-l2",
+   "example": {
+    "ms": "Adik saya enam belas tahun.",
+    "en": "My younger brother is sixteen.",
+    "bn": "আমার ছোট ভাইয়ের বয়স ষোলো।"
+   }
+  },
+  {
+   "id": "w-lapan-belas",
+   "ms": "lapan belas",
+   "en": "eighteen",
+   "bn": "আঠারো",
+   "say": "lah-pahn buh-lahs",
+   "level": 1,
+   "position": 75,
+   "lesson": "b05-l2",
+   "example": {
+    "ms": "Hana berumur lapan belas tahun.",
+    "en": "Hana is eighteen years old.",
+    "bn": "হানার বয়স আঠারো বছর।"
+   }
+  },
+  {
+   "id": "w-nombor",
+   "ms": "nombor",
+   "en": "number",
+   "bn": "নম্বর",
+   "say": "nohm-boh",
+   "level": 1,
+   "position": 76,
+   "lesson": "b05-l2",
+   "example": {
+    "ms": "Nombor telefon saya baharu.",
+    "en": "My phone number is new.",
+    "bn": "আমার ফোন নম্বরটা নতুন।"
+   }
+  },
+  {
+   "id": "w-dua-puluh",
+   "ms": "dua puluh",
+   "en": "twenty",
+   "bn": "বিশ",
+   "say": "doo-uh poo-loh",
+   "level": 1,
+   "position": 77,
+   "lesson": "b05-l3",
+   "example": {
+    "ms": "Tiket ini dua puluh ringgit.",
+    "en": "This ticket is twenty ringgit.",
+    "bn": "এই টিকিটের দাম বিশ রিঙ্গিত।"
+   }
+  },
+  {
+   "id": "w-tiga-puluh",
+   "ms": "tiga puluh",
+   "en": "thirty",
+   "bn": "ত্রিশ",
+   "say": "tee-guh poo-loh",
+   "level": 1,
+   "position": 78,
+   "lesson": "b05-l3",
+   "example": {
+    "ms": "Bulan Jun ada tiga puluh hari.",
+    "en": "June has thirty days.",
+    "bn": "জুন মাসে ত্রিশ দিন।"
+   }
+  },
+  {
+   "id": "w-lima-puluh",
+   "ms": "lima puluh",
+   "en": "fifty",
+   "bn": "পঞ্চাশ",
+   "say": "lee-muh poo-loh",
+   "level": 1,
+   "position": 79,
+   "lesson": "b05-l3",
+   "example": {
+    "ms": "Bas itu ada lima puluh tempat duduk.",
+    "en": "That bus has fifty seats.",
+    "bn": "ওই বাসে পঞ্চাশটা সিট আছে।"
+   }
+  },
+  {
+   "id": "w-tujuh-puluh-lima",
+   "ms": "tujuh puluh lima",
+   "en": "seventy-five",
+   "bn": "পঁচাত্তর",
+   "say": "too-joh poo-loh lee-muh",
+   "level": 1,
+   "position": 80,
+   "lesson": "b05-l3",
+   "example": {
+    "ms": "Datuk berumur tujuh puluh lima tahun.",
+    "en": "Grandfather is seventy-five years old.",
+    "bn": "দাদুর বয়স পঁচাত্তর বছর।"
+   }
+  },
+  {
+   "id": "w-seratus",
+   "ms": "seratus",
+   "en": "one hundred",
+   "bn": "একশো",
+   "say": "suh-rah-tohs",
+   "level": 1,
+   "position": 81,
+   "lesson": "b05-l3",
+   "example": {
+    "ms": "Harganya seratus ringgit.",
+    "en": "The price is one hundred ringgit.",
+    "bn": "দাম একশো রিঙ্গিত।"
+   }
+  },
+  {
+   "id": "w-berapa",
+   "ms": "berapa",
+   "en": "how many, how much",
+   "bn": "কত",
+   "say": "buh-rah-puh",
+   "level": 1,
+   "position": 82,
+   "lesson": "b05-l3",
+   "example": {
+    "ms": "Berapa umur awak?",
+    "en": "How old are you?",
+    "bn": "তোমার বয়স কত?"
+   }
+  },
+  {
+   "id": "w-hari",
+   "ms": "hari",
+   "en": "day",
+   "bn": "দিন",
+   "say": "hah-ree",
+   "level": 1,
+   "position": 83,
+   "lesson": "b06-l1",
+   "example": {
+    "ms": "Hari ini panas.",
+    "en": "Today is hot.",
+    "bn": "আজ গরম।"
+   }
+  },
+  {
+   "id": "w-isnin",
+   "ms": "Isnin",
+   "en": "Monday",
+   "bn": "সোমবার",
+   "say": "ees-neen",
+   "level": 1,
+   "position": 84,
+   "lesson": "b06-l1",
+   "example": {
+    "ms": "Kelas mula hari Isnin.",
+    "en": "The class starts on Monday.",
+    "bn": "ক্লাস সোমবার শুরু হবে।"
+   }
+  },
+  {
+   "id": "w-selasa",
+   "ms": "Selasa",
+   "en": "Tuesday",
+   "bn": "মঙ্গলবার",
+   "say": "suh-lah-suh",
+   "level": 1,
+   "position": 85,
+   "lesson": "b06-l1",
+   "example": {
+    "ms": "Saya kerja hari Selasa.",
+    "en": "I work on Tuesday.",
+    "bn": "আমি মঙ্গলবার কাজ করি।"
+   }
+  },
+  {
+   "id": "w-rabu",
+   "ms": "Rabu",
+   "en": "Wednesday",
+   "bn": "বুধবার",
+   "say": "rah-boo",
+   "level": 1,
+   "position": 86,
+   "lesson": "b06-l1",
+   "example": {
+    "ms": "Jumpa lagi hari Rabu.",
+    "en": "See you again on Wednesday.",
+    "bn": "বুধবার আবার দেখা হবে।"
+   }
+  },
+  {
+   "id": "w-khamis",
+   "ms": "Khamis",
+   "en": "Thursday",
+   "bn": "বৃহস্পতিবার",
+   "say": "khah-mees",
+   "level": 1,
+   "position": 87,
+   "lesson": "b06-l1",
+   "example": {
+    "ms": "Mesyuarat pada hari Khamis.",
+    "en": "The meeting is on Thursday.",
+    "bn": "মিটিং বৃহস্পতিবার।"
+   }
+  },
+  {
+   "id": "w-jumaat",
+   "ms": "Jumaat",
+   "en": "Friday",
+   "bn": "শুক্রবার",
+   "say": "joo-mah-aht",
+   "level": 1,
+   "position": 88,
+   "lesson": "b06-l1",
+   "example": {
+    "ms": "Ayah pergi ke masjid pada hari Jumaat.",
+    "en": "Father goes to the mosque on Friday.",
+    "bn": "বাবা শুক্রবার মসজিদে যান।"
+   }
+  },
+  {
+   "id": "w-sabtu",
+   "ms": "Sabtu",
+   "en": "Saturday",
+   "bn": "শনিবার",
+   "say": "sahb-too",
+   "level": 1,
+   "position": 89,
+   "lesson": "b06-l1",
+   "example": {
+    "ms": "Kedai tutup hari Sabtu.",
+    "en": "The shop is closed on Saturday.",
+    "bn": "দোকান শনিবার বন্ধ।"
+   }
+  },
+  {
+   "id": "w-ahad",
+   "ms": "Ahad",
+   "en": "Sunday",
+   "bn": "রবিবার",
+   "say": "ah-hahd",
+   "level": 1,
+   "position": 90,
+   "lesson": "b06-l1",
+   "example": {
+    "ms": "Kami berehat hari Ahad.",
+    "en": "We rest on Sunday.",
+    "bn": "আমরা রবিবার বিশ্রাম নিই।"
+   }
+  },
+  {
+   "id": "w-bulan",
+   "ms": "bulan",
+   "en": "month, moon",
+   "bn": "মাস",
+   "say": "boo-lahn",
+   "level": 1,
+   "position": 91,
+   "lesson": "b06-l2",
+   "example": {
+    "ms": "Bulan depan saya cuti.",
+    "en": "Next month I am on leave.",
+    "bn": "আগামী মাসে আমার ছুটি।"
+   }
+  },
+  {
+   "id": "w-tahun",
+   "ms": "tahun",
+   "en": "year",
+   "bn": "বছর",
+   "say": "tah-hohn",
+   "level": 1,
+   "position": 92,
+   "lesson": "b06-l2",
+   "example": {
+    "ms": "Selamat tahun baharu!",
+    "en": "Happy new year!",
+    "bn": "শুভ নববর্ষ!"
+   }
+  },
+  {
+   "id": "w-januari",
+   "ms": "Januari",
+   "en": "January",
+   "bn": "জানুয়ারি",
+   "say": "jah-noo-ah-ree",
+   "level": 1,
+   "position": 93,
+   "lesson": "b06-l2",
+   "example": {
+    "ms": "Sekolah mula pada bulan Januari.",
+    "en": "School starts in January.",
+    "bn": "স্কুল জানুয়ারি মাসে শুরু হয়।"
+   }
+  },
+  {
+   "id": "w-mac",
+   "ms": "Mac",
+   "en": "March",
+   "bn": "মার্চ",
+   "say": "mahch",
+   "level": 1,
+   "position": 94,
+   "lesson": "b06-l2",
+   "example": {
+    "ms": "Hari jadi saya pada bulan Mac.",
+    "en": "My birthday is in March.",
+    "bn": "আমার জন্মদিন মার্চ মাসে।"
+   }
+  },
+  {
+   "id": "w-jun",
+   "ms": "Jun",
+   "en": "June",
+   "bn": "জুন",
+   "say": "joon",
+   "level": 1,
+   "position": 95,
+   "lesson": "b06-l2",
+   "example": {
+    "ms": "Peperiksaan pada bulan Jun.",
+    "en": "The exam is in June.",
+    "bn": "পরীক্ষা জুন মাসে।"
+   }
+  },
+  {
+   "id": "w-julai",
+   "ms": "Julai",
+   "en": "July",
+   "bn": "জুলাই",
+   "say": "joo-lye",
+   "level": 1,
+   "position": 96,
+   "lesson": "b06-l2",
+   "example": {
+    "ms": "Kami pindah pada bulan Julai.",
+    "en": "We moved in July.",
+    "bn": "আমরা জুলাই মাসে বাসা বদলেছি।"
+   }
+  },
+  {
+   "id": "w-ogos",
+   "ms": "Ogos",
+   "en": "August",
+   "bn": "আগস্ট",
+   "say": "oh-gohs",
+   "level": 1,
+   "position": 97,
+   "lesson": "b06-l2",
+   "example": {
+    "ms": "Hari Merdeka pada bulan Ogos.",
+    "en": "Independence Day is in August.",
+    "bn": "স্বাধীনতা দিবস আগস্ট মাসে।"
+   }
+  },
+  {
+   "id": "w-disember",
+   "ms": "Disember",
+   "en": "December",
+   "bn": "ডিসেম্বর",
+   "say": "dee-sehm-buh",
+   "level": 1,
+   "position": 98,
+   "lesson": "b06-l2",
+   "example": {
+    "ms": "Hujan lebat pada bulan Disember.",
+    "en": "It rains heavily in December.",
+    "bn": "ডিসেম্বরে ভারী বৃষ্টি হয়।"
+   }
+  },
+  {
+   "id": "w-pukul",
+   "ms": "pukul",
+   "en": "o'clock",
+   "bn": "টা (ঘড়ির সময়)",
+   "say": "poo-kohl",
+   "level": 2,
+   "position": 207,
+   "lesson": "e02-l1",
+   "example": {
+    "ms": "Sekarang pukul dua.",
+    "en": "It is two o'clock now.",
+    "bn": "এখন দুইটা বাজে।"
+   }
+  },
+  {
+   "id": "w-jam",
+   "ms": "jam",
+   "en": "hour, clock",
+   "bn": "ঘণ্টা, ঘড়ি",
+   "say": "jahm",
+   "level": 2,
+   "position": 208,
+   "lesson": "e02-l1",
+   "example": {
+    "ms": "Saya tunggu dua jam.",
+    "en": "I waited for two hours.",
+    "bn": "আমি দুই ঘণ্টা অপেক্ষা করেছি।"
+   }
+  },
+  {
+   "id": "w-minit",
+   "ms": "minit",
+   "en": "minute",
+   "bn": "মিনিট",
+   "say": "mee-neet",
+   "level": 2,
+   "position": 209,
+   "lesson": "e02-l1",
+   "example": {
+    "ms": "Tunggu sepuluh minit lagi.",
+    "en": "Wait ten more minutes.",
+    "bn": "আরও দশ মিনিট অপেক্ষা করুন।"
+   }
+  },
+  {
+   "id": "w-setengah",
+   "ms": "setengah",
+   "en": "half",
+   "bn": "অর্ধেক, সাড়ে",
+   "say": "suh-tuh-ngah",
+   "level": 2,
+   "position": 210,
+   "lesson": "e02-l1",
+   "example": {
+    "ms": "Mesyuarat mula pukul tiga setengah.",
+    "en": "The meeting starts at half past three.",
+    "bn": "মিটিং সাড়ে তিনটায় শুরু হবে।"
+   }
+  },
+  {
+   "id": "w-suku",
+   "ms": "suku",
+   "en": "quarter",
+   "bn": "সোয়া, চারভাগের এক",
+   "say": "soo-koo",
+   "level": 2,
+   "position": 211,
+   "lesson": "e02-l1",
+   "example": {
+    "ms": "Bas datang pukul lapan suku.",
+    "en": "The bus comes at a quarter past eight.",
+    "bn": "বাস সোয়া আটটায় আসে।"
+   }
+  },
+  {
+   "id": "w-sekarang",
+   "ms": "sekarang",
+   "en": "now",
+   "bn": "এখন",
+   "say": "suh-kah-rahng",
+   "level": 2,
+   "position": 212,
+   "lesson": "e02-l1",
+   "example": {
+    "ms": "Saya sibuk sekarang.",
+    "en": "I am busy now.",
+    "bn": "আমি এখন ব্যস্ত।"
+   }
+  },
+  {
+   "id": "w-semalam",
+   "ms": "semalam",
+   "en": "yesterday",
+   "bn": "গতকাল",
+   "say": "suh-mah-lahm",
+   "level": 2,
+   "position": 213,
+   "lesson": "e02-l2",
+   "example": {
+    "ms": "Semalam hujan lebat.",
+    "en": "It rained heavily yesterday.",
+    "bn": "গতকাল ভারী বৃষ্টি হয়েছিল।"
+   }
+  },
+  {
+   "id": "w-esok",
+   "ms": "esok",
+   "en": "tomorrow",
+   "bn": "আগামীকাল",
+   "say": "eh-sohk",
+   "level": 2,
+   "position": 214,
+   "lesson": "e02-l2",
+   "example": {
+    "ms": "Esok saya cuti.",
+    "en": "Tomorrow I am on leave.",
+    "bn": "আগামীকাল আমার ছুটি।"
+   }
+  },
+  {
+   "id": "w-minggu",
+   "ms": "minggu",
+   "en": "week",
+   "bn": "সপ্তাহ",
+   "say": "meeng-goo",
+   "level": 2,
+   "position": 215,
+   "lesson": "e02-l2",
+   "example": {
+    "ms": "Saya sampai minggu lepas.",
+    "en": "I arrived last week.",
+    "bn": "আমি গত সপ্তাহে পৌঁছেছি।"
+   }
+  },
+  {
+   "id": "w-tarikh",
+   "ms": "tarikh",
+   "en": "date",
+   "bn": "তারিখ",
+   "say": "tah-rehkh",
+   "level": 2,
+   "position": 216,
+   "lesson": "e02-l2",
+   "example": {
+    "ms": "Apa tarikh hari ini?",
+    "en": "What is the date today?",
+    "bn": "আজ কত তারিখ?"
+   }
+  },
+  {
+   "id": "w-hari-jadi",
+   "ms": "hari jadi",
+   "en": "birthday",
+   "bn": "জন্মদিন",
+   "say": "hah-ree jah-dee",
+   "level": 2,
+   "position": 217,
+   "lesson": "e02-l2",
+   "example": {
+    "ms": "Selamat hari jadi, Mei!",
+    "en": "Happy birthday, Mei!",
+    "bn": "শুভ জন্মদিন, মেই!"
+   }
+  },
+  {
+   "id": "w-cuti",
+   "ms": "cuti",
+   "en": "holiday, leave",
+   "bn": "ছুটি",
+   "say": "choo-tee",
+   "level": 2,
+   "position": 218,
+   "lesson": "e02-l2",
+   "example": {
+    "ms": "Sekolah cuti dua minggu.",
+    "en": "School is on holiday for two weeks.",
+    "bn": "স্কুল দুই সপ্তাহ ছুটি।"
+   }
+  }
+ ]
+}

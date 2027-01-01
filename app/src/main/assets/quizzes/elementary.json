@@ -1,0 +1,5743 @@
+{
+ "questions": [
+  {
+   "id": "e01-l1-x1",
+   "lesson": "e01-l1",
+   "part": "EXERCISE",
+   "position": 1,
+   "type": "MATCH",
+   "ms": "",
+   "en": "Match the pairs",
+   "bn": "জোড়া মেলান",
+   "options": [
+    "w-awal",
+    "w-bangun",
+    "w-sarapan",
+    "w-pakai"
+   ],
+   "optionsAreWords": true,
+   "answers": [],
+   "why": "Each Malay word now sits next to its meaning."
+  },
+  {
+   "id": "e01-l1-x2",
+   "lesson": "e01-l1",
+   "part": "EXERCISE",
+   "position": 2,
+   "type": "LISTEN_WORD",
+   "ms": "awal",
+   "en": "early",
+   "bn": "তাড়াতাড়ি, আগে",
+   "options": [
+    "w-mandi",
+    "w-awal",
+    "w-bangun",
+    "w-sarapan"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "awal"
+   ],
+   "why": "“awal” means “early”. Example: Bas itu sampai awal. (The bus arrived early.)",
+   "word": "w-awal"
+  },
+  {
+   "id": "e01-l1-x2t",
+   "lesson": "e01-l1",
+   "part": "EXERCISE",
+   "position": 2,
+   "type": "CHOOSE_MALAY",
+   "ms": "awal",
+   "en": "early",
+   "bn": "তাড়াতাড়ি, আগে",
+   "options": [
+    "w-sarapan",
+    "w-awal",
+    "w-mandi",
+    "w-bangun"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "awal"
+   ],
+   "why": "“awal” means “early”. Example: Bas itu sampai awal. (The bus arrived early.)",
+   "word": "w-awal",
+   "replaces": "e01-l1-x2"
+  },
+  {
+   "id": "e01-l1-x3",
+   "lesson": "e01-l1",
+   "part": "EXERCISE",
+   "position": 3,
+   "type": "BUILD",
+   "ms": "Ayah pakai baju biru.",
+   "en": "Father wears a blue shirt.",
+   "bn": "বাবা নীল জামা পরেন।",
+   "options": [
+    "pakai",
+    "baju",
+    "biru",
+    "ayah"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Ayah pakai baju biru"
+   ],
+   "why": "“Ayah pakai baju biru.” means “Father wears a blue shirt.”"
+  },
+  {
+   "id": "e01-l1-x4",
+   "lesson": "e01-l1",
+   "part": "EXERCISE",
+   "position": 4,
+   "type": "FILL",
+   "ms": "Saya _____ awal hari ini.",
+   "en": "I woke up early today.",
+   "bn": "আজ আমি তাড়াতাড়ি উঠেছি।",
+   "options": [
+    "mandi",
+    "pakai",
+    "awal",
+    "bangun"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "bangun"
+   ],
+   "why": "“bangun” means “to wake up, to get up”. The full sentence is: Saya bangun awal hari ini.",
+   "word": "w-bangun"
+  },
+  {
+   "id": "e01-l1-a1",
+   "lesson": "e01-l1",
+   "part": "ASSESSMENT",
+   "position": 1,
+   "type": "CHOOSE_MEANING",
+   "ms": "sarapan",
+   "en": "breakfast",
+   "bn": "সকালের নাশতা",
+   "options": [
+    "w-pakai",
+    "w-sarapan",
+    "w-awal",
+    "w-mandi"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "sarapan"
+   ],
+   "why": "“sarapan” means “breakfast”. Example: Sarapan sudah siap. (Breakfast is ready.)",
+   "word": "w-sarapan"
+  },
+  {
+   "id": "e01-l1-a2",
+   "lesson": "e01-l1",
+   "part": "ASSESSMENT",
+   "position": 2,
+   "type": "FILL",
+   "ms": "Ayah _____ baju biru.",
+   "en": "Father wears a blue shirt.",
+   "bn": "বাবা নীল জামা পরেন।",
+   "options": [
+    "sarapan",
+    "pakai",
+    "awal",
+    "mandi"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "pakai"
+   ],
+   "why": "“pakai” means “to wear, to use”. The full sentence is: Ayah pakai baju biru.",
+   "word": "w-pakai"
+  },
+  {
+   "id": "e01-l1-a3",
+   "lesson": "e01-l1",
+   "part": "ASSESSMENT",
+   "position": 3,
+   "type": "LISTEN_SENTENCE",
+   "ms": "Adik sedang mandi.",
+   "en": "My younger brother is taking a shower.",
+   "bn": "ছোট ভাই গোসল করছে।",
+   "options": [
+    "Bilik saya kemas.",
+    "Rumah saya jauh.",
+    "Saya makan nasi.",
+    "Adik sedang mandi."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Adik sedang mandi."
+   ],
+   "why": "“Adik sedang mandi.” means “My younger brother is taking a shower.”",
+   "word": "w-mandi"
+  },
+  {
+   "id": "e01-l1-a3t",
+   "lesson": "e01-l1",
+   "part": "ASSESSMENT",
+   "position": 3,
+   "type": "TRANSLATE",
+   "ms": "Adik sedang mandi.",
+   "en": "My younger brother is taking a shower.",
+   "bn": "ছোট ভাই গোসল করছে।",
+   "options": [
+    "Saya baca buku.",
+    "Adik sedang mandi.",
+    "Tandas di mana?",
+    "Saya sudah kenyang."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Adik sedang mandi."
+   ],
+   "why": "“Adik sedang mandi.” means “My younger brother is taking a shower.”",
+   "word": "w-mandi",
+   "replaces": "e01-l1-a3"
+  },
+  {
+   "id": "e01-l1-a4",
+   "lesson": "e01-l1",
+   "part": "ASSESSMENT",
+   "position": 4,
+   "type": "BUILD",
+   "ms": "Bas itu sampai awal.",
+   "en": "The bus arrived early.",
+   "bn": "বাসটা আগেই পৌঁছেছে।",
+   "options": [
+    "itu",
+    "sampai",
+    "bas",
+    "awal"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Bas itu sampai awal"
+   ],
+   "why": "“Bas itu sampai awal.” means “The bus arrived early.”",
+   "word": "w-awal"
+  },
+  {
+   "id": "e01-l1-a5",
+   "lesson": "e01-l1",
+   "part": "ASSESSMENT",
+   "position": 5,
+   "type": "TRANSLATE",
+   "ms": "Bas itu sampai awal.",
+   "en": "The bus arrived early.",
+   "bn": "বাসটা আগেই পৌঁছেছে।",
+   "options": [
+    "Bas itu sampai awal.",
+    "Rumah kecil itu murah.",
+    "Lampu isyarat itu rosak.",
+    "Kedai itu jual kasut."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Bas itu sampai awal."
+   ],
+   "why": "“Bas itu sampai awal.” means “The bus arrived early.”",
+   "word": "w-awal"
+  },
+  {
+   "id": "e01-l2-x1",
+   "lesson": "e01-l2",
+   "part": "EXERCISE",
+   "position": 1,
+   "type": "MATCH",
+   "ms": "",
+   "en": "Match the pairs",
+   "bn": "জোড়া মেলান",
+   "options": [
+    "w-rehat",
+    "w-basuh",
+    "w-masak",
+    "w-tengok"
+   ],
+   "optionsAreWords": true,
+   "answers": [],
+   "why": "Each Malay word now sits next to its meaning."
+  },
+  {
+   "id": "e01-l2-x2",
+   "lesson": "e01-l2",
+   "part": "EXERCISE",
+   "position": 2,
+   "type": "LISTEN_WORD",
+   "ms": "rehat",
+   "en": "to rest, a break",
+   "bn": "বিশ্রাম",
+   "options": [
+    "w-tidur",
+    "w-basuh",
+    "w-balik",
+    "w-rehat"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "rehat"
+   ],
+   "why": "“rehat” means “to rest, a break”. Example: Jom rehat sekejap. (Let's rest for a moment.)",
+   "word": "w-rehat"
+  },
+  {
+   "id": "e01-l2-x2t",
+   "lesson": "e01-l2",
+   "part": "EXERCISE",
+   "position": 2,
+   "type": "CHOOSE_MALAY",
+   "ms": "rehat",
+   "en": "to rest, a break",
+   "bn": "বিশ্রাম",
+   "options": [
+    "w-rehat",
+    "w-tidur",
+    "w-basuh",
+    "w-tengok"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "rehat"
+   ],
+   "why": "“rehat” means “to rest, a break”. Example: Jom rehat sekejap. (Let's rest for a moment.)",
+   "word": "w-rehat",
+   "replaces": "e01-l2-x2"
+  },
+  {
+   "id": "e01-l2-x3",
+   "lesson": "e01-l2",
+   "part": "EXERCISE",
+   "position": 3,
+   "type": "BUILD",
+   "ms": "Ibu masak kari ayam.",
+   "en": "Mother is cooking chicken curry.",
+   "bn": "মা মুরগির তরকারি রান্না করছেন।",
+   "options": [
+    "ibu",
+    "ayam",
+    "kari",
+    "masak"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Ibu masak kari ayam"
+   ],
+   "why": "“Ibu masak kari ayam.” means “Mother is cooking chicken curry.”",
+   "word": "w-masak"
+  },
+  {
+   "id": "e01-l2-x4",
+   "lesson": "e01-l2",
+   "part": "EXERCISE",
+   "position": 4,
+   "type": "FILL",
+   "ms": "Ibu _____ kari ayam.",
+   "en": "Mother is cooking chicken curry.",
+   "bn": "মা মুরগির তরকারি রান্না করছেন।",
+   "options": [
+    "tengok",
+    "tidur",
+    "masak",
+    "basuh"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "masak"
+   ],
+   "why": "“Masak” means “to cook”. It can also describe food that is cooked or fruit that is ripe."
+  },
+  {
+   "id": "e01-l2-a1",
+   "lesson": "e01-l2",
+   "part": "ASSESSMENT",
+   "position": 1,
+   "type": "CHOOSE_MEANING",
+   "ms": "basuh",
+   "en": "to wash",
+   "bn": "ধোয়া",
+   "options": [
+    "w-basuh",
+    "w-rehat",
+    "w-masak",
+    "w-tidur"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "basuh"
+   ],
+   "why": "“basuh” means “to wash”. Example: Siapa basuh pinggan malam ini? (Who is washing the dishes tonight?)",
+   "word": "w-basuh"
+  },
+  {
+   "id": "e01-l2-a2",
+   "lesson": "e01-l2",
+   "part": "ASSESSMENT",
+   "position": 2,
+   "type": "FILL",
+   "ms": "Ibu _____ kari ayam.",
+   "en": "Mother is cooking chicken curry.",
+   "bn": "মা মুরগির তরকারি রান্না করছেন।",
+   "options": [
+    "rehat",
+    "tengok",
+    "masak",
+    "basuh"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "masak"
+   ],
+   "why": "“masak” means “to cook”. The full sentence is: Ibu masak kari ayam.",
+   "word": "w-masak"
+  },
+  {
+   "id": "e01-l2-a3",
+   "lesson": "e01-l2",
+   "part": "ASSESSMENT",
+   "position": 3,
+   "type": "LISTEN_SENTENCE",
+   "ms": "Kami tengok filem Melayu.",
+   "en": "We are watching a Malay movie.",
+   "bn": "আমরা মালয় সিনেমা দেখছি।",
+   "options": [
+    "Kami naik LRT ke KL.",
+    "Kami tengok filem Melayu.",
+    "Kami tinggal di Ipoh.",
+    "Kami pergi ke pasar."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Kami tengok filem Melayu."
+   ],
+   "why": "“Kami tengok filem Melayu.” means “We are watching a Malay movie.”",
+   "word": "w-tengok"
+  },
+  {
+   "id": "e01-l2-a3t",
+   "lesson": "e01-l2",
+   "part": "ASSESSMENT",
+   "position": 3,
+   "type": "TRANSLATE",
+   "ms": "Kami tengok filem Melayu.",
+   "en": "We are watching a Malay movie.",
+   "bn": "আমরা মালয় সিনেমা দেখছি।",
+   "options": [
+    "Kami tengok filem Melayu.",
+    "Kami dengar muzik.",
+    "Kami tinggal di Ipoh.",
+    "Kami pergi ke pasar."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Kami tengok filem Melayu."
+   ],
+   "why": "“Kami tengok filem Melayu.” means “We are watching a Malay movie.”",
+   "word": "w-tengok",
+   "replaces": "e01-l2-a3"
+  },
+  {
+   "id": "e01-l2-a4",
+   "lesson": "e01-l2",
+   "part": "ASSESSMENT",
+   "position": 4,
+   "type": "BUILD",
+   "ms": "Kami tengok filem Melayu.",
+   "en": "We are watching a Malay movie.",
+   "bn": "আমরা মালয় সিনেমা দেখছি।",
+   "options": [
+    "filem",
+    "Melayu",
+    "tengok",
+    "kami"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Kami tengok filem Melayu"
+   ],
+   "why": "“Kami tengok filem Melayu.” means “We are watching a Malay movie.”",
+   "word": "w-tengok"
+  },
+  {
+   "id": "e01-l2-a5",
+   "lesson": "e01-l2",
+   "part": "ASSESSMENT",
+   "position": 5,
+   "type": "TRANSLATE",
+   "ms": "Bayi itu tidur lena.",
+   "en": "The baby is sleeping soundly.",
+   "bn": "বাচ্চাটা গভীর ঘুমে।",
+   "options": [
+    "Bayi itu tidur lena.",
+    "Lampu isyarat itu rosak.",
+    "Rumah kecil itu murah.",
+    "Bas itu sampai awal."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Bayi itu tidur lena."
+   ],
+   "why": "“Bayi itu tidur lena.” means “The baby is sleeping soundly.”",
+   "word": "w-tidur"
+  },
+  {
+   "id": "e02-l1-x1",
+   "lesson": "e02-l1",
+   "part": "EXERCISE",
+   "position": 1,
+   "type": "MATCH",
+   "ms": "",
+   "en": "Match the pairs",
+   "bn": "জোড়া মেলান",
+   "options": [
+    "w-minit",
+    "w-setengah",
+    "w-suku",
+    "w-jam"
+   ],
+   "optionsAreWords": true,
+   "answers": [],
+   "why": "Each Malay word now sits next to its meaning."
+  },
+  {
+   "id": "e02-l1-x2",
+   "lesson": "e02-l1",
+   "part": "EXERCISE",
+   "position": 2,
+   "type": "LISTEN_WORD",
+   "ms": "minit",
+   "en": "minute",
+   "bn": "মিনিট",
+   "options": [
+    "w-setengah",
+    "w-minit",
+    "w-pukul",
+    "w-jam"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "minit"
+   ],
+   "why": "“minit” means “minute”. Example: Tunggu sepuluh minit lagi. (Wait ten more minutes.)",
+   "word": "w-minit"
+  },
+  {
+   "id": "e02-l1-x2t",
+   "lesson": "e02-l1",
+   "part": "EXERCISE",
+   "position": 2,
+   "type": "CHOOSE_MALAY",
+   "ms": "minit",
+   "en": "minute",
+   "bn": "মিনিট",
+   "options": [
+    "w-minit",
+    "w-setengah",
+    "w-pukul",
+    "w-sekarang"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "minit"
+   ],
+   "why": "“minit” means “minute”. Example: Tunggu sepuluh minit lagi. (Wait ten more minutes.)",
+   "word": "w-minit",
+   "replaces": "e02-l1-x2"
+  },
+  {
+   "id": "e02-l1-x3",
+   "lesson": "e02-l1",
+   "part": "EXERCISE",
+   "position": 3,
+   "type": "BUILD",
+   "ms": "Saya tunggu dua jam.",
+   "en": "I waited for two hours.",
+   "bn": "আমি দুই ঘণ্টা অপেক্ষা করেছি।",
+   "options": [
+    "jam",
+    "saya",
+    "tunggu",
+    "dua"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Saya tunggu dua jam"
+   ],
+   "why": "“Saya tunggu dua jam.” means “I waited for two hours.”",
+   "word": "w-jam"
+  },
+  {
+   "id": "e02-l1-x4",
+   "lesson": "e02-l1",
+   "part": "EXERCISE",
+   "position": 4,
+   "type": "FILL",
+   "ms": "Mesyuarat mula pukul tiga _____.",
+   "en": "The meeting starts at half past three.",
+   "bn": "মিটিং সাড়ে তিনটায় শুরু হবে।",
+   "options": [
+    "minit",
+    "jam",
+    "suku",
+    "setengah"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "setengah"
+   ],
+   "why": "“Pukul tiga setengah” is 3:30. “Pukul tiga suku” is 3:15."
+  },
+  {
+   "id": "e02-l1-a1",
+   "lesson": "e02-l1",
+   "part": "ASSESSMENT",
+   "position": 1,
+   "type": "CHOOSE_MEANING",
+   "ms": "setengah",
+   "en": "half",
+   "bn": "অর্ধেক, সাড়ে",
+   "options": [
+    "w-setengah",
+    "w-pukul",
+    "w-suku",
+    "w-minit"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "setengah"
+   ],
+   "why": "“setengah” means “half”. Example: Mesyuarat mula pukul tiga setengah. (The meeting starts at half past three.)",
+   "word": "w-setengah"
+  },
+  {
+   "id": "e02-l1-a2",
+   "lesson": "e02-l1",
+   "part": "ASSESSMENT",
+   "position": 2,
+   "type": "FILL",
+   "ms": "Bas datang pukul lapan _____.",
+   "en": "The bus comes at a quarter past eight.",
+   "bn": "বাস সোয়া আটটায় আসে।",
+   "options": [
+    "suku",
+    "sekarang",
+    "jam",
+    "pukul"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "suku"
+   ],
+   "why": "“suku” means “quarter”. The full sentence is: Bas datang pukul lapan suku.",
+   "word": "w-suku"
+  },
+  {
+   "id": "e02-l1-a3",
+   "lesson": "e02-l1",
+   "part": "ASSESSMENT",
+   "position": 3,
+   "type": "LISTEN_SENTENCE",
+   "ms": "Saya tunggu dua jam.",
+   "en": "I waited for two hours.",
+   "bn": "আমি দুই ঘণ্টা অপেক্ষা করেছি।",
+   "options": [
+    "Saya sampai minggu lepas.",
+    "Kucing saya suka tidur.",
+    "Saya tunggu dua jam.",
+    "Tolong beri saya resit."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Saya tunggu dua jam."
+   ],
+   "why": "“Saya tunggu dua jam.” means “I waited for two hours.”",
+   "word": "w-jam"
+  },
+  {
+   "id": "e02-l1-a3t",
+   "lesson": "e02-l1",
+   "part": "ASSESSMENT",
+   "position": 3,
+   "type": "TRANSLATE",
+   "ms": "Saya tunggu dua jam.",
+   "en": "I waited for two hours.",
+   "bn": "আমি দুই ঘণ্টা অপেক্ষা করেছি।",
+   "options": [
+    "Saya alah kepada kacang.",
+    "Tolong beri saya resit.",
+    "Saya tunggu dua jam.",
+    "Saya pergi dengan Ali."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Saya tunggu dua jam."
+   ],
+   "why": "“Saya tunggu dua jam.” means “I waited for two hours.”",
+   "word": "w-jam",
+   "replaces": "e02-l1-a3"
+  },
+  {
+   "id": "e02-l1-a4",
+   "lesson": "e02-l1",
+   "part": "ASSESSMENT",
+   "position": 4,
+   "type": "CHOOSE_MALAY",
+   "ms": "pukul",
+   "en": "o'clock",
+   "bn": "টা (ঘড়ির সময়)",
+   "options": [
+    "w-jam",
+    "w-pukul",
+    "w-sekarang",
+    "w-suku"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "pukul"
+   ],
+   "why": "“pukul” means “o'clock”. Example: Sekarang pukul dua. (It is two o'clock now.)",
+   "word": "w-pukul"
+  },
+  {
+   "id": "e02-l1-a5",
+   "lesson": "e02-l1",
+   "part": "ASSESSMENT",
+   "position": 5,
+   "type": "TRANSLATE",
+   "ms": "Saya sibuk sekarang.",
+   "en": "I am busy now.",
+   "bn": "আমি এখন ব্যস্ত।",
+   "options": [
+    "Sekarang pukul dua.",
+    "Saya tidak faham.",
+    "Saya baca buku.",
+    "Saya sibuk sekarang."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Saya sibuk sekarang."
+   ],
+   "why": "“Saya sibuk sekarang.” means “I am busy now.”",
+   "word": "w-sekarang"
+  },
+  {
+   "id": "e02-l2-x1",
+   "lesson": "e02-l2",
+   "part": "EXERCISE",
+   "position": 1,
+   "type": "MATCH",
+   "ms": "",
+   "en": "Match the pairs",
+   "bn": "জোড়া মেলান",
+   "options": [
+    "w-minggu",
+    "w-cuti",
+    "w-esok",
+    "w-semalam"
+   ],
+   "optionsAreWords": true,
+   "answers": [],
+   "why": "Each Malay word now sits next to its meaning."
+  },
+  {
+   "id": "e02-l2-x2",
+   "lesson": "e02-l2",
+   "part": "EXERCISE",
+   "position": 2,
+   "type": "LISTEN_WORD",
+   "ms": "minggu",
+   "en": "week",
+   "bn": "সপ্তাহ",
+   "options": [
+    "w-hari-jadi",
+    "w-cuti",
+    "w-minggu",
+    "w-esok"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "minggu"
+   ],
+   "why": "“minggu” means “week”. Example: Saya sampai minggu lepas. (I arrived last week.)",
+   "word": "w-minggu"
+  },
+  {
+   "id": "e02-l2-x2t",
+   "lesson": "e02-l2",
+   "part": "EXERCISE",
+   "position": 2,
+   "type": "CHOOSE_MALAY",
+   "ms": "minggu",
+   "en": "week",
+   "bn": "সপ্তাহ",
+   "options": [
+    "w-semalam",
+    "w-hari-jadi",
+    "w-tarikh",
+    "w-minggu"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "minggu"
+   ],
+   "why": "“minggu” means “week”. Example: Saya sampai minggu lepas. (I arrived last week.)",
+   "word": "w-minggu",
+   "replaces": "e02-l2-x2"
+  },
+  {
+   "id": "e02-l2-x3",
+   "lesson": "e02-l2",
+   "part": "EXERCISE",
+   "position": 3,
+   "type": "TRANSLATE",
+   "ms": "Sekolah cuti dua minggu.",
+   "en": "School is on holiday for two weeks.",
+   "bn": "স্কুল দুই সপ্তাহ ছুটি।",
+   "options": [
+    "Jumpa di depan sekolah.",
+    "Nasi ayam dua, bungkus.",
+    "Saya tunggu dua jam.",
+    "Sekolah cuti dua minggu."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Sekolah cuti dua minggu."
+   ],
+   "why": "“Sekolah cuti dua minggu.” means “School is on holiday for two weeks.”",
+   "word": "w-cuti"
+  },
+  {
+   "id": "e02-l2-x4",
+   "lesson": "e02-l2",
+   "part": "EXERCISE",
+   "position": 4,
+   "type": "FILL",
+   "ms": "_____ hujan lebat.",
+   "en": "It rained heavily yesterday.",
+   "bn": "গতকাল ভারী বৃষ্টি হয়েছিল।",
+   "options": [
+    "Sekarang",
+    "Minggu",
+    "Semalam",
+    "Esok"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Semalam"
+   ],
+   "why": "“Semalam” means “yesterday” in Malaysia. “Esok” is “tomorrow”."
+  },
+  {
+   "id": "e02-l2-a1",
+   "lesson": "e02-l2",
+   "part": "ASSESSMENT",
+   "position": 1,
+   "type": "CHOOSE_MEANING",
+   "ms": "esok",
+   "en": "tomorrow",
+   "bn": "আগামীকাল",
+   "options": [
+    "w-esok",
+    "w-semalam",
+    "w-tarikh",
+    "w-cuti"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "esok"
+   ],
+   "why": "“esok” means “tomorrow”. Example: Esok saya cuti. (Tomorrow I am on leave.)",
+   "word": "w-esok"
+  },
+  {
+   "id": "e02-l2-a2",
+   "lesson": "e02-l2",
+   "part": "ASSESSMENT",
+   "position": 2,
+   "type": "FILL",
+   "ms": "_____ hujan lebat.",
+   "en": "It rained heavily yesterday.",
+   "bn": "গতকাল ভারী বৃষ্টি হয়েছিল।",
+   "options": [
+    "Minggu",
+    "Cuti",
+    "Semalam",
+    "Esok"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Semalam"
+   ],
+   "why": "“semalam” means “yesterday”. The full sentence is: Semalam hujan lebat.",
+   "word": "w-semalam"
+  },
+  {
+   "id": "e02-l2-a3",
+   "lesson": "e02-l2",
+   "part": "ASSESSMENT",
+   "position": 3,
+   "type": "LISTEN_SENTENCE",
+   "ms": "Apa tarikh hari ini?",
+   "en": "What is the date today?",
+   "bn": "আজ কত তারিখ?",
+   "options": [
+    "Saya bangun awal hari ini.",
+    "Saya malas memasak hari ini.",
+    "Ini apa?",
+    "Apa tarikh hari ini?"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Apa tarikh hari ini?"
+   ],
+   "why": "“Apa tarikh hari ini?” means “What is the date today?”",
+   "word": "w-tarikh"
+  },
+  {
+   "id": "e02-l2-a3t",
+   "lesson": "e02-l2",
+   "part": "ASSESSMENT",
+   "position": 3,
+   "type": "TRANSLATE",
+   "ms": "Apa tarikh hari ini?",
+   "en": "What is the date today?",
+   "bn": "আজ কত তারিখ?",
+   "options": [
+    "Apa tarikh hari ini?",
+    "Ini apa?",
+    "Saya malas memasak hari ini.",
+    "Saya bangun awal hari ini."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Apa tarikh hari ini?"
+   ],
+   "why": "“Apa tarikh hari ini?” means “What is the date today?”",
+   "word": "w-tarikh",
+   "replaces": "e02-l2-a3"
+  },
+  {
+   "id": "e02-l2-a4",
+   "lesson": "e02-l2",
+   "part": "ASSESSMENT",
+   "position": 4,
+   "type": "CHOOSE_MALAY",
+   "ms": "hari jadi",
+   "en": "birthday",
+   "bn": "জন্মদিন",
+   "options": [
+    "w-minggu",
+    "w-semalam",
+    "w-hari-jadi",
+    "w-tarikh"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "hari jadi"
+   ],
+   "why": "“hari jadi” means “birthday”. Example: Selamat hari jadi, Mei! (Happy birthday, Mei!)",
+   "word": "w-hari-jadi"
+  },
+  {
+   "id": "e02-l2-a5",
+   "lesson": "e02-l2",
+   "part": "ASSESSMENT",
+   "position": 5,
+   "type": "TRANSLATE",
+   "ms": "Saya sampai minggu lepas.",
+   "en": "I arrived last week.",
+   "bn": "আমি গত সপ্তাহে পৌঁছেছি।",
+   "options": [
+    "Saya tinggal di sini.",
+    "Saya ada telefon baharu.",
+    "Saya sampai minggu lepas.",
+    "Saya tidak makan daging."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Saya sampai minggu lepas."
+   ],
+   "why": "“Saya sampai minggu lepas.” means “I arrived last week.”",
+   "word": "w-minggu"
+  },
+  {
+   "id": "e03-l1-x1",
+   "lesson": "e03-l1",
+   "part": "EXERCISE",
+   "position": 1,
+   "type": "MATCH",
+   "ms": "",
+   "en": "Match the pairs",
+   "bn": "জোড়া মেলান",
+   "options": [
+    "w-harga",
+    "w-kedai",
+    "w-beli",
+    "w-murah"
+   ],
+   "optionsAreWords": true,
+   "answers": [],
+   "why": "Each Malay word now sits next to its meaning."
+  },
+  {
+   "id": "e03-l1-x2",
+   "lesson": "e03-l1",
+   "part": "EXERCISE",
+   "position": 2,
+   "type": "LISTEN_WORD",
+   "ms": "harga",
+   "en": "price",
+   "bn": "দাম",
+   "options": [
+    "w-kedai",
+    "w-mahal",
+    "w-bayar",
+    "w-harga"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "harga"
+   ],
+   "why": "“harga” means “price”. Example: Berapa harga beg ini? (How much is this bag?)",
+   "word": "w-harga"
+  },
+  {
+   "id": "e03-l1-x2t",
+   "lesson": "e03-l1",
+   "part": "EXERCISE",
+   "position": 2,
+   "type": "CHOOSE_MALAY",
+   "ms": "harga",
+   "en": "price",
+   "bn": "দাম",
+   "options": [
+    "w-murah",
+    "w-kedai",
+    "w-beli",
+    "w-harga"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "harga"
+   ],
+   "why": "“harga” means “price”. Example: Berapa harga beg ini? (How much is this bag?)",
+   "word": "w-harga",
+   "replaces": "e03-l1-x2"
+  },
+  {
+   "id": "e03-l1-x3",
+   "lesson": "e03-l1",
+   "part": "EXERCISE",
+   "position": 3,
+   "type": "BUILD",
+   "ms": "Kedai itu jual kasut.",
+   "en": "That shop sells shoes.",
+   "bn": "ওই দোকানে জুতা বিক্রি হয়।",
+   "options": [
+    "kasut",
+    "jual",
+    "kedai",
+    "itu"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Kedai itu jual kasut"
+   ],
+   "why": "“Kedai itu jual kasut.” means “That shop sells shoes.”"
+  },
+  {
+   "id": "e03-l1-x4",
+   "lesson": "e03-l1",
+   "part": "EXERCISE",
+   "position": 4,
+   "type": "FILL",
+   "ms": "Boleh _____ dengan kad?",
+   "en": "Can I pay by card?",
+   "bn": "কার্ডে দাম দেওয়া যাবে?",
+   "options": [
+    "harga",
+    "murah",
+    "beli",
+    "bayar"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "bayar"
+   ],
+   "why": "“Bayar” means “to pay”. “Kad” is a card, and “tunai” is cash."
+  },
+  {
+   "id": "e03-l1-a1",
+   "lesson": "e03-l1",
+   "part": "ASSESSMENT",
+   "position": 1,
+   "type": "CHOOSE_MEANING",
+   "ms": "kedai",
+   "en": "shop",
+   "bn": "দোকান",
+   "options": [
+    "w-mahal",
+    "w-murah",
+    "w-kedai",
+    "w-bayar"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "kedai"
+   ],
+   "why": "“kedai” means “shop”. Example: Kedai itu jual kasut. (That shop sells shoes.)",
+   "word": "w-kedai"
+  },
+  {
+   "id": "e03-l1-a2",
+   "lesson": "e03-l1",
+   "part": "ASSESSMENT",
+   "position": 2,
+   "type": "FILL",
+   "ms": "Saya _____ roti dan susu.",
+   "en": "I bought bread and milk.",
+   "bn": "আমি রুটি আর দুধ কিনেছি।",
+   "options": [
+    "bayar",
+    "mahal",
+    "beli",
+    "kedai"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "beli"
+   ],
+   "why": "“beli” means “to buy”. The full sentence is: Saya beli roti dan susu.",
+   "word": "w-beli"
+  },
+  {
+   "id": "e03-l1-a3",
+   "lesson": "e03-l1",
+   "part": "ASSESSMENT",
+   "position": 3,
+   "type": "LISTEN_SENTENCE",
+   "ms": "Buah di sini murah.",
+   "en": "Fruit is cheap here.",
+   "bn": "এখানে ফল সস্তা।",
+   "options": [
+    "Saya kerja di bandar.",
+    "Buah di sini murah.",
+    "Saya tinggal di sini.",
+    "Kita makan di sini."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Buah di sini murah."
+   ],
+   "why": "“Buah di sini murah.” means “Fruit is cheap here.”",
+   "word": "w-murah"
+  },
+  {
+   "id": "e03-l1-a3t",
+   "lesson": "e03-l1",
+   "part": "ASSESSMENT",
+   "position": 3,
+   "type": "TRANSLATE",
+   "ms": "Buah di sini murah.",
+   "en": "Fruit is cheap here.",
+   "bn": "এখানে ফল সস্তা।",
+   "options": [
+    "Buah di sini murah.",
+    "Saya tinggal di sini.",
+    "Kita makan di sini.",
+    "Berhenti di simpang itu."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Buah di sini murah."
+   ],
+   "why": "“Buah di sini murah.” means “Fruit is cheap here.”",
+   "word": "w-murah",
+   "replaces": "e03-l1-a3"
+  },
+  {
+   "id": "e03-l1-a4",
+   "lesson": "e03-l1",
+   "part": "ASSESSMENT",
+   "position": 4,
+   "type": "BUILD",
+   "ms": "Buah di sini murah.",
+   "en": "Fruit is cheap here.",
+   "bn": "এখানে ফল সস্তা।",
+   "options": [
+    "murah",
+    "sini",
+    "buah",
+    "di"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Buah di sini murah",
+    "Di sini buah murah"
+   ],
+   "why": "“Buah di sini murah.” means “Fruit is cheap here.”"
+  },
+  {
+   "id": "e03-l1-a5",
+   "lesson": "e03-l1",
+   "part": "ASSESSMENT",
+   "position": 5,
+   "type": "TRANSLATE",
+   "ms": "Jam tangan itu mahal.",
+   "en": "That watch is expensive.",
+   "bn": "ওই হাতঘড়িটা দামি।",
+   "options": [
+    "Kereta api itu lewat.",
+    "Bas itu sampai awal.",
+    "Jam tangan itu mahal.",
+    "Mata bayi itu besar."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Jam tangan itu mahal."
+   ],
+   "why": "“Jam tangan itu mahal.” means “That watch is expensive.”",
+   "word": "w-mahal"
+  },
+  {
+   "id": "e03-l2-x1",
+   "lesson": "e03-l2",
+   "part": "EXERCISE",
+   "position": 1,
+   "type": "MATCH",
+   "ms": "",
+   "en": "Match the pairs",
+   "bn": "জোড়া মেলান",
+   "options": [
+    "w-cuba",
+    "w-resit",
+    "w-tukar",
+    "w-saiz"
+   ],
+   "optionsAreWords": true,
+   "answers": [],
+   "why": "Each Malay word now sits next to its meaning."
+  },
+  {
+   "id": "e03-l2-x2",
+   "lesson": "e03-l2",
+   "part": "EXERCISE",
+   "position": 2,
+   "type": "LISTEN_WORD",
+   "ms": "cuba",
+   "en": "to try",
+   "bn": "চেষ্টা করা",
+   "options": [
+    "w-cuba",
+    "w-saiz",
+    "w-tukar",
+    "w-baju"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "cuba"
+   ],
+   "why": "“cuba” means “to try”. Example: Boleh saya cuba kasut ini? (May I try these shoes?)",
+   "word": "w-cuba"
+  },
+  {
+   "id": "e03-l2-x2t",
+   "lesson": "e03-l2",
+   "part": "EXERCISE",
+   "position": 2,
+   "type": "CHOOSE_MALAY",
+   "ms": "cuba",
+   "en": "to try",
+   "bn": "চেষ্টা করা",
+   "options": [
+    "w-baju",
+    "w-saiz",
+    "w-tukar",
+    "w-cuba"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "cuba"
+   ],
+   "why": "“cuba” means “to try”. Example: Boleh saya cuba kasut ini? (May I try these shoes?)",
+   "word": "w-cuba",
+   "replaces": "e03-l2-x2"
+  },
+  {
+   "id": "e03-l2-x3",
+   "lesson": "e03-l2",
+   "part": "EXERCISE",
+   "position": 3,
+   "type": "BUILD",
+   "ms": "Saya mahu tukar baju ini.",
+   "en": "I want to exchange this shirt.",
+   "bn": "আমি এই জামাটা বদলাতে চাই।",
+   "options": [
+    "saya",
+    "mahu",
+    "tukar",
+    "ini",
+    "baju"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Saya mahu tukar baju ini"
+   ],
+   "why": "“Saya mahu tukar baju ini.” means “I want to exchange this shirt.”",
+   "word": "w-tukar"
+  },
+  {
+   "id": "e03-l2-x4",
+   "lesson": "e03-l2",
+   "part": "EXERCISE",
+   "position": 4,
+   "type": "FILL",
+   "ms": "Saya mahu _____ baju ini.",
+   "en": "I want to exchange this shirt.",
+   "bn": "আমি এই জামাটা বদলাতে চাই।",
+   "options": [
+    "jual",
+    "tukar",
+    "bayar",
+    "buka"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "tukar"
+   ],
+   "why": "“Tukar” means to change one thing for another. You also use it for money: “tukar duit”."
+  },
+  {
+   "id": "e03-l2-a1",
+   "lesson": "e03-l2",
+   "part": "ASSESSMENT",
+   "position": 1,
+   "type": "CHOOSE_MEANING",
+   "ms": "resit",
+   "en": "receipt",
+   "bn": "রসিদ",
+   "options": [
+    "w-saiz",
+    "w-tukar",
+    "w-resit",
+    "w-baju"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "resit"
+   ],
+   "why": "“resit” means “receipt”. Example: Tolong beri saya resit. (Please give me the receipt.)",
+   "word": "w-resit"
+  },
+  {
+   "id": "e03-l2-a2",
+   "lesson": "e03-l2",
+   "part": "ASSESSMENT",
+   "position": 2,
+   "type": "FILL",
+   "ms": "Saya mahu _____ baju ini.",
+   "en": "I want to exchange this shirt.",
+   "bn": "আমি এই জামাটা বদলাতে চাই।",
+   "options": [
+    "cuba",
+    "saiz",
+    "tukar",
+    "baju"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "tukar"
+   ],
+   "why": "“tukar” means “to exchange, to change”. The full sentence is: Saya mahu tukar baju ini.",
+   "word": "w-tukar"
+  },
+  {
+   "id": "e03-l2-a3",
+   "lesson": "e03-l2",
+   "part": "ASSESSMENT",
+   "position": 3,
+   "type": "LISTEN_SENTENCE",
+   "ms": "Ada saiz kecil?",
+   "en": "Do you have a small size?",
+   "bn": "ছোট সাইজ আছে?",
+   "options": [
+    "Rumah kecil itu murah.",
+    "Mi ini ada udang.",
+    "Saya ada telefon baharu.",
+    "Ada saiz kecil?"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Ada saiz kecil?"
+   ],
+   "why": "“Ada saiz kecil?” means “Do you have a small size?”",
+   "word": "w-saiz"
+  },
+  {
+   "id": "e03-l2-a3t",
+   "lesson": "e03-l2",
+   "part": "ASSESSMENT",
+   "position": 3,
+   "type": "TRANSLATE",
+   "ms": "Ada saiz kecil?",
+   "en": "Do you have a small size?",
+   "bn": "ছোট সাইজ আছে?",
+   "options": [
+    "Rumah kecil itu murah.",
+    "Mi ini ada udang.",
+    "Ada saiz kecil?",
+    "Kuih itu ada kacang."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Ada saiz kecil?"
+   ],
+   "why": "“Ada saiz kecil?” means “Do you have a small size?”",
+   "word": "w-saiz",
+   "replaces": "e03-l2-a3"
+  },
+  {
+   "id": "e03-l2-a4",
+   "lesson": "e03-l2",
+   "part": "ASSESSMENT",
+   "position": 4,
+   "type": "BUILD",
+   "ms": "Ada saiz kecil?",
+   "en": "Do you have a small size?",
+   "bn": "ছোট সাইজ আছে?",
+   "options": [
+    "saiz",
+    "kecil",
+    "ada"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Ada saiz kecil"
+   ],
+   "why": "“Ada saiz kecil?” means “Do you have a small size?”",
+   "word": "w-saiz"
+  },
+  {
+   "id": "e03-l2-a5",
+   "lesson": "e03-l2",
+   "part": "ASSESSMENT",
+   "position": 5,
+   "type": "TRANSLATE",
+   "ms": "Baju ini terlalu besar.",
+   "en": "This shirt is too big.",
+   "bn": "এই জামাটা বেশি বড়।",
+   "options": [
+    "Saya mahu tukar baju ini.",
+    "Ayah pakai baju biru.",
+    "Baju ini terlalu besar.",
+    "Berapa harga beg ini?"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Baju ini terlalu besar."
+   ],
+   "why": "“Baju ini terlalu besar.” means “This shirt is too big.”",
+   "word": "w-baju"
+  },
+  {
+   "id": "e04-l1-x1",
+   "lesson": "e04-l1",
+   "part": "EXERCISE",
+   "position": 1,
+   "type": "MATCH",
+   "ms": "",
+   "en": "Match the pairs",
+   "bn": "জোড়া মেলান",
+   "options": [
+    "w-bil",
+    "w-kenyang",
+    "w-sudu",
+    "w-bungkus"
+   ],
+   "optionsAreWords": true,
+   "answers": [],
+   "why": "Each Malay word now sits next to its meaning."
+  },
+  {
+   "id": "e04-l1-x2",
+   "lesson": "e04-l1",
+   "part": "EXERCISE",
+   "position": 2,
+   "type": "LISTEN_WORD",
+   "ms": "bil",
+   "en": "bill",
+   "bn": "বিল",
+   "options": [
+    "w-bil",
+    "w-sudu",
+    "w-menu",
+    "w-kenyang"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "bil"
+   ],
+   "why": "“bil” means “bill”. Example: Tolong bawa bil. (Please bring the bill.)",
+   "word": "w-bil"
+  },
+  {
+   "id": "e04-l1-x2t",
+   "lesson": "e04-l1",
+   "part": "EXERCISE",
+   "position": 2,
+   "type": "CHOOSE_MALAY",
+   "ms": "bil",
+   "en": "bill",
+   "bn": "বিল",
+   "options": [
+    "w-bungkus",
+    "w-menu",
+    "w-kenyang",
+    "w-bil"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "bil"
+   ],
+   "why": "“bil” means “bill”. Example: Tolong bawa bil. (Please bring the bill.)",
+   "word": "w-bil",
+   "replaces": "e04-l1-x2"
+  },
+  {
+   "id": "e04-l1-x3",
+   "lesson": "e04-l1",
+   "part": "EXERCISE",
+   "position": 3,
+   "type": "BUILD",
+   "ms": "Saya mahu pesan makanan.",
+   "en": "I want to order food.",
+   "bn": "আমি খাবার অর্ডার করতে চাই।",
+   "options": [
+    "saya",
+    "makanan",
+    "mahu",
+    "pesan"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Saya mahu pesan makanan"
+   ],
+   "why": "“Saya mahu pesan makanan.” means “I want to order food.”"
+  },
+  {
+   "id": "e04-l1-x4",
+   "lesson": "e04-l1",
+   "part": "EXERCISE",
+   "position": 4,
+   "type": "FILL",
+   "ms": "Saya sudah _____.",
+   "en": "I am already full.",
+   "bn": "আমার পেট ভরে গেছে।",
+   "options": [
+    "bungkus",
+    "kenyang",
+    "lapar",
+    "pesan"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "kenyang"
+   ],
+   "why": "“Kenyang” is the opposite of “lapar” (hungry)."
+  },
+  {
+   "id": "e04-l1-a1",
+   "lesson": "e04-l1",
+   "part": "ASSESSMENT",
+   "position": 1,
+   "type": "CHOOSE_MEANING",
+   "ms": "kenyang",
+   "en": "full (after eating)",
+   "bn": "পেট ভরা",
+   "options": [
+    "w-bungkus",
+    "w-bil",
+    "w-pesan",
+    "w-kenyang"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "kenyang"
+   ],
+   "why": "“kenyang” means “full (after eating)”. Example: Saya sudah kenyang. (I am already full.)",
+   "word": "w-kenyang"
+  },
+  {
+   "id": "e04-l1-a2",
+   "lesson": "e04-l1",
+   "part": "ASSESSMENT",
+   "position": 2,
+   "type": "FILL",
+   "ms": "Boleh minta _____?",
+   "en": "May I have a spoon?",
+   "bn": "একটা চামচ পেতে পারি?",
+   "options": [
+    "kenyang",
+    "sudu",
+    "bil",
+    "menu"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "sudu"
+   ],
+   "why": "“sudu” means “spoon”. The full sentence is: Boleh minta sudu?",
+   "word": "w-sudu"
+  },
+  {
+   "id": "e04-l1-a3",
+   "lesson": "e04-l1",
+   "part": "ASSESSMENT",
+   "position": 3,
+   "type": "LISTEN_SENTENCE",
+   "ms": "Nasi ayam dua, bungkus.",
+   "en": "Two chicken rice, to take away.",
+   "bn": "দুটো চিকেন রাইস, পার্সেল।",
+   "options": [
+    "Saya tunggu dua jam.",
+    "Nasi ayam dua, bungkus.",
+    "Sekolah cuti dua minggu.",
+    "Ibu masak kari ayam."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Nasi ayam dua, bungkus."
+   ],
+   "why": "“Nasi ayam dua, bungkus.” means “Two chicken rice, to take away.”",
+   "word": "w-bungkus"
+  },
+  {
+   "id": "e04-l1-a3t",
+   "lesson": "e04-l1",
+   "part": "ASSESSMENT",
+   "position": 3,
+   "type": "TRANSLATE",
+   "ms": "Nasi ayam dua, bungkus.",
+   "en": "Two chicken rice, to take away.",
+   "bn": "দুটো চিকেন রাইস, পার্সেল।",
+   "options": [
+    "Nasi ayam dua, bungkus.",
+    "Sekolah cuti dua minggu.",
+    "Ibu masak kari ayam.",
+    "Saya tunggu dua jam."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Nasi ayam dua, bungkus."
+   ],
+   "why": "“Nasi ayam dua, bungkus.” means “Two chicken rice, to take away.”",
+   "word": "w-bungkus",
+   "replaces": "e04-l1-a3"
+  },
+  {
+   "id": "e04-l1-a4",
+   "lesson": "e04-l1",
+   "part": "ASSESSMENT",
+   "position": 4,
+   "type": "CHOOSE_MALAY",
+   "ms": "menu",
+   "en": "menu",
+   "bn": "মেনু",
+   "options": [
+    "w-menu",
+    "w-kenyang",
+    "w-pesan",
+    "w-bil"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "menu"
+   ],
+   "why": "“menu” means “menu”. Example: Boleh tengok menu? (May I see the menu?)",
+   "word": "w-menu"
+  },
+  {
+   "id": "e04-l1-a5",
+   "lesson": "e04-l1",
+   "part": "ASSESSMENT",
+   "position": 5,
+   "type": "TRANSLATE",
+   "ms": "Saya mahu pesan makanan.",
+   "en": "I want to order food.",
+   "bn": "আমি খাবার অর্ডার করতে চাই।",
+   "options": [
+    "Saya mahu pesan makanan.",
+    "Saya tidak makan daging.",
+    "Saya turun di Ipoh.",
+    "Saya mahu tukar baju ini."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Saya mahu pesan makanan."
+   ],
+   "why": "“Saya mahu pesan makanan.” means “I want to order food.”",
+   "word": "w-pesan"
+  },
+  {
+   "id": "e04-l2-x1",
+   "lesson": "e04-l2",
+   "part": "EXERCISE",
+   "position": 1,
+   "type": "MATCH",
+   "ms": "",
+   "en": "Match the pairs",
+   "bn": "জোড়া মেলান",
+   "options": [
+    "w-alah",
+    "w-daging",
+    "w-kosong",
+    "w-udang"
+   ],
+   "optionsAreWords": true,
+   "answers": [],
+   "why": "Each Malay word now sits next to its meaning."
+  },
+  {
+   "id": "e04-l2-x2",
+   "lesson": "e04-l2",
+   "part": "EXERCISE",
+   "position": 2,
+   "type": "LISTEN_WORD",
+   "ms": "alah",
+   "en": "allergic",
+   "bn": "অ্যালার্জি থাকা",
+   "options": [
+    "w-daging",
+    "w-kosong",
+    "w-alah",
+    "w-halal"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "alah"
+   ],
+   "why": "“alah” means “allergic”. Example: Saya alah kepada kacang. (I am allergic to peanuts.)",
+   "word": "w-alah"
+  },
+  {
+   "id": "e04-l2-x2t",
+   "lesson": "e04-l2",
+   "part": "EXERCISE",
+   "position": 2,
+   "type": "CHOOSE_MALAY",
+   "ms": "alah",
+   "en": "allergic",
+   "bn": "অ্যালার্জি থাকা",
+   "options": [
+    "w-daging",
+    "w-kacang",
+    "w-udang",
+    "w-alah"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "alah"
+   ],
+   "why": "“alah” means “allergic”. Example: Saya alah kepada kacang. (I am allergic to peanuts.)",
+   "word": "w-alah",
+   "replaces": "e04-l2-x2"
+  },
+  {
+   "id": "e04-l2-x3",
+   "lesson": "e04-l2",
+   "part": "EXERCISE",
+   "position": 3,
+   "type": "BUILD",
+   "ms": "Saya alah kepada kacang.",
+   "en": "I am allergic to peanuts.",
+   "bn": "আমার বাদামে অ্যালার্জি আছে।",
+   "options": [
+    "saya",
+    "alah",
+    "kacang",
+    "kepada"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Saya alah kepada kacang"
+   ],
+   "why": "“Saya alah kepada kacang.” means “I am allergic to peanuts.”",
+   "word": "w-alah"
+  },
+  {
+   "id": "e04-l2-x4",
+   "lesson": "e04-l2",
+   "part": "EXERCISE",
+   "position": 4,
+   "type": "FILL",
+   "ms": "Saya _____ kepada kacang.",
+   "en": "I am allergic to peanuts.",
+   "bn": "আমার বাদামে অ্যালার্জি আছে।",
+   "options": [
+    "suka",
+    "alah",
+    "mahu",
+    "lapar"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "alah"
+   ],
+   "why": "“Alah” means “allergic”. Doctors also write “alahan” (an allergy). Always tell the staff if you have one."
+  },
+  {
+   "id": "e04-l2-a1",
+   "lesson": "e04-l2",
+   "part": "ASSESSMENT",
+   "position": 1,
+   "type": "CHOOSE_MEANING",
+   "ms": "daging",
+   "en": "meat, beef",
+   "bn": "মাংস",
+   "options": [
+    "w-daging",
+    "w-alah",
+    "w-halal",
+    "w-udang"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "daging"
+   ],
+   "why": "“daging” means “meat, beef”. Example: Saya tidak makan daging. (I do not eat meat.)",
+   "word": "w-daging"
+  },
+  {
+   "id": "e04-l2-a2",
+   "lesson": "e04-l2",
+   "part": "ASSESSMENT",
+   "position": 2,
+   "type": "FILL",
+   "ms": "Roti canai _____ satu.",
+   "en": "One plain roti canai.",
+   "bn": "একটা সাদা রুটি চানাই।",
+   "options": [
+    "udang",
+    "halal",
+    "kosong",
+    "alah"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "kosong"
+   ],
+   "why": "“kosong” means “empty, plain”. The full sentence is: Roti canai kosong satu.",
+   "word": "w-kosong"
+  },
+  {
+   "id": "e04-l2-a3",
+   "lesson": "e04-l2",
+   "part": "ASSESSMENT",
+   "position": 3,
+   "type": "LISTEN_SENTENCE",
+   "ms": "Mi ini ada udang.",
+   "en": "There are prawns in these noodles.",
+   "bn": "এই নুডলসে চিংড়ি আছে।",
+   "options": [
+    "Mi ini ada udang.",
+    "Kuih itu ada kacang.",
+    "Baju ini terlalu besar.",
+    "Apa tarikh hari ini?"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Mi ini ada udang."
+   ],
+   "why": "“Mi ini ada udang.” means “There are prawns in these noodles.”",
+   "word": "w-udang"
+  },
+  {
+   "id": "e04-l2-a3t",
+   "lesson": "e04-l2",
+   "part": "ASSESSMENT",
+   "position": 3,
+   "type": "TRANSLATE",
+   "ms": "Mi ini ada udang.",
+   "en": "There are prawns in these noodles.",
+   "bn": "এই নুডলসে চিংড়ি আছে।",
+   "options": [
+    "Saya ada telefon baharu.",
+    "Apa tarikh hari ini?",
+    "Kuih itu ada kacang.",
+    "Mi ini ada udang."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Mi ini ada udang."
+   ],
+   "why": "“Mi ini ada udang.” means “There are prawns in these noodles.”",
+   "word": "w-udang",
+   "replaces": "e04-l2-a3"
+  },
+  {
+   "id": "e04-l2-a4",
+   "lesson": "e04-l2",
+   "part": "ASSESSMENT",
+   "position": 4,
+   "type": "BUILD",
+   "ms": "Saya tidak makan daging.",
+   "en": "I do not eat meat.",
+   "bn": "আমি মাংস খাই না।",
+   "options": [
+    "makan",
+    "tidak",
+    "daging",
+    "saya"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Saya tidak makan daging"
+   ],
+   "why": "“Saya tidak makan daging.” means “I do not eat meat.”",
+   "word": "w-daging"
+  },
+  {
+   "id": "e04-l2-a5",
+   "lesson": "e04-l2",
+   "part": "ASSESSMENT",
+   "position": 5,
+   "type": "TRANSLATE",
+   "ms": "Restoran itu halal.",
+   "en": "That restaurant is halal.",
+   "bn": "ওই রেস্টুরেন্টটা হালাল।",
+   "options": [
+    "Restoran itu halal.",
+    "Stesen itu dekat.",
+    "Teksi itu kosong.",
+    "Hospital itu besar."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Restoran itu halal."
+   ],
+   "why": "“Restoran itu halal.” means “That restaurant is halal.”",
+   "word": "w-halal"
+  },
+  {
+   "id": "e05-l1-x1",
+   "lesson": "e05-l1",
+   "part": "EXERCISE",
+   "position": 1,
+   "type": "MATCH",
+   "ms": "",
+   "en": "Match the pairs",
+   "bn": "জোড়া মেলান",
+   "options": [
+    "w-lampu-isyarat",
+    "w-kanan",
+    "w-simpang",
+    "w-kiri"
+   ],
+   "optionsAreWords": true,
+   "answers": [],
+   "why": "Each Malay word now sits next to its meaning."
+  },
+  {
+   "id": "e05-l1-x2",
+   "lesson": "e05-l1",
+   "part": "EXERCISE",
+   "position": 2,
+   "type": "LISTEN_WORD",
+   "ms": "lampu isyarat",
+   "en": "traffic light",
+   "bn": "ট্রাফিক লাইট",
+   "options": [
+    "w-kiri",
+    "w-lampu-isyarat",
+    "w-terus",
+    "w-jalan"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "lampu isyarat"
+   ],
+   "why": "“lampu isyarat” means “traffic light”. Example: Lampu isyarat itu rosak. (That traffic light is broken.)",
+   "word": "w-lampu-isyarat"
+  },
+  {
+   "id": "e05-l1-x2t",
+   "lesson": "e05-l1",
+   "part": "EXERCISE",
+   "position": 2,
+   "type": "CHOOSE_MALAY",
+   "ms": "lampu isyarat",
+   "en": "traffic light",
+   "bn": "ট্রাফিক লাইট",
+   "options": [
+    "w-jalan",
+    "w-kiri",
+    "w-lampu-isyarat",
+    "w-kanan"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "lampu isyarat"
+   ],
+   "why": "“lampu isyarat” means “traffic light”. Example: Lampu isyarat itu rosak. (That traffic light is broken.)",
+   "word": "w-lampu-isyarat",
+   "replaces": "e05-l1-x2"
+  },
+  {
+   "id": "e05-l1-x3",
+   "lesson": "e05-l1",
+   "part": "EXERCISE",
+   "position": 3,
+   "type": "BUILD",
+   "ms": "Lampu isyarat itu rosak.",
+   "en": "That traffic light is broken.",
+   "bn": "ওই ট্রাফিক লাইটটা নষ্ট।",
+   "options": [
+    "itu",
+    "rosak",
+    "isyarat",
+    "lampu"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Lampu isyarat itu rosak"
+   ],
+   "why": "“Lampu isyarat itu rosak.” means “That traffic light is broken.”",
+   "word": "w-lampu-isyarat"
+  },
+  {
+   "id": "e05-l1-x4",
+   "lesson": "e05-l1",
+   "part": "EXERCISE",
+   "position": 4,
+   "type": "FILL",
+   "ms": "Belok _____ di depan.",
+   "en": "Turn left ahead.",
+   "bn": "সামনে বামে মোড় নিন।",
+   "options": [
+    "kiri",
+    "jalan",
+    "kanan",
+    "terus"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "kiri"
+   ],
+   "why": "“Kiri” is left, and “kanan” is right. “Belok” means to turn."
+  },
+  {
+   "id": "e05-l1-a1",
+   "lesson": "e05-l1",
+   "part": "ASSESSMENT",
+   "position": 1,
+   "type": "CHOOSE_MEANING",
+   "ms": "kanan",
+   "en": "right (direction)",
+   "bn": "ডান",
+   "options": [
+    "w-simpang",
+    "w-terus",
+    "w-lampu-isyarat",
+    "w-kanan"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "kanan"
+   ],
+   "why": "“kanan” means “right (direction)”. Example: Hotel itu di sebelah kanan. (The hotel is on the right.)",
+   "word": "w-kanan"
+  },
+  {
+   "id": "e05-l1-a2",
+   "lesson": "e05-l1",
+   "part": "ASSESSMENT",
+   "position": 2,
+   "type": "FILL",
+   "ms": "Berhenti di _____ itu.",
+   "en": "Stop at that junction.",
+   "bn": "ওই মোড়ে থামুন।",
+   "options": [
+    "simpang",
+    "kiri",
+    "lampu isyarat",
+    "terus"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "simpang"
+   ],
+   "why": "“simpang” means “junction”. The full sentence is: Berhenti di simpang itu.",
+   "word": "w-simpang"
+  },
+  {
+   "id": "e05-l1-a3",
+   "lesson": "e05-l1",
+   "part": "ASSESSMENT",
+   "position": 3,
+   "type": "LISTEN_SENTENCE",
+   "ms": "Belok kiri di depan.",
+   "en": "Turn left ahead.",
+   "bn": "সামনে বামে মোড় নিন।",
+   "options": [
+    "Tandas di belakang kedai.",
+    "Jumpa di depan sekolah.",
+    "Belok kiri di depan.",
+    "Saya kerja di bandar."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Belok kiri di depan."
+   ],
+   "why": "“Belok kiri di depan.” means “Turn left ahead.”",
+   "word": "w-kiri"
+  },
+  {
+   "id": "e05-l1-a3t",
+   "lesson": "e05-l1",
+   "part": "ASSESSMENT",
+   "position": 3,
+   "type": "TRANSLATE",
+   "ms": "Belok kiri di depan.",
+   "en": "Turn left ahead.",
+   "bn": "সামনে বামে মোড় নিন।",
+   "options": [
+    "Belok kiri di depan.",
+    "Bank di sebelah pasar.",
+    "Tandas di belakang kedai.",
+    "Jumpa di depan sekolah."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Belok kiri di depan."
+   ],
+   "why": "“Belok kiri di depan.” means “Turn left ahead.”",
+   "word": "w-kiri",
+   "replaces": "e05-l1-a3"
+  },
+  {
+   "id": "e05-l1-a4",
+   "lesson": "e05-l1",
+   "part": "ASSESSMENT",
+   "position": 4,
+   "type": "BUILD",
+   "ms": "Hotel itu di sebelah kanan.",
+   "en": "The hotel is on the right.",
+   "bn": "হোটেলটা ডান দিকে।",
+   "options": [
+    "di",
+    "hotel",
+    "sebelah",
+    "itu",
+    "kanan"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Hotel itu di sebelah kanan",
+    "di sebelah kanan Hotel itu"
+   ],
+   "why": "“Hotel itu di sebelah kanan.” means “The hotel is on the right.”",
+   "word": "w-kanan"
+  },
+  {
+   "id": "e05-l1-a5",
+   "lesson": "e05-l1",
+   "part": "ASSESSMENT",
+   "position": 5,
+   "type": "TRANSLATE",
+   "ms": "Jalan terus sampai masjid.",
+   "en": "Go straight on until the mosque.",
+   "bn": "মসজিদ পর্যন্ত সোজা যান।",
+   "options": [
+    "Bas itu sampai awal.",
+    "Saya sampai minggu lepas.",
+    "Masjid biru itu terkenal.",
+    "Jalan terus sampai masjid."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Jalan terus sampai masjid."
+   ],
+   "why": "“Jalan terus sampai masjid.” means “Go straight on until the mosque.”",
+   "word": "w-terus"
+  },
+  {
+   "id": "e05-l2-x1",
+   "lesson": "e05-l2",
+   "part": "EXERCISE",
+   "position": 1,
+   "type": "MATCH",
+   "ms": "",
+   "en": "Match the pairs",
+   "bn": "জোড়া মেলান",
+   "options": [
+    "w-depan",
+    "w-sebelah",
+    "w-jauh",
+    "w-peta"
+   ],
+   "optionsAreWords": true,
+   "answers": [],
+   "why": "Each Malay word now sits next to its meaning."
+  },
+  {
+   "id": "e05-l2-x2",
+   "lesson": "e05-l2",
+   "part": "EXERCISE",
+   "position": 2,
+   "type": "LISTEN_WORD",
+   "ms": "depan",
+   "en": "front, next",
+   "bn": "সামনে",
+   "options": [
+    "w-sebelah",
+    "w-depan",
+    "w-jauh",
+    "w-peta"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "depan"
+   ],
+   "why": "“depan” means “front, next”. Example: Jumpa di depan sekolah. (Meet in front of the school.)",
+   "word": "w-depan"
+  },
+  {
+   "id": "e05-l2-x2t",
+   "lesson": "e05-l2",
+   "part": "EXERCISE",
+   "position": 2,
+   "type": "CHOOSE_MALAY",
+   "ms": "depan",
+   "en": "front, next",
+   "bn": "সামনে",
+   "options": [
+    "w-belakang",
+    "w-peta",
+    "w-dekat",
+    "w-depan"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "depan"
+   ],
+   "why": "“depan” means “front, next”. Example: Jumpa di depan sekolah. (Meet in front of the school.)",
+   "word": "w-depan",
+   "replaces": "e05-l2-x2"
+  },
+  {
+   "id": "e05-l2-x3",
+   "lesson": "e05-l2",
+   "part": "EXERCISE",
+   "position": 3,
+   "type": "BUILD",
+   "ms": "Bank di sebelah pasar.",
+   "en": "The bank is next to the market.",
+   "bn": "ব্যাংক বাজারের পাশে।",
+   "options": [
+    "pasar",
+    "bank",
+    "sebelah",
+    "di"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Bank di sebelah pasar",
+    "Di sebelah pasar bank"
+   ],
+   "why": "“Bank di sebelah pasar.” means “The bank is next to the market.”"
+  },
+  {
+   "id": "e05-l2-x4",
+   "lesson": "e05-l2",
+   "part": "EXERCISE",
+   "position": 4,
+   "type": "FILL",
+   "ms": "Tandas di _____ kedai.",
+   "en": "The toilet is behind the shop.",
+   "bn": "টয়লেট দোকানের পেছনে।",
+   "options": [
+    "belakang",
+    "depan",
+    "dekat",
+    "sebelah"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "belakang"
+   ],
+   "why": "“Belakang” means “behind”. “Di depan” is the opposite, “in front of”."
+  },
+  {
+   "id": "e05-l2-a1",
+   "lesson": "e05-l2",
+   "part": "ASSESSMENT",
+   "position": 1,
+   "type": "CHOOSE_MEANING",
+   "ms": "sebelah",
+   "en": "next to, side",
+   "bn": "পাশে",
+   "options": [
+    "w-belakang",
+    "w-sebelah",
+    "w-dekat",
+    "w-peta"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "sebelah"
+   ],
+   "why": "“sebelah” means “next to, side”. Example: Bank di sebelah pasar. (The bank is next to the market.)",
+   "word": "w-sebelah"
+  },
+  {
+   "id": "e05-l2-a2",
+   "lesson": "e05-l2",
+   "part": "ASSESSMENT",
+   "position": 2,
+   "type": "FILL",
+   "ms": "Rumah saya _____.",
+   "en": "My house is far away.",
+   "bn": "আমার বাড়ি দূরে।",
+   "options": [
+    "sebelah",
+    "peta",
+    "belakang",
+    "jauh"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "jauh"
+   ],
+   "why": "“jauh” means “far”. The full sentence is: Rumah saya jauh.",
+   "word": "w-jauh"
+  },
+  {
+   "id": "e05-l2-a3",
+   "lesson": "e05-l2",
+   "part": "ASSESSMENT",
+   "position": 3,
+   "type": "LISTEN_SENTENCE",
+   "ms": "Peta ini lama.",
+   "en": "This map is old.",
+   "bn": "এই মানচিত্রটা পুরোনো।",
+   "options": [
+    "Bas ini penuh.",
+    "Peta ini lama.",
+    "Mi ini ada udang.",
+    "Jalan ini sempit."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Peta ini lama."
+   ],
+   "why": "“Peta ini lama.” means “This map is old.”",
+   "word": "w-peta"
+  },
+  {
+   "id": "e05-l2-a3t",
+   "lesson": "e05-l2",
+   "part": "ASSESSMENT",
+   "position": 3,
+   "type": "TRANSLATE",
+   "ms": "Peta ini lama.",
+   "en": "This map is old.",
+   "bn": "এই মানচিত্রটা পুরোনো।",
+   "options": [
+    "Apa tarikh hari ini?",
+    "Jalan ini sempit.",
+    "Bas ini penuh.",
+    "Peta ini lama."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Peta ini lama."
+   ],
+   "why": "“Peta ini lama.” means “This map is old.”",
+   "word": "w-peta",
+   "replaces": "e05-l2-a3"
+  },
+  {
+   "id": "e05-l2-a4",
+   "lesson": "e05-l2",
+   "part": "ASSESSMENT",
+   "position": 4,
+   "type": "BUILD",
+   "ms": "Jumpa di depan sekolah.",
+   "en": "Meet in front of the school.",
+   "bn": "স্কুলের সামনে দেখা হবে।",
+   "options": [
+    "jumpa",
+    "di",
+    "sekolah",
+    "depan"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Jumpa di depan sekolah"
+   ],
+   "why": "“Jumpa di depan sekolah.” means “Meet in front of the school.”",
+   "word": "w-depan"
+  },
+  {
+   "id": "e05-l2-a5",
+   "lesson": "e05-l2",
+   "part": "ASSESSMENT",
+   "position": 5,
+   "type": "TRANSLATE",
+   "ms": "Tandas di belakang kedai.",
+   "en": "The toilet is behind the shop.",
+   "bn": "টয়লেট দোকানের পেছনে।",
+   "options": [
+    "Bank di sebelah pasar.",
+    "Tandas di belakang kedai.",
+    "Kunci di dalam beg.",
+    "Belok kiri di depan."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Tandas di belakang kedai."
+   ],
+   "why": "“Tandas di belakang kedai.” means “The toilet is behind the shop.”",
+   "word": "w-belakang"
+  },
+  {
+   "id": "e06-l1-x1",
+   "lesson": "e06-l1",
+   "part": "EXERCISE",
+   "position": 1,
+   "type": "MATCH",
+   "ms": "",
+   "en": "Match the pairs",
+   "bn": "জোড়া মেলান",
+   "options": [
+    "w-kereta-api",
+    "w-naik",
+    "w-bas",
+    "w-stesen"
+   ],
+   "optionsAreWords": true,
+   "answers": [],
+   "why": "Each Malay word now sits next to its meaning."
+  },
+  {
+   "id": "e06-l1-x2",
+   "lesson": "e06-l1",
+   "part": "EXERCISE",
+   "position": 2,
+   "type": "LISTEN_WORD",
+   "ms": "kereta api",
+   "en": "train",
+   "bn": "ট্রেন",
+   "options": [
+    "w-kereta-api",
+    "w-turun",
+    "w-stesen",
+    "w-naik"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "kereta api"
+   ],
+   "why": "“kereta api” means “train”. Example: Kereta api itu lewat. (That train is late.)",
+   "word": "w-kereta-api"
+  },
+  {
+   "id": "e06-l1-x2t",
+   "lesson": "e06-l1",
+   "part": "EXERCISE",
+   "position": 2,
+   "type": "CHOOSE_MALAY",
+   "ms": "kereta api",
+   "en": "train",
+   "bn": "ট্রেন",
+   "options": [
+    "w-turun",
+    "w-stesen",
+    "w-bas",
+    "w-kereta-api"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "kereta api"
+   ],
+   "why": "“kereta api” means “train”. Example: Kereta api itu lewat. (That train is late.)",
+   "word": "w-kereta-api",
+   "replaces": "e06-l1-x2"
+  },
+  {
+   "id": "e06-l1-x3",
+   "lesson": "e06-l1",
+   "part": "EXERCISE",
+   "position": 3,
+   "type": "BUILD",
+   "ms": "Kami naik LRT ke KL.",
+   "en": "We take the LRT to KL.",
+   "bn": "আমরা এলআরটিতে কেএল যাই।",
+   "options": [
+    "ke",
+    "LRT",
+    "naik",
+    "kami",
+    "KL"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Kami naik LRT ke KL"
+   ],
+   "why": "“Kami naik LRT ke KL.” means “We take the LRT to KL.”"
+  },
+  {
+   "id": "e06-l1-x4",
+   "lesson": "e06-l1",
+   "part": "EXERCISE",
+   "position": 4,
+   "type": "FILL",
+   "ms": "Saya _____ di Ipoh.",
+   "en": "I get off at Ipoh.",
+   "bn": "আমি ইপোতে নামব।",
+   "options": [
+    "beli",
+    "turun",
+    "bas",
+    "naik"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "turun"
+   ],
+   "why": "“Turun” is to get off. “Naik” is to get on."
+  },
+  {
+   "id": "e06-l1-a1",
+   "lesson": "e06-l1",
+   "part": "ASSESSMENT",
+   "position": 1,
+   "type": "CHOOSE_MEANING",
+   "ms": "naik",
+   "en": "to get on, to take (transport)",
+   "bn": "চড়া, ওঠা",
+   "options": [
+    "w-naik",
+    "w-stesen",
+    "w-tiket",
+    "w-kereta-api"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "naik"
+   ],
+   "why": "“naik” means “to get on, to take (transport)”. Example: Kami naik LRT ke KL. (We take the LRT to KL.)",
+   "word": "w-naik"
+  },
+  {
+   "id": "e06-l1-a2",
+   "lesson": "e06-l1",
+   "part": "ASSESSMENT",
+   "position": 2,
+   "type": "FILL",
+   "ms": "_____ ini penuh.",
+   "en": "This bus is full.",
+   "bn": "এই বাসটা ভরা।",
+   "options": [
+    "Kereta api",
+    "Tiket",
+    "Bas",
+    "Turun"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Bas"
+   ],
+   "why": "“bas” means “bus”. The full sentence is: Bas ini penuh.",
+   "word": "w-bas"
+  },
+  {
+   "id": "e06-l1-a3",
+   "lesson": "e06-l1",
+   "part": "ASSESSMENT",
+   "position": 3,
+   "type": "LISTEN_SENTENCE",
+   "ms": "Stesen MRT di hadapan.",
+   "en": "The MRT station is ahead.",
+   "bn": "এমআরটি স্টেশন সামনে।",
+   "options": [
+    "Tandas di belakang kedai.",
+    "Bank di sebelah pasar.",
+    "Saya turun di Ipoh.",
+    "Stesen MRT di hadapan."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Stesen MRT di hadapan."
+   ],
+   "why": "“Stesen MRT di hadapan.” means “The MRT station is ahead.”",
+   "word": "w-stesen"
+  },
+  {
+   "id": "e06-l1-a3t",
+   "lesson": "e06-l1",
+   "part": "ASSESSMENT",
+   "position": 3,
+   "type": "TRANSLATE",
+   "ms": "Stesen MRT di hadapan.",
+   "en": "The MRT station is ahead.",
+   "bn": "এমআরটি স্টেশন সামনে।",
+   "options": [
+    "Stesen MRT di hadapan.",
+    "Berhenti di simpang itu.",
+    "Kasut di bawah katil.",
+    "Buah di sini murah."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Stesen MRT di hadapan."
+   ],
+   "why": "“Stesen MRT di hadapan.” means “The MRT station is ahead.”",
+   "word": "w-stesen",
+   "replaces": "e06-l1-a3"
+  },
+  {
+   "id": "e06-l1-a4",
+   "lesson": "e06-l1",
+   "part": "ASSESSMENT",
+   "position": 4,
+   "type": "BUILD",
+   "ms": "Kereta api itu lewat.",
+   "en": "That train is late.",
+   "bn": "ট্রেনটা দেরি করছে।",
+   "options": [
+    "itu",
+    "kereta",
+    "api",
+    "lewat"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Kereta api itu lewat"
+   ],
+   "why": "“Kereta api itu lewat.” means “That train is late.”",
+   "word": "w-kereta-api"
+  },
+  {
+   "id": "e06-l1-a5",
+   "lesson": "e06-l1",
+   "part": "ASSESSMENT",
+   "position": 5,
+   "type": "TRANSLATE",
+   "ms": "Saya turun di Ipoh.",
+   "en": "I get off at Ipoh.",
+   "bn": "আমি ইপোতে নামব।",
+   "options": [
+    "Dahulu saya tinggal di Melaka.",
+    "Saya kerja di bandar.",
+    "Saya turun di Ipoh.",
+    "Saya bantu ibu di dapur."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Saya turun di Ipoh."
+   ],
+   "why": "“Saya turun di Ipoh.” means “I get off at Ipoh.”",
+   "word": "w-turun"
+  },
+  {
+   "id": "e06-l2-x1",
+   "lesson": "e06-l2",
+   "part": "EXERCISE",
+   "position": 1,
+   "type": "MATCH",
+   "ms": "",
+   "en": "Match the pairs",
+   "bn": "জোড়া মেলান",
+   "options": [
+    "w-pemandu",
+    "w-laju",
+    "w-lapangan-terbang",
+    "w-teksi"
+   ],
+   "optionsAreWords": true,
+   "answers": [],
+   "why": "Each Malay word now sits next to its meaning."
+  },
+  {
+   "id": "e06-l2-x2",
+   "lesson": "e06-l2",
+   "part": "EXERCISE",
+   "position": 2,
+   "type": "LISTEN_WORD",
+   "ms": "pemandu",
+   "en": "driver",
+   "bn": "চালক",
+   "options": [
+    "w-teksi",
+    "w-laju",
+    "w-pemandu",
+    "w-lapangan-terbang"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "pemandu"
+   ],
+   "why": "“pemandu” means “driver”. Example: Pemandu itu ramah. (That driver is friendly.)",
+   "word": "w-pemandu"
+  },
+  {
+   "id": "e06-l2-x2t",
+   "lesson": "e06-l2",
+   "part": "EXERCISE",
+   "position": 2,
+   "type": "CHOOSE_MALAY",
+   "ms": "pemandu",
+   "en": "driver",
+   "bn": "চালক",
+   "options": [
+    "w-laju",
+    "w-lapangan-terbang",
+    "w-pemandu",
+    "w-sesak"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "pemandu"
+   ],
+   "why": "“pemandu” means “driver”. Example: Pemandu itu ramah. (That driver is friendly.)",
+   "word": "w-pemandu",
+   "replaces": "e06-l2-x2"
+  },
+  {
+   "id": "e06-l2-x3",
+   "lesson": "e06-l2",
+   "part": "EXERCISE",
+   "position": 3,
+   "type": "BUILD",
+   "ms": "Pemandu itu ramah.",
+   "en": "That driver is friendly.",
+   "bn": "চালকটা মিশুক।",
+   "options": [
+    "itu",
+    "ramah",
+    "pemandu"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Pemandu itu ramah"
+   ],
+   "why": "“Pemandu itu ramah.” means “That driver is friendly.”",
+   "word": "w-pemandu"
+  },
+  {
+   "id": "e06-l2-x4",
+   "lesson": "e06-l2",
+   "part": "EXERCISE",
+   "position": 4,
+   "type": "FILL",
+   "ms": "Jalan raya _____ pagi ini.",
+   "en": "The roads are jammed this morning.",
+   "bn": "আজ সকালে রাস্তায় জ্যাম।",
+   "options": [
+    "kosong",
+    "laju",
+    "sesak",
+    "murah"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "sesak"
+   ],
+   "why": "“Sesak” means crowded or jammed. People also say “jalan jem” in everyday speech."
+  },
+  {
+   "id": "e06-l2-a1",
+   "lesson": "e06-l2",
+   "part": "ASSESSMENT",
+   "position": 1,
+   "type": "CHOOSE_MEANING",
+   "ms": "laju",
+   "en": "fast",
+   "bn": "দ্রুত",
+   "options": [
+    "w-laju",
+    "w-teksi",
+    "w-pemandu",
+    "w-lapangan-terbang"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "laju"
+   ],
+   "why": "“laju” means “fast”. Example: Jangan pandu laju. (Do not drive fast.)",
+   "word": "w-laju"
+  },
+  {
+   "id": "e06-l2-a2",
+   "lesson": "e06-l2",
+   "part": "ASSESSMENT",
+   "position": 2,
+   "type": "FILL",
+   "ms": "_____ jauh dari bandar.",
+   "en": "The airport is far from the city.",
+   "bn": "বিমানবন্দর শহর থেকে দূরে।",
+   "options": [
+    "Lapangan terbang",
+    "Bagasi",
+    "Teksi",
+    "Sesak"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Lapangan terbang"
+   ],
+   "why": "“lapangan terbang” means “airport”. The full sentence is: Lapangan terbang jauh dari bandar.",
+   "word": "w-lapangan-terbang"
+  },
+  {
+   "id": "e06-l2-a3",
+   "lesson": "e06-l2",
+   "part": "ASSESSMENT",
+   "position": 3,
+   "type": "LISTEN_SENTENCE",
+   "ms": "Teksi itu kosong.",
+   "en": "That taxi is free.",
+   "bn": "ওই ট্যাক্সিটা খালি।",
+   "options": [
+    "Teksi itu kosong.",
+    "Kucing itu kurus.",
+    "Pemandu itu ramah.",
+    "Stesen itu dekat."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Teksi itu kosong."
+   ],
+   "why": "“Teksi itu kosong.” means “That taxi is free.”",
+   "word": "w-teksi"
+  },
+  {
+   "id": "e06-l2-a3t",
+   "lesson": "e06-l2",
+   "part": "ASSESSMENT",
+   "position": 3,
+   "type": "TRANSLATE",
+   "ms": "Teksi itu kosong.",
+   "en": "That taxi is free.",
+   "bn": "ওই ট্যাক্সিটা খালি।",
+   "options": [
+    "Stesen itu dekat.",
+    "Pemandu itu ramah.",
+    "Teksi itu kosong.",
+    "Jawapan itu betul."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Teksi itu kosong."
+   ],
+   "why": "“Teksi itu kosong.” means “That taxi is free.”",
+   "word": "w-teksi",
+   "replaces": "e06-l2-a3"
+  },
+  {
+   "id": "e06-l2-a4",
+   "lesson": "e06-l2",
+   "part": "ASSESSMENT",
+   "position": 4,
+   "type": "BUILD",
+   "ms": "Lapangan terbang jauh dari bandar.",
+   "en": "The airport is far from the city.",
+   "bn": "বিমানবন্দর শহর থেকে দূরে।",
+   "options": [
+    "bandar",
+    "terbang",
+    "dari",
+    "lapangan",
+    "jauh"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Lapangan terbang jauh dari bandar"
+   ],
+   "why": "“Lapangan terbang jauh dari bandar.” means “The airport is far from the city.”",
+   "word": "w-lapangan-terbang"
+  },
+  {
+   "id": "e06-l2-a5",
+   "lesson": "e06-l2",
+   "part": "ASSESSMENT",
+   "position": 5,
+   "type": "TRANSLATE",
+   "ms": "Jalan raya sesak pagi ini.",
+   "en": "The roads are jammed this morning.",
+   "bn": "আজ সকালে রাস্তায় জ্যাম।",
+   "options": [
+    "Nenek beri saya duit raya.",
+    "Jalan raya sesak pagi ini.",
+    "Siapa basuh pinggan malam ini?",
+    "Jalan ini sempit."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Jalan raya sesak pagi ini."
+   ],
+   "why": "“Jalan raya sesak pagi ini.” means “The roads are jammed this morning.”",
+   "word": "w-sesak"
+  },
+  {
+   "id": "e07-l1-x1",
+   "lesson": "e07-l1",
+   "part": "EXERCISE",
+   "position": 1,
+   "type": "MATCH",
+   "ms": "",
+   "en": "Match the pairs",
+   "bn": "জোড়া মেলান",
+   "options": [
+    "w-rambut",
+    "w-kurus",
+    "w-rendah",
+    "w-cermin-mata"
+   ],
+   "optionsAreWords": true,
+   "answers": [],
+   "why": "Each Malay word now sits next to its meaning."
+  },
+  {
+   "id": "e07-l1-x2",
+   "lesson": "e07-l1",
+   "part": "EXERCISE",
+   "position": 2,
+   "type": "LISTEN_WORD",
+   "ms": "rambut",
+   "en": "hair",
+   "bn": "চুল",
+   "options": [
+    "w-cermin-mata",
+    "w-tinggi",
+    "w-rendah",
+    "w-rambut"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "rambut"
+   ],
+   "why": "“rambut” means “hair”. Example: Rambut Hana panjang. (Hana's hair is long.)",
+   "word": "w-rambut"
+  },
+  {
+   "id": "e07-l1-x2t",
+   "lesson": "e07-l1",
+   "part": "EXERCISE",
+   "position": 2,
+   "type": "CHOOSE_MALAY",
+   "ms": "rambut",
+   "en": "hair",
+   "bn": "চুল",
+   "options": [
+    "w-rambut",
+    "w-tinggi",
+    "w-mata",
+    "w-rendah"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "rambut"
+   ],
+   "why": "“rambut” means “hair”. Example: Rambut Hana panjang. (Hana's hair is long.)",
+   "word": "w-rambut",
+   "replaces": "e07-l1-x2"
+  },
+  {
+   "id": "e07-l1-x3",
+   "lesson": "e07-l1",
+   "part": "EXERCISE",
+   "position": 3,
+   "type": "BUILD",
+   "ms": "Datuk pakai cermin mata.",
+   "en": "Grandfather wears glasses.",
+   "bn": "দাদু চশমা পরেন।",
+   "options": [
+    "mata",
+    "datuk",
+    "pakai",
+    "cermin"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Datuk pakai cermin mata"
+   ],
+   "why": "“Datuk pakai cermin mata.” means “Grandfather wears glasses.”"
+  },
+  {
+   "id": "e07-l1-x4",
+   "lesson": "e07-l1",
+   "part": "EXERCISE",
+   "position": 4,
+   "type": "FILL",
+   "ms": "_____ Hana panjang.",
+   "en": "Hana's hair is long.",
+   "bn": "হানার চুল লম্বা।",
+   "options": [
+    "Mata",
+    "Cermin mata",
+    "Jari",
+    "Rambut"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Rambut"
+   ],
+   "why": "“Rambut” is the hair on your head. Body hair and fur are called “bulu”."
+  },
+  {
+   "id": "e07-l1-a1",
+   "lesson": "e07-l1",
+   "part": "ASSESSMENT",
+   "position": 1,
+   "type": "CHOOSE_MEANING",
+   "ms": "kurus",
+   "en": "thin",
+   "bn": "রোগা",
+   "options": [
+    "w-kurus",
+    "w-rendah",
+    "w-tinggi",
+    "w-rambut"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "kurus"
+   ],
+   "why": "“kurus” means “thin”. Example: Kucing itu kurus. (That cat is thin.)",
+   "word": "w-kurus"
+  },
+  {
+   "id": "e07-l1-a2",
+   "lesson": "e07-l1",
+   "part": "ASSESSMENT",
+   "position": 2,
+   "type": "FILL",
+   "ms": "Meja itu _____.",
+   "en": "That table is low.",
+   "bn": "ওই টেবিলটা নিচু।",
+   "options": [
+    "mata",
+    "cermin mata",
+    "tinggi",
+    "rendah"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "rendah"
+   ],
+   "why": "“rendah” means “short, low”. The full sentence is: Meja itu rendah.",
+   "word": "w-rendah"
+  },
+  {
+   "id": "e07-l1-a3",
+   "lesson": "e07-l1",
+   "part": "ASSESSMENT",
+   "position": 3,
+   "type": "LISTEN_SENTENCE",
+   "ms": "Datuk pakai cermin mata.",
+   "en": "Grandfather wears glasses.",
+   "bn": "দাদু চশমা পরেন।",
+   "options": [
+    "Mata bayi itu besar.",
+    "Datuk pakai cermin mata.",
+    "Dia tidak jawab telefon.",
+    "Jumpa di depan sekolah."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Datuk pakai cermin mata."
+   ],
+   "why": "“Datuk pakai cermin mata.” means “Grandfather wears glasses.”",
+   "word": "w-cermin-mata"
+  },
+  {
+   "id": "e07-l1-a3t",
+   "lesson": "e07-l1",
+   "part": "ASSESSMENT",
+   "position": 3,
+   "type": "TRANSLATE",
+   "ms": "Datuk pakai cermin mata.",
+   "en": "Grandfather wears glasses.",
+   "bn": "দাদু চশমা পরেন।",
+   "options": [
+    "Saya lupa kata laluan.",
+    "Saya penat hari ini.",
+    "Mata bayi itu besar.",
+    "Datuk pakai cermin mata."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Datuk pakai cermin mata."
+   ],
+   "why": "“Datuk pakai cermin mata.” means “Grandfather wears glasses.”",
+   "word": "w-cermin-mata",
+   "replaces": "e07-l1-a3"
+  },
+  {
+   "id": "e07-l1-a4",
+   "lesson": "e07-l1",
+   "part": "ASSESSMENT",
+   "position": 4,
+   "type": "BUILD",
+   "ms": "Rambut Hana panjang.",
+   "en": "Hana's hair is long.",
+   "bn": "হানার চুল লম্বা।",
+   "options": [
+    "rambut",
+    "panjang",
+    "Hana"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Rambut Hana panjang"
+   ],
+   "why": "“Rambut Hana panjang.” means “Hana's hair is long.”",
+   "word": "w-rambut"
+  },
+  {
+   "id": "e07-l1-a5",
+   "lesson": "e07-l1",
+   "part": "ASSESSMENT",
+   "position": 5,
+   "type": "TRANSLATE",
+   "ms": "Mata bayi itu besar.",
+   "en": "That baby's eyes are big.",
+   "bn": "বাচ্চাটার চোখ বড়।",
+   "options": [
+    "Datuk pakai cermin mata.",
+    "Baju ini terlalu besar.",
+    "Mata bayi itu besar.",
+    "Hospital itu besar."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Mata bayi itu besar."
+   ],
+   "why": "“Mata bayi itu besar.” means “That baby's eyes are big.”",
+   "word": "w-mata"
+  },
+  {
+   "id": "e07-l2-x1",
+   "lesson": "e07-l2",
+   "part": "EXERCISE",
+   "position": 1,
+   "type": "MATCH",
+   "ms": "",
+   "en": "Match the pairs",
+   "bn": "জোড়া মেলান",
+   "options": [
+    "w-malas",
+    "w-pandai",
+    "w-pemalu",
+    "w-rajin"
+   ],
+   "optionsAreWords": true,
+   "answers": [],
+   "why": "Each Malay word now sits next to its meaning."
+  },
+  {
+   "id": "e07-l2-x2",
+   "lesson": "e07-l2",
+   "part": "EXERCISE",
+   "position": 2,
+   "type": "LISTEN_WORD",
+   "ms": "malas",
+   "en": "lazy",
+   "bn": "অলস",
+   "options": [
+    "w-malas",
+    "w-pemalu",
+    "w-pandai",
+    "w-rajin"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "malas"
+   ],
+   "why": "“malas” means “lazy”. Example: Saya malas memasak hari ini. (I do not feel like cooking today.)",
+   "word": "w-malas"
+  },
+  {
+   "id": "e07-l2-x2t",
+   "lesson": "e07-l2",
+   "part": "EXERCISE",
+   "position": 2,
+   "type": "CHOOSE_MALAY",
+   "ms": "malas",
+   "en": "lazy",
+   "bn": "অলস",
+   "options": [
+    "w-rajin",
+    "w-malas",
+    "w-baik-hati",
+    "w-kelakar"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "malas"
+   ],
+   "why": "“malas” means “lazy”. Example: Saya malas memasak hari ini. (I do not feel like cooking today.)",
+   "word": "w-malas",
+   "replaces": "e07-l2-x2"
+  },
+  {
+   "id": "e07-l2-x3",
+   "lesson": "e07-l2",
+   "part": "EXERCISE",
+   "position": 3,
+   "type": "BUILD",
+   "ms": "Mei pandai melukis.",
+   "en": "Mei is good at drawing.",
+   "bn": "মেই ভালো আঁকতে পারে।",
+   "options": [
+    "melukis",
+    "pandai",
+    "Mei"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Mei pandai melukis"
+   ],
+   "why": "“Mei pandai melukis.” means “Mei is good at drawing.”",
+   "word": "w-pandai"
+  },
+  {
+   "id": "e07-l2-x4",
+   "lesson": "e07-l2",
+   "part": "EXERCISE",
+   "position": 4,
+   "type": "FILL",
+   "ms": "Mei _____ melukis.",
+   "en": "Mei is good at drawing.",
+   "bn": "মেই ভালো আঁকতে পারে।",
+   "options": [
+    "malas",
+    "pemalu",
+    "kurus",
+    "pandai"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "pandai"
+   ],
+   "why": "“Pandai” plus a verb means being good at something: “pandai memasak”, “pandai menyanyi”."
+  },
+  {
+   "id": "e07-l2-a1",
+   "lesson": "e07-l2",
+   "part": "ASSESSMENT",
+   "position": 1,
+   "type": "CHOOSE_MEANING",
+   "ms": "pandai",
+   "en": "clever, good at",
+   "bn": "চালাক, দক্ষ",
+   "options": [
+    "w-pandai",
+    "w-pemalu",
+    "w-baik-hati",
+    "w-malas"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "pandai"
+   ],
+   "why": "“pandai” means “clever, good at”. Example: Mei pandai melukis. (Mei is good at drawing.)",
+   "word": "w-pandai"
+  },
+  {
+   "id": "e07-l2-a2",
+   "lesson": "e07-l2",
+   "part": "ASSESSMENT",
+   "position": 2,
+   "type": "FILL",
+   "ms": "Adik saya _____.",
+   "en": "My younger sister is shy.",
+   "bn": "আমার ছোট বোন লাজুক।",
+   "options": [
+    "pemalu",
+    "rajin",
+    "baik hati",
+    "kelakar"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "pemalu"
+   ],
+   "why": "“pemalu” means “shy”. The full sentence is: Adik saya pemalu.",
+   "word": "w-pemalu"
+  },
+  {
+   "id": "e07-l2-a3",
+   "lesson": "e07-l2",
+   "part": "ASSESSMENT",
+   "position": 3,
+   "type": "LISTEN_SENTENCE",
+   "ms": "Aina pelajar yang rajin.",
+   "en": "Aina is a hardworking student.",
+   "bn": "আইনা পরিশ্রমী ছাত্রী।",
+   "options": [
+    "Kasut di bawah katil.",
+    "Aina pelajar yang rajin.",
+    "Maaf, saya sibuk esok.",
+    "Stesen MRT di hadapan."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Aina pelajar yang rajin."
+   ],
+   "why": "“Aina pelajar yang rajin.” means “Aina is a hardworking student.”",
+   "word": "w-rajin"
+  },
+  {
+   "id": "e07-l2-a3t",
+   "lesson": "e07-l2",
+   "part": "ASSESSMENT",
+   "position": 3,
+   "type": "TRANSLATE",
+   "ms": "Aina pelajar yang rajin.",
+   "en": "Aina is a hardworking student.",
+   "bn": "আইনা পরিশ্রমী ছাত্রী।",
+   "options": [
+    "Dia tidak jawab telefon.",
+    "Saya kerja di bandar.",
+    "Aina pelajar yang rajin.",
+    "Ini bukan beg saya."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Aina pelajar yang rajin."
+   ],
+   "why": "“Aina pelajar yang rajin.” means “Aina is a hardworking student.”",
+   "word": "w-rajin",
+   "replaces": "e07-l2-a3"
+  },
+  {
+   "id": "e07-l2-a4",
+   "lesson": "e07-l2",
+   "part": "ASSESSMENT",
+   "position": 4,
+   "type": "BUILD",
+   "ms": "Adik saya pemalu.",
+   "en": "My younger sister is shy.",
+   "bn": "আমার ছোট বোন লাজুক।",
+   "options": [
+    "pemalu",
+    "adik",
+    "saya"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Adik saya pemalu"
+   ],
+   "why": "“Adik saya pemalu.” means “My younger sister is shy.”",
+   "word": "w-pemalu"
+  },
+  {
+   "id": "e07-l2-a5",
+   "lesson": "e07-l2",
+   "part": "ASSESSMENT",
+   "position": 5,
+   "type": "TRANSLATE",
+   "ms": "Cerita itu sangat kelakar.",
+   "en": "That story is very funny.",
+   "bn": "গল্পটা খুব মজার।",
+   "options": [
+    "Jam tangan itu mahal.",
+    "Berhenti di simpang itu.",
+    "Kereta api itu lewat.",
+    "Cerita itu sangat kelakar."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Cerita itu sangat kelakar."
+   ],
+   "why": "“Cerita itu sangat kelakar.” means “That story is very funny.”",
+   "word": "w-kelakar"
+  },
+  {
+   "id": "e08-l1-x1",
+   "lesson": "e08-l1",
+   "part": "EXERCISE",
+   "position": 1,
+   "type": "MATCH",
+   "ms": "",
+   "en": "Match the pairs",
+   "bn": "জোড়া মেলান",
+   "options": [
+    "w-bandar",
+    "w-hospital",
+    "w-pejabat",
+    "w-kampung"
+   ],
+   "optionsAreWords": true,
+   "answers": [],
+   "why": "Each Malay word now sits next to its meaning."
+  },
+  {
+   "id": "e08-l1-x2",
+   "lesson": "e08-l1",
+   "part": "EXERCISE",
+   "position": 2,
+   "type": "LISTEN_WORD",
+   "ms": "bandar",
+   "en": "town, city",
+   "bn": "শহর",
+   "options": [
+    "w-bandar",
+    "w-pasar",
+    "w-hospital",
+    "w-pejabat"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "bandar"
+   ],
+   "why": "“bandar” means “town, city”. Example: Saya kerja di bandar. (I work in the city.)",
+   "word": "w-bandar"
+  },
+  {
+   "id": "e08-l1-x2t",
+   "lesson": "e08-l1",
+   "part": "EXERCISE",
+   "position": 2,
+   "type": "CHOOSE_MALAY",
+   "ms": "bandar",
+   "en": "town, city",
+   "bn": "শহর",
+   "options": [
+    "w-pasar",
+    "w-hospital",
+    "w-bandar",
+    "w-pejabat"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "bandar"
+   ],
+   "why": "“bandar” means “town, city”. Example: Saya kerja di bandar. (I work in the city.)",
+   "word": "w-bandar",
+   "replaces": "e08-l1-x2"
+  },
+  {
+   "id": "e08-l1-x3",
+   "lesson": "e08-l1",
+   "part": "EXERCISE",
+   "position": 3,
+   "type": "BUILD",
+   "ms": "Ibu pergi ke pasar.",
+   "en": "Mother goes to the market.",
+   "bn": "মা বাজারে যান।",
+   "options": [
+    "pergi",
+    "ibu",
+    "ke",
+    "pasar"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Ibu pergi ke pasar"
+   ],
+   "why": "“Ibu pergi ke pasar.” means “Mother goes to the market.”"
+  },
+  {
+   "id": "e08-l1-x4",
+   "lesson": "e08-l1",
+   "part": "EXERCISE",
+   "position": 4,
+   "type": "FILL",
+   "ms": "Ibu pergi ke _____.",
+   "en": "Mother goes to the market.",
+   "bn": "মা বাজারে যান।",
+   "options": [
+    "hospital",
+    "masjid",
+    "pasar",
+    "pejabat"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "pasar"
+   ],
+   "why": "“Pasar” is a market. “Pasar malam” is a night market."
+  },
+  {
+   "id": "e08-l1-a1",
+   "lesson": "e08-l1",
+   "part": "ASSESSMENT",
+   "position": 1,
+   "type": "CHOOSE_MEANING",
+   "ms": "hospital",
+   "en": "hospital",
+   "bn": "হাসপাতাল",
+   "options": [
+    "w-masjid",
+    "w-pasar",
+    "w-hospital",
+    "w-kampung"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "hospital"
+   ],
+   "why": "“hospital” means “hospital”. Example: Hospital itu besar. (That hospital is big.)",
+   "word": "w-hospital"
+  },
+  {
+   "id": "e08-l1-a2",
+   "lesson": "e08-l1",
+   "part": "ASSESSMENT",
+   "position": 2,
+   "type": "FILL",
+   "ms": "_____ saya di tingkat lima.",
+   "en": "My office is on the fifth floor.",
+   "bn": "আমার অফিস পাঁচ তলায়।",
+   "options": [
+    "Pejabat",
+    "Bandar",
+    "Pasar",
+    "Kampung"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Pejabat"
+   ],
+   "why": "“pejabat” means “office”. The full sentence is: Pejabat saya di tingkat lima.",
+   "word": "w-pejabat"
+  },
+  {
+   "id": "e08-l1-a3",
+   "lesson": "e08-l1",
+   "part": "ASSESSMENT",
+   "position": 3,
+   "type": "LISTEN_SENTENCE",
+   "ms": "Kampung kami tenang.",
+   "en": "Our village is peaceful.",
+   "bn": "আমাদের গ্রাম শান্ত।",
+   "options": [
+    "Kami akan pindah.",
+    "Percutian kami seronok.",
+    "Kampung kami tenang.",
+    "Adik mahu ikut kami."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Kampung kami tenang."
+   ],
+   "why": "“Kampung kami tenang.” means “Our village is peaceful.”",
+   "word": "w-kampung"
+  },
+  {
+   "id": "e08-l1-a3t",
+   "lesson": "e08-l1",
+   "part": "ASSESSMENT",
+   "position": 3,
+   "type": "TRANSLATE",
+   "ms": "Kampung kami tenang.",
+   "en": "Our village is peaceful.",
+   "bn": "আমাদের গ্রাম শান্ত।",
+   "options": [
+    "Kampung kami tenang.",
+    "Kami akan pindah.",
+    "Kami tunggu di luar.",
+    "Percutian kami seronok."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Kampung kami tenang."
+   ],
+   "why": "“Kampung kami tenang.” means “Our village is peaceful.”",
+   "word": "w-kampung",
+   "replaces": "e08-l1-a3"
+  },
+  {
+   "id": "e08-l1-a4",
+   "lesson": "e08-l1",
+   "part": "ASSESSMENT",
+   "position": 4,
+   "type": "BUILD",
+   "ms": "Saya kerja di bandar.",
+   "en": "I work in the city.",
+   "bn": "আমি শহরে কাজ করি।",
+   "options": [
+    "saya",
+    "bandar",
+    "kerja",
+    "di"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Saya kerja di bandar",
+    "di bandar Saya kerja"
+   ],
+   "why": "“Saya kerja di bandar.” means “I work in the city.”",
+   "word": "w-bandar"
+  },
+  {
+   "id": "e08-l1-a5",
+   "lesson": "e08-l1",
+   "part": "ASSESSMENT",
+   "position": 5,
+   "type": "TRANSLATE",
+   "ms": "Ibu pergi ke pasar.",
+   "en": "Mother goes to the market.",
+   "bn": "মা বাজারে যান।",
+   "options": [
+    "Kami naik LRT ke KL.",
+    "Ibu pergi ke pasar.",
+    "Bank di sebelah pasar.",
+    "Lain kali kita pergi bersama."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Ibu pergi ke pasar."
+   ],
+   "why": "“Ibu pergi ke pasar.” means “Mother goes to the market.”",
+   "word": "w-pasar"
+  },
+  {
+   "id": "e08-l2-x1",
+   "lesson": "e08-l2",
+   "part": "EXERCISE",
+   "position": 1,
+   "type": "MATCH",
+   "ms": "",
+   "en": "Match the pairs",
+   "bn": "জোড়া মেলান",
+   "options": [
+    "w-di-luar",
+    "w-di-bawah",
+    "w-di-atas",
+    "w-di-dalam"
+   ],
+   "optionsAreWords": true,
+   "answers": [],
+   "why": "Each Malay word now sits next to its meaning."
+  },
+  {
+   "id": "e08-l2-x2",
+   "lesson": "e08-l2",
+   "part": "EXERCISE",
+   "position": 2,
+   "type": "LISTEN_WORD",
+   "ms": "di luar",
+   "en": "outside",
+   "bn": "বাইরে",
+   "options": [
+    "w-di-luar",
+    "w-di-atas",
+    "w-antara",
+    "w-di-bawah"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "di luar"
+   ],
+   "why": "“di luar” means “outside”. Example: Kami tunggu di luar. (We are waiting outside.)",
+   "word": "w-di-luar"
+  },
+  {
+   "id": "e08-l2-x2t",
+   "lesson": "e08-l2",
+   "part": "EXERCISE",
+   "position": 2,
+   "type": "CHOOSE_MALAY",
+   "ms": "di luar",
+   "en": "outside",
+   "bn": "বাইরে",
+   "options": [
+    "w-di-bawah",
+    "w-antara",
+    "w-di-dalam",
+    "w-di-luar"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "di luar"
+   ],
+   "why": "“di luar” means “outside”. Example: Kami tunggu di luar. (We are waiting outside.)",
+   "word": "w-di-luar",
+   "replaces": "e08-l2-x2"
+  },
+  {
+   "id": "e08-l2-x3",
+   "lesson": "e08-l2",
+   "part": "EXERCISE",
+   "position": 3,
+   "type": "BUILD",
+   "ms": "Kami tunggu di luar.",
+   "en": "We are waiting outside.",
+   "bn": "আমরা বাইরে অপেক্ষা করছি।",
+   "options": [
+    "luar",
+    "di",
+    "tunggu",
+    "kami"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Kami tunggu di luar",
+    "di luar Kami tunggu"
+   ],
+   "why": "“Kami tunggu di luar.” means “We are waiting outside.”",
+   "word": "w-di-luar"
+  },
+  {
+   "id": "e08-l2-x4",
+   "lesson": "e08-l2",
+   "part": "EXERCISE",
+   "position": 4,
+   "type": "FILL",
+   "ms": "Kunci di _____ beg.",
+   "en": "The key is inside the bag.",
+   "bn": "চাবি ব্যাগের ভেতরে।",
+   "options": [
+    "bawah",
+    "dalam",
+    "atas",
+    "luar"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "dalam"
+   ],
+   "why": "“Di dalam” means “inside”. In everyday speech, people often say just “dalam beg”."
+  },
+  {
+   "id": "e08-l2-a1",
+   "lesson": "e08-l2",
+   "part": "ASSESSMENT",
+   "position": 1,
+   "type": "CHOOSE_MEANING",
+   "ms": "di bawah",
+   "en": "under, below",
+   "bn": "নিচে",
+   "options": [
+    "w-di-atas",
+    "w-di-dalam",
+    "w-di-luar",
+    "w-di-bawah"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "di bawah"
+   ],
+   "why": "“di bawah” means “under, below”. Example: Kasut di bawah katil. (The shoes are under the bed.)",
+   "word": "w-di-bawah"
+  },
+  {
+   "id": "e08-l2-a2",
+   "lesson": "e08-l2",
+   "part": "ASSESSMENT",
+   "position": 2,
+   "type": "FILL",
+   "ms": "Buku itu _____ meja.",
+   "en": "The book is on the table.",
+   "bn": "বইটা টেবিলের উপরে।",
+   "options": [
+    "di bawah",
+    "di atas",
+    "di dalam",
+    "antara"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "di atas"
+   ],
+   "why": "“di atas” means “on, on top of”. The full sentence is: Buku itu di atas meja.",
+   "word": "w-di-atas"
+  },
+  {
+   "id": "e08-l2-a3",
+   "lesson": "e08-l2",
+   "part": "ASSESSMENT",
+   "position": 3,
+   "type": "LISTEN_SENTENCE",
+   "ms": "Kunci di dalam beg.",
+   "en": "The key is inside the bag.",
+   "bn": "চাবি ব্যাগের ভেতরে।",
+   "options": [
+    "Kami tunggu di luar.",
+    "Kunci di dalam beg.",
+    "Bank di sebelah pasar.",
+    "Berhenti di simpang itu."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Kunci di dalam beg."
+   ],
+   "why": "“Kunci di dalam beg.” means “The key is inside the bag.”",
+   "word": "w-di-dalam"
+  },
+  {
+   "id": "e08-l2-a3t",
+   "lesson": "e08-l2",
+   "part": "ASSESSMENT",
+   "position": 3,
+   "type": "TRANSLATE",
+   "ms": "Kunci di dalam beg.",
+   "en": "The key is inside the bag.",
+   "bn": "চাবি ব্যাগের ভেতরে।",
+   "options": [
+    "Tandas di belakang kedai.",
+    "Kunci di dalam beg.",
+    "Belok kiri di depan.",
+    "Bank di sebelah pasar."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Kunci di dalam beg."
+   ],
+   "why": "“Kunci di dalam beg.” means “The key is inside the bag.”",
+   "word": "w-di-dalam",
+   "replaces": "e08-l2-a3"
+  },
+  {
+   "id": "e08-l2-a4",
+   "lesson": "e08-l2",
+   "part": "ASSESSMENT",
+   "position": 4,
+   "type": "BUILD",
+   "ms": "Kasut di bawah katil.",
+   "en": "The shoes are under the bed.",
+   "bn": "জুতা খাটের নিচে।",
+   "options": [
+    "di",
+    "bawah",
+    "katil",
+    "kasut"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Kasut di bawah katil"
+   ],
+   "why": "“Kasut di bawah katil.” means “The shoes are under the bed.”",
+   "word": "w-di-bawah"
+  },
+  {
+   "id": "e08-l2-a5",
+   "lesson": "e08-l2",
+   "part": "ASSESSMENT",
+   "position": 5,
+   "type": "TRANSLATE",
+   "ms": "Kedai itu antara bank dan kafe.",
+   "en": "The shop is between the bank and the café.",
+   "bn": "দোকানটা ব্যাংক আর ক্যাফের মাঝখানে।",
+   "options": [
+    "Orang yang berdiri itu guru saya.",
+    "Buku itu di atas meja.",
+    "Jalan ditutup. Oleh itu, kami lewat.",
+    "Kedai itu antara bank dan kafe."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Kedai itu antara bank dan kafe."
+   ],
+   "why": "“Kedai itu antara bank dan kafe.” means “The shop is between the bank and the café.”",
+   "word": "w-antara"
+  },
+  {
+   "id": "e09-l1-x1",
+   "lesson": "e09-l1",
+   "part": "EXERCISE",
+   "position": 1,
+   "type": "MATCH",
+   "ms": "",
+   "en": "Match the pairs",
+   "bn": "জোড়া মেলান",
+   "options": [
+    "w-buat",
+    "w-guna",
+    "w-ambil",
+    "w-tunggu"
+   ],
+   "optionsAreWords": true,
+   "answers": [],
+   "why": "Each Malay word now sits next to its meaning."
+  },
+  {
+   "id": "e09-l1-x2",
+   "lesson": "e09-l1",
+   "part": "EXERCISE",
+   "position": 2,
+   "type": "LISTEN_WORD",
+   "ms": "buat",
+   "en": "to do, to make",
+   "bn": "করা, বানানো",
+   "options": [
+    "w-ambil",
+    "w-beri",
+    "w-guna",
+    "w-buat"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "buat"
+   ],
+   "why": "“buat” means “to do, to make”. Example: Kakak buat kek coklat. (My older sister is making a chocolate cake.)",
+   "word": "w-buat"
+  },
+  {
+   "id": "e09-l1-x2t",
+   "lesson": "e09-l1",
+   "part": "EXERCISE",
+   "position": 2,
+   "type": "CHOOSE_MALAY",
+   "ms": "buat",
+   "en": "to do, to make",
+   "bn": "করা, বানানো",
+   "options": [
+    "w-guna",
+    "w-ambil",
+    "w-buat",
+    "w-cari"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "buat"
+   ],
+   "why": "“buat” means “to do, to make”. Example: Kakak buat kek coklat. (My older sister is making a chocolate cake.)",
+   "word": "w-buat",
+   "replaces": "e09-l1-x2"
+  },
+  {
+   "id": "e09-l1-x3",
+   "lesson": "e09-l1",
+   "part": "EXERCISE",
+   "position": 3,
+   "type": "BUILD",
+   "ms": "Dia cari kerja baharu.",
+   "en": "He is looking for a new job.",
+   "bn": "সে নতুন চাকরি খুঁজছে।",
+   "options": [
+    "kerja",
+    "baharu",
+    "dia",
+    "cari"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Dia cari kerja baharu"
+   ],
+   "why": "“Dia cari kerja baharu.” means “He is looking for a new job.”"
+  },
+  {
+   "id": "e09-l1-x4",
+   "lesson": "e09-l1",
+   "part": "EXERCISE",
+   "position": 4,
+   "type": "FILL",
+   "ms": "Saya _____ gambar pantai.",
+   "en": "I took a picture of the beach.",
+   "bn": "আমি সৈকতের ছবি তুলেছি।",
+   "options": [
+    "cari",
+    "beri",
+    "tunggu",
+    "ambil"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "ambil"
+   ],
+   "why": "“Ambil” means “to take”, and “ambil gambar” means “to take a picture”."
+  },
+  {
+   "id": "e09-l1-a1",
+   "lesson": "e09-l1",
+   "part": "ASSESSMENT",
+   "position": 1,
+   "type": "CHOOSE_MEANING",
+   "ms": "guna",
+   "en": "to use",
+   "bn": "ব্যবহার করা",
+   "options": [
+    "w-cari",
+    "w-buat",
+    "w-beri",
+    "w-guna"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "guna"
+   ],
+   "why": "“guna” means “to use”. Example: Boleh guna telefon awak? (May I use your phone?)",
+   "word": "w-guna"
+  },
+  {
+   "id": "e09-l1-a2",
+   "lesson": "e09-l1",
+   "part": "ASSESSMENT",
+   "position": 2,
+   "type": "FILL",
+   "ms": "Saya _____ gambar pantai.",
+   "en": "I took a picture of the beach.",
+   "bn": "আমি সৈকতের ছবি তুলেছি।",
+   "options": [
+    "cari",
+    "tunggu",
+    "guna",
+    "ambil"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "ambil"
+   ],
+   "why": "“ambil” means “to take”. The full sentence is: Saya ambil gambar pantai.",
+   "word": "w-ambil"
+  },
+  {
+   "id": "e09-l1-a3",
+   "lesson": "e09-l1",
+   "part": "ASSESSMENT",
+   "position": 3,
+   "type": "LISTEN_SENTENCE",
+   "ms": "Mereka tunggu bas.",
+   "en": "They are waiting for the bus.",
+   "bn": "তারা বাসের জন্য অপেক্ষা করছে।",
+   "options": [
+    "Tunggu sekejap, ya.",
+    "Bas ini penuh.",
+    "Kami tunggu di luar.",
+    "Mereka tunggu bas."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Mereka tunggu bas."
+   ],
+   "why": "“Mereka tunggu bas.” means “They are waiting for the bus.”",
+   "word": "w-tunggu"
+  },
+  {
+   "id": "e09-l1-a3t",
+   "lesson": "e09-l1",
+   "part": "ASSESSMENT",
+   "position": 3,
+   "type": "TRANSLATE",
+   "ms": "Mereka tunggu bas.",
+   "en": "They are waiting for the bus.",
+   "bn": "তারা বাসের জন্য অপেক্ষা করছে।",
+   "options": [
+    "Kami tunggu di luar.",
+    "Tunggu sekejap, ya.",
+    "Mereka tunggu bas.",
+    "Bas ini penuh."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Mereka tunggu bas."
+   ],
+   "why": "“Mereka tunggu bas.” means “They are waiting for the bus.”",
+   "word": "w-tunggu",
+   "replaces": "e09-l1-a3"
+  },
+  {
+   "id": "e09-l1-a4",
+   "lesson": "e09-l1",
+   "part": "ASSESSMENT",
+   "position": 4,
+   "type": "BUILD",
+   "ms": "Mereka tunggu bas.",
+   "en": "They are waiting for the bus.",
+   "bn": "তারা বাসের জন্য অপেক্ষা করছে।",
+   "options": [
+    "tunggu",
+    "mereka",
+    "bas"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Mereka tunggu bas"
+   ],
+   "why": "“Mereka tunggu bas.” means “They are waiting for the bus.”"
+  },
+  {
+   "id": "e09-l1-a5",
+   "lesson": "e09-l1",
+   "part": "ASSESSMENT",
+   "position": 5,
+   "type": "TRANSLATE",
+   "ms": "Dia cari kerja baharu.",
+   "en": "He is looking for a new job.",
+   "bn": "সে নতুন চাকরি খুঁজছে।",
+   "options": [
+    "Saya kerja di bandar.",
+    "Dia hantar mesej tadi.",
+    "Dia cari kerja baharu.",
+    "Dia tidak jawab telefon."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Dia cari kerja baharu."
+   ],
+   "why": "“Dia cari kerja baharu.” means “He is looking for a new job.”",
+   "word": "w-cari"
+  },
+  {
+   "id": "e09-l2-x1",
+   "lesson": "e09-l2",
+   "part": "EXERCISE",
+   "position": 1,
+   "type": "MATCH",
+   "ms": "",
+   "en": "Match the pairs",
+   "bn": "জোড়া মেলান",
+   "options": [
+    "w-jawab",
+    "w-bantu",
+    "w-tanya",
+    "w-lupa"
+   ],
+   "optionsAreWords": true,
+   "answers": [],
+   "why": "Each Malay word now sits next to its meaning."
+  },
+  {
+   "id": "e09-l2-x2",
+   "lesson": "e09-l2",
+   "part": "EXERCISE",
+   "position": 2,
+   "type": "LISTEN_WORD",
+   "ms": "jawab",
+   "en": "to answer",
+   "bn": "উত্তর দেওয়া",
+   "options": [
+    "w-lupa",
+    "w-jawab",
+    "w-bercakap",
+    "w-tanya"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "jawab"
+   ],
+   "why": "“jawab” means “to answer”. Example: Dia tidak jawab telefon. (He is not answering the phone.)",
+   "word": "w-jawab"
+  },
+  {
+   "id": "e09-l2-x2t",
+   "lesson": "e09-l2",
+   "part": "EXERCISE",
+   "position": 2,
+   "type": "CHOOSE_MALAY",
+   "ms": "jawab",
+   "en": "to answer",
+   "bn": "উত্তর দেওয়া",
+   "options": [
+    "w-ingat",
+    "w-bercakap",
+    "w-tanya",
+    "w-jawab"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "jawab"
+   ],
+   "why": "“jawab” means “to answer”. Example: Dia tidak jawab telefon. (He is not answering the phone.)",
+   "word": "w-jawab",
+   "replaces": "e09-l2-x2"
+  },
+  {
+   "id": "e09-l2-x3",
+   "lesson": "e09-l2",
+   "part": "EXERCISE",
+   "position": 3,
+   "type": "BUILD",
+   "ms": "Saya lupa kata laluan.",
+   "en": "I forgot the password.",
+   "bn": "আমি পাসওয়ার্ড ভুলে গেছি।",
+   "options": [
+    "saya",
+    "laluan",
+    "kata",
+    "lupa"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Saya lupa kata laluan"
+   ],
+   "why": "“Saya lupa kata laluan.” means “I forgot the password.”"
+  },
+  {
+   "id": "e09-l2-x4",
+   "lesson": "e09-l2",
+   "part": "EXERCISE",
+   "position": 4,
+   "type": "FILL",
+   "ms": "Saya _____ kata laluan.",
+   "en": "I forgot the password.",
+   "bn": "আমি পাসওয়ার্ড ভুলে গেছি।",
+   "options": [
+    "jawab",
+    "tanya",
+    "lupa",
+    "ingat"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "lupa"
+   ],
+   "why": "“Lupa” means “to forget”. It is the opposite of “ingat” (to remember)."
+  },
+  {
+   "id": "e09-l2-a1",
+   "lesson": "e09-l2",
+   "part": "ASSESSMENT",
+   "position": 1,
+   "type": "CHOOSE_MEANING",
+   "ms": "bantu",
+   "en": "to help",
+   "bn": "সাহায্য করা",
+   "options": [
+    "w-lupa",
+    "w-tanya",
+    "w-bercakap",
+    "w-bantu"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "bantu"
+   ],
+   "why": "“bantu” means “to help”. Example: Saya bantu ibu di dapur. (I help my mother in the kitchen.)",
+   "word": "w-bantu"
+  },
+  {
+   "id": "e09-l2-a2",
+   "lesson": "e09-l2",
+   "part": "ASSESSMENT",
+   "position": 2,
+   "type": "FILL",
+   "ms": "Boleh saya _____ sesuatu?",
+   "en": "May I ask something?",
+   "bn": "একটা কথা জিজ্ঞেস করতে পারি?",
+   "options": [
+    "lupa",
+    "tanya",
+    "jawab",
+    "bantu"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "tanya"
+   ],
+   "why": "“tanya” means “to ask”. The full sentence is: Boleh saya tanya sesuatu?",
+   "word": "w-tanya"
+  },
+  {
+   "id": "e09-l2-a3",
+   "lesson": "e09-l2",
+   "part": "ASSESSMENT",
+   "position": 3,
+   "type": "LISTEN_SENTENCE",
+   "ms": "Saya lupa kata laluan.",
+   "en": "I forgot the password.",
+   "bn": "আমি পাসওয়ার্ড ভুলে গেছি।",
+   "options": [
+    "Jiran saya baik hati.",
+    "Ini bukan beg saya.",
+    "Saya ambil gambar pantai.",
+    "Saya lupa kata laluan."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Saya lupa kata laluan."
+   ],
+   "why": "“Saya lupa kata laluan.” means “I forgot the password.”",
+   "word": "w-lupa"
+  },
+  {
+   "id": "e09-l2-a3t",
+   "lesson": "e09-l2",
+   "part": "ASSESSMENT",
+   "position": 3,
+   "type": "TRANSLATE",
+   "ms": "Saya lupa kata laluan.",
+   "en": "I forgot the password.",
+   "bn": "আমি পাসওয়ার্ড ভুলে গেছি।",
+   "options": [
+    "Alamak, telefon saya jatuh!",
+    "Boleh saya tanya sesuatu?",
+    "Majikan saya sangat adil.",
+    "Saya lupa kata laluan."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Saya lupa kata laluan."
+   ],
+   "why": "“Saya lupa kata laluan.” means “I forgot the password.”",
+   "word": "w-lupa",
+   "replaces": "e09-l2-a3"
+  },
+  {
+   "id": "e09-l2-a4",
+   "lesson": "e09-l2",
+   "part": "ASSESSMENT",
+   "position": 4,
+   "type": "BUILD",
+   "ms": "Dia tidak jawab telefon.",
+   "en": "He is not answering the phone.",
+   "bn": "সে ফোন ধরছে না।",
+   "options": [
+    "jawab",
+    "telefon",
+    "tidak",
+    "dia"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Dia tidak jawab telefon"
+   ],
+   "why": "“Dia tidak jawab telefon.” means “He is not answering the phone.”",
+   "word": "w-jawab"
+  },
+  {
+   "id": "e09-l2-a5",
+   "lesson": "e09-l2",
+   "part": "ASSESSMENT",
+   "position": 5,
+   "type": "TRANSLATE",
+   "ms": "Saya ingat nama dia.",
+   "en": "I remember her name.",
+   "bn": "আমার তার নাম মনে আছে।",
+   "options": [
+    "Saya alah kepada kacang.",
+    "Saya ingat nama dia.",
+    "Alamak, telefon saya jatuh!",
+    "Saya lupa kata laluan."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Saya ingat nama dia."
+   ],
+   "why": "“Saya ingat nama dia.” means “I remember her name.”",
+   "word": "w-ingat"
+  },
+  {
+   "id": "e10-l1-x1",
+   "lesson": "e10-l1",
+   "part": "EXERCISE",
+   "position": 1,
+   "type": "MATCH",
+   "ms": "",
+   "en": "Match the pairs",
+   "bn": "জোড়া মেলান",
+   "options": [
+    "w-sudah",
+    "w-telah",
+    "w-belum",
+    "w-sedang"
+   ],
+   "optionsAreWords": true,
+   "answers": [],
+   "why": "Each Malay word now sits next to its meaning."
+  },
+  {
+   "id": "e10-l1-x2",
+   "lesson": "e10-l1",
+   "part": "EXERCISE",
+   "position": 2,
+   "type": "LISTEN_WORD",
+   "ms": "sudah",
+   "en": "already, done",
+   "bn": "হয়ে গেছে, ইতিমধ্যে",
+   "options": [
+    "w-sudah",
+    "w-sedang",
+    "w-belum",
+    "w-masih"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "sudah"
+   ],
+   "why": "“sudah” means “already, done”. Example: Saya sudah makan. (I have already eaten.)",
+   "word": "w-sudah"
+  },
+  {
+   "id": "e10-l1-x2t",
+   "lesson": "e10-l1",
+   "part": "EXERCISE",
+   "position": 2,
+   "type": "CHOOSE_MALAY",
+   "ms": "sudah",
+   "en": "already, done",
+   "bn": "হয়ে গেছে, ইতিমধ্যে",
+   "options": [
+    "w-sedang",
+    "w-sudah",
+    "w-masih",
+    "w-belum"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "sudah"
+   ],
+   "why": "“sudah” means “already, done”. Example: Saya sudah makan. (I have already eaten.)",
+   "word": "w-sudah",
+   "replaces": "e10-l1-x2"
+  },
+  {
+   "id": "e10-l1-x3",
+   "lesson": "e10-l1",
+   "part": "EXERCISE",
+   "position": 3,
+   "type": "BUILD",
+   "ms": "Saya sudah makan.",
+   "en": "I have already eaten.",
+   "bn": "আমি খেয়ে ফেলেছি।",
+   "options": [
+    "makan",
+    "saya",
+    "sudah"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Saya sudah makan"
+   ],
+   "why": "“Saya sudah makan.” means “I have already eaten.”"
+  },
+  {
+   "id": "e10-l1-x4",
+   "lesson": "e10-l1",
+   "part": "EXERCISE",
+   "position": 4,
+   "type": "FILL",
+   "ms": "Saya _____ siap.",
+   "en": "I am not ready yet.",
+   "bn": "আমি এখনও তৈরি না।",
+   "options": [
+    "sudah",
+    "sedang",
+    "telah",
+    "belum"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "belum"
+   ],
+   "why": "“Belum” means “not yet”. Use it instead of “tidak” when the thing may still happen. “Dah makan?” “Belum.”"
+  },
+  {
+   "id": "e10-l1-a1",
+   "lesson": "e10-l1",
+   "part": "ASSESSMENT",
+   "position": 1,
+   "type": "CHOOSE_MEANING",
+   "ms": "telah",
+   "en": "already (formal)",
+   "bn": "ইতিমধ্যে (আনুষ্ঠানিক)",
+   "options": [
+    "w-telah",
+    "w-belum",
+    "w-sedang",
+    "w-masih"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "telah"
+   ],
+   "why": "“telah” means “already (formal)”. Example: Menteri telah tiba. (The minister has arrived.)",
+   "word": "w-telah"
+  },
+  {
+   "id": "e10-l1-a2",
+   "lesson": "e10-l1",
+   "part": "ASSESSMENT",
+   "position": 2,
+   "type": "FILL",
+   "ms": "Saya _____ siap.",
+   "en": "I am not ready yet.",
+   "bn": "আমি এখনও তৈরি না।",
+   "options": [
+    "telah",
+    "belum",
+    "sedang",
+    "masih"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "belum"
+   ],
+   "why": "“belum” means “not yet”. The full sentence is: Saya belum siap.",
+   "word": "w-belum"
+  },
+  {
+   "id": "e10-l1-a3",
+   "lesson": "e10-l1",
+   "part": "ASSESSMENT",
+   "position": 3,
+   "type": "LISTEN_SENTENCE",
+   "ms": "Ali sedang mandi.",
+   "en": "Ali is taking a shower.",
+   "bn": "আলি গোসল করছে।",
+   "options": [
+    "Hujan masih turun.",
+    "Tadi Ali telefon.",
+    "Jangan pandu laju.",
+    "Ali sedang mandi."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Ali sedang mandi."
+   ],
+   "why": "“Ali sedang mandi.” means “Ali is taking a shower.”",
+   "word": "w-sedang"
+  },
+  {
+   "id": "e10-l1-a3t",
+   "lesson": "e10-l1",
+   "part": "ASSESSMENT",
+   "position": 3,
+   "type": "TRANSLATE",
+   "ms": "Ali sedang mandi.",
+   "en": "Ali is taking a shower.",
+   "bn": "আলি গোসল করছে।",
+   "options": [
+    "Tadi Ali telefon.",
+    "Hujan sudah berhenti.",
+    "Stesen itu dekat.",
+    "Ali sedang mandi."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Ali sedang mandi."
+   ],
+   "why": "“Ali sedang mandi.” means “Ali is taking a shower.”",
+   "word": "w-sedang",
+   "replaces": "e10-l1-a3"
+  },
+  {
+   "id": "e10-l1-a4",
+   "lesson": "e10-l1",
+   "part": "ASSESSMENT",
+   "position": 4,
+   "type": "BUILD",
+   "ms": "Ali sedang mandi.",
+   "en": "Ali is taking a shower.",
+   "bn": "আলি গোসল করছে।",
+   "options": [
+    "sedang",
+    "mandi",
+    "Ali"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Ali sedang mandi"
+   ],
+   "why": "“Ali sedang mandi.” means “Ali is taking a shower.”"
+  },
+  {
+   "id": "e10-l1-a5",
+   "lesson": "e10-l1",
+   "part": "ASSESSMENT",
+   "position": 5,
+   "type": "TRANSLATE",
+   "ms": "Hujan masih turun.",
+   "en": "It is still raining.",
+   "bn": "এখনও বৃষ্টি পড়ছে।",
+   "options": [
+    "Hujan masih turun.",
+    "Saya turun di Ipoh.",
+    "Hujan sudah berhenti.",
+    "Kalau hujan, kita batalkan."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Hujan masih turun."
+   ],
+   "why": "“Hujan masih turun.” means “It is still raining.”",
+   "word": "w-masih"
+  },
+  {
+   "id": "e10-l2-x1",
+   "lesson": "e10-l2",
+   "part": "EXERCISE",
+   "position": 1,
+   "type": "MATCH",
+   "ms": "",
+   "en": "Match the pairs",
+   "bn": "জোড়া মেলান",
+   "options": [
+    "w-tadi",
+    "w-nanti",
+    "w-selepas",
+    "w-dahulu"
+   ],
+   "optionsAreWords": true,
+   "answers": [],
+   "why": "Each Malay word now sits next to its meaning."
+  },
+  {
+   "id": "e10-l2-x2",
+   "lesson": "e10-l2",
+   "part": "EXERCISE",
+   "position": 2,
+   "type": "LISTEN_WORD",
+   "ms": "tadi",
+   "en": "just now, earlier",
+   "bn": "একটু আগে",
+   "options": [
+    "w-tadi",
+    "w-dahulu",
+    "w-akan",
+    "w-selepas"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "tadi"
+   ],
+   "why": "“tadi” means “just now, earlier”. Example: Tadi Ali telefon. (Ali called just now.)",
+   "word": "w-tadi"
+  },
+  {
+   "id": "e10-l2-x2t",
+   "lesson": "e10-l2",
+   "part": "EXERCISE",
+   "position": 2,
+   "type": "CHOOSE_MALAY",
+   "ms": "tadi",
+   "en": "just now, earlier",
+   "bn": "একটু আগে",
+   "options": [
+    "w-tadi",
+    "w-selepas",
+    "w-sebelum",
+    "w-akan"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "tadi"
+   ],
+   "why": "“tadi” means “just now, earlier”. Example: Tadi Ali telefon. (Ali called just now.)",
+   "word": "w-tadi",
+   "replaces": "e10-l2-x2"
+  },
+  {
+   "id": "e10-l2-x3",
+   "lesson": "e10-l2",
+   "part": "EXERCISE",
+   "position": 3,
+   "type": "BUILD",
+   "ms": "Kami akan pindah.",
+   "en": "We will move.",
+   "bn": "আমরা বাসা বদলাব।",
+   "options": [
+    "pindah",
+    "kami",
+    "akan"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Kami akan pindah"
+   ],
+   "why": "“Kami akan pindah.” means “We will move.”"
+  },
+  {
+   "id": "e10-l2-x4",
+   "lesson": "e10-l2",
+   "part": "EXERCISE",
+   "position": 4,
+   "type": "FILL",
+   "ms": "Basuh tangan _____ makan.",
+   "en": "Wash your hands before eating.",
+   "bn": "খাওয়ার আগে হাত ধোও।",
+   "options": [
+    "nanti",
+    "sebelum",
+    "tadi",
+    "selepas"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "sebelum"
+   ],
+   "why": "“Sebelum” means “before”, and “selepas” means “after”."
+  },
+  {
+   "id": "e10-l2-a1",
+   "lesson": "e10-l2",
+   "part": "ASSESSMENT",
+   "position": 1,
+   "type": "CHOOSE_MEANING",
+   "ms": "nanti",
+   "en": "later",
+   "bn": "পরে",
+   "options": [
+    "w-akan",
+    "w-tadi",
+    "w-sebelum",
+    "w-nanti"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "nanti"
+   ],
+   "why": "“nanti” means “later”. Example: Saya telefon nanti. (I will call later.)",
+   "word": "w-nanti"
+  },
+  {
+   "id": "e10-l2-a2",
+   "lesson": "e10-l2",
+   "part": "ASSESSMENT",
+   "position": 2,
+   "type": "FILL",
+   "ms": "Kita jumpa _____ kelas.",
+   "en": "We will meet after class.",
+   "bn": "আমরা ক্লাসের পরে দেখা করব।",
+   "options": [
+    "akan",
+    "tadi",
+    "selepas",
+    "dahulu"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "selepas"
+   ],
+   "why": "“selepas” means “after”. The full sentence is: Kita jumpa selepas kelas.",
+   "word": "w-selepas"
+  },
+  {
+   "id": "e10-l2-a3",
+   "lesson": "e10-l2",
+   "part": "ASSESSMENT",
+   "position": 3,
+   "type": "LISTEN_SENTENCE",
+   "ms": "Dahulu saya tinggal di Melaka.",
+   "en": "I used to live in Melaka.",
+   "bn": "আগে আমি মেলাকায় থাকতাম।",
+   "options": [
+    "Saya bantu ibu di dapur.",
+    "Saya turun di Ipoh.",
+    "Dahulu saya tinggal di Melaka.",
+    "Pejabat saya di tingkat lima."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Dahulu saya tinggal di Melaka."
+   ],
+   "why": "“Dahulu saya tinggal di Melaka.” means “I used to live in Melaka.”",
+   "word": "w-dahulu"
+  },
+  {
+   "id": "e10-l2-a3t",
+   "lesson": "e10-l2",
+   "part": "ASSESSMENT",
+   "position": 3,
+   "type": "TRANSLATE",
+   "ms": "Dahulu saya tinggal di Melaka.",
+   "en": "I used to live in Melaka.",
+   "bn": "আগে আমি মেলাকায় থাকতাম।",
+   "options": [
+    "Pejabat saya di tingkat lima.",
+    "Saya kerja di bandar.",
+    "Dahulu saya tinggal di Melaka.",
+    "Saya bantu ibu di dapur."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Dahulu saya tinggal di Melaka."
+   ],
+   "why": "“Dahulu saya tinggal di Melaka.” means “I used to live in Melaka.”",
+   "word": "w-dahulu",
+   "replaces": "e10-l2-a3"
+  },
+  {
+   "id": "e10-l2-a4",
+   "lesson": "e10-l2",
+   "part": "ASSESSMENT",
+   "position": 4,
+   "type": "CHOOSE_MALAY",
+   "ms": "akan",
+   "en": "will",
+   "bn": "হবে (ভবিষ্যৎ)",
+   "options": [
+    "w-dahulu",
+    "w-tadi",
+    "w-nanti",
+    "w-akan"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "akan"
+   ],
+   "why": "“akan” means “will”. Example: Kami akan pindah. (We will move.)",
+   "word": "w-akan"
+  },
+  {
+   "id": "e10-l2-a5",
+   "lesson": "e10-l2",
+   "part": "ASSESSMENT",
+   "position": 5,
+   "type": "TRANSLATE",
+   "ms": "Basuh tangan sebelum makan.",
+   "en": "Wash your hands before eating.",
+   "bn": "খাওয়ার আগে হাত ধোও।",
+   "options": [
+    "Dia cari kerja baharu.",
+    "Mak cik bawa buah tangan dari Kelantan.",
+    "Basuh tangan sebelum makan.",
+    "Saya sudah makan."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Basuh tangan sebelum makan."
+   ],
+   "why": "“Basuh tangan sebelum makan.” means “Wash your hands before eating.”",
+   "word": "w-sebelum"
+  },
+  {
+   "id": "e11-l1-x1",
+   "lesson": "e11-l1",
+   "part": "EXERCISE",
+   "position": 1,
+   "type": "MATCH",
+   "ms": "",
+   "en": "Match the pairs",
+   "bn": "জোড়া মেলান",
+   "options": [
+    "w-salah",
+    "w-tidak-pernah",
+    "w-tak",
+    "w-jangan"
+   ],
+   "optionsAreWords": true,
+   "answers": [],
+   "why": "Each Malay word now sits next to its meaning."
+  },
+  {
+   "id": "e11-l1-x2",
+   "lesson": "e11-l1",
+   "part": "EXERCISE",
+   "position": 2,
+   "type": "LISTEN_WORD",
+   "ms": "salah",
+   "en": "wrong",
+   "bn": "ভুল",
+   "options": [
+    "w-jangan",
+    "w-betul",
+    "w-tidak-pernah",
+    "w-salah"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "salah"
+   ],
+   "why": "“salah” means “wrong”. Example: Nombor ini salah. (This number is wrong.)",
+   "word": "w-salah"
+  },
+  {
+   "id": "e11-l1-x2t",
+   "lesson": "e11-l1",
+   "part": "EXERCISE",
+   "position": 2,
+   "type": "CHOOSE_MALAY",
+   "ms": "salah",
+   "en": "wrong",
+   "bn": "ভুল",
+   "options": [
+    "w-salah",
+    "w-bukan",
+    "w-jangan",
+    "w-tidak-pernah"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "salah"
+   ],
+   "why": "“salah” means “wrong”. Example: Nombor ini salah. (This number is wrong.)",
+   "word": "w-salah",
+   "replaces": "e11-l1-x2"
+  },
+  {
+   "id": "e11-l1-x3",
+   "lesson": "e11-l1",
+   "part": "EXERCISE",
+   "position": 3,
+   "type": "BUILD",
+   "ms": "Ini bukan beg saya.",
+   "en": "This is not my bag.",
+   "bn": "এটা আমার ব্যাগ নয়।",
+   "options": [
+    "beg",
+    "bukan",
+    "saya",
+    "ini"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Ini bukan beg saya"
+   ],
+   "why": "“Ini bukan beg saya.” means “This is not my bag.”"
+  },
+  {
+   "id": "e11-l1-x4",
+   "lesson": "e11-l1",
+   "part": "EXERCISE",
+   "position": 4,
+   "type": "FILL",
+   "ms": "Ini _____ kopi.",
+   "en": "This is not coffee.",
+   "bn": "এটা কফি নয়।",
+   "options": [
+    "tidak",
+    "bukan",
+    "belum",
+    "jangan"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "bukan"
+   ],
+   "why": "“Kopi” is a thing, a noun, so “not” is “bukan”. “Tidak” goes before verbs and describing words."
+  },
+  {
+   "id": "e11-l1-a1",
+   "lesson": "e11-l1",
+   "part": "ASSESSMENT",
+   "position": 1,
+   "type": "CHOOSE_MEANING",
+   "ms": "tidak pernah",
+   "en": "never",
+   "bn": "কখনও না",
+   "options": [
+    "w-tak",
+    "w-salah",
+    "w-betul",
+    "w-tidak-pernah"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "tidak pernah"
+   ],
+   "why": "“tidak pernah” means “never”. Example: Saya tidak pernah lewat. (I am never late.)",
+   "word": "w-tidak-pernah"
+  },
+  {
+   "id": "e11-l1-a2",
+   "lesson": "e11-l1",
+   "part": "ASSESSMENT",
+   "position": 2,
+   "type": "FILL",
+   "ms": "Saya _____ tahu.",
+   "en": "I do not know.",
+   "bn": "আমি জানি না।",
+   "options": [
+    "betul",
+    "tidak pernah",
+    "tak",
+    "jangan"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "tak"
+   ],
+   "why": "“tak” means “not (everyday)”. The full sentence is: Saya tak tahu.",
+   "word": "w-tak"
+  },
+  {
+   "id": "e11-l1-a3",
+   "lesson": "e11-l1",
+   "part": "ASSESSMENT",
+   "position": 3,
+   "type": "LISTEN_SENTENCE",
+   "ms": "Jangan risau.",
+   "en": "Do not worry.",
+   "bn": "চিন্তা কোরো না।",
+   "options": [
+    "Awak sihat?",
+    "Jangan pandu laju.",
+    "Jangan risau.",
+    "Jangan lewat lagi!"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Jangan risau."
+   ],
+   "why": "“Jangan risau.” means “Do not worry.”",
+   "word": "w-jangan"
+  },
+  {
+   "id": "e11-l1-a3t",
+   "lesson": "e11-l1",
+   "part": "ASSESSMENT",
+   "position": 3,
+   "type": "TRANSLATE",
+   "ms": "Jangan risau.",
+   "en": "Do not worry.",
+   "bn": "চিন্তা কোরো না।",
+   "options": [
+    "Jangan risau.",
+    "Jangan pandu laju.",
+    "Jangan lewat lagi!",
+    "Ini kecemasan!"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Jangan risau."
+   ],
+   "why": "“Jangan risau.” means “Do not worry.”",
+   "word": "w-jangan",
+   "replaces": "e11-l1-a3"
+  },
+  {
+   "id": "e11-l1-a4",
+   "lesson": "e11-l1",
+   "part": "ASSESSMENT",
+   "position": 4,
+   "type": "BUILD",
+   "ms": "Nombor ini salah.",
+   "en": "This number is wrong.",
+   "bn": "এই নম্বরটা ভুল।",
+   "options": [
+    "nombor",
+    "salah",
+    "ini"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Nombor ini salah"
+   ],
+   "why": "“Nombor ini salah.” means “This number is wrong.”",
+   "word": "w-salah"
+  },
+  {
+   "id": "e11-l1-a5",
+   "lesson": "e11-l1",
+   "part": "ASSESSMENT",
+   "position": 5,
+   "type": "TRANSLATE",
+   "ms": "Ini bukan beg saya.",
+   "en": "This is not my bag.",
+   "bn": "এটা আমার ব্যাগ নয়।",
+   "options": [
+    "Saya penat hari ini.",
+    "Saya malas memasak hari ini.",
+    "Orang itu curi beg saya.",
+    "Ini bukan beg saya."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Ini bukan beg saya."
+   ],
+   "why": "“Ini bukan beg saya.” means “This is not my bag.”",
+   "word": "w-bukan"
+  },
+  {
+   "id": "e11-l2-x1",
+   "lesson": "e11-l2",
+   "part": "EXERCISE",
+   "position": 1,
+   "type": "MATCH",
+   "ms": "",
+   "en": "Match the pairs",
+   "bn": "জোড়া মেলান",
+   "options": [
+    "w-minta-maaf",
+    "w-lain-kali",
+    "w-sibuk",
+    "w-mungkin"
+   ],
+   "optionsAreWords": true,
+   "answers": [],
+   "why": "Each Malay word now sits next to its meaning."
+  },
+  {
+   "id": "e11-l2-x2",
+   "lesson": "e11-l2",
+   "part": "EXERCISE",
+   "position": 2,
+   "type": "LISTEN_WORD",
+   "ms": "minta maaf",
+   "en": "to apologize",
+   "bn": "ক্ষমা চাওয়া",
+   "options": [
+    "w-tak-payah",
+    "w-sibuk",
+    "w-minta-maaf",
+    "w-lain-kali"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "minta maaf"
+   ],
+   "why": "“minta maaf” means “to apologize”. Example: Saya minta maaf. (I apologize.)",
+   "word": "w-minta-maaf"
+  },
+  {
+   "id": "e11-l2-x2t",
+   "lesson": "e11-l2",
+   "part": "EXERCISE",
+   "position": 2,
+   "type": "CHOOSE_MALAY",
+   "ms": "minta maaf",
+   "en": "to apologize",
+   "bn": "ক্ষমা চাওয়া",
+   "options": [
+    "w-mungkin",
+    "w-lain-kali",
+    "w-tak-payah",
+    "w-minta-maaf"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "minta maaf"
+   ],
+   "why": "“minta maaf” means “to apologize”. Example: Saya minta maaf. (I apologize.)",
+   "word": "w-minta-maaf",
+   "replaces": "e11-l2-x2"
+  },
+  {
+   "id": "e11-l2-x3",
+   "lesson": "e11-l2",
+   "part": "EXERCISE",
+   "position": 3,
+   "type": "BUILD",
+   "ms": "Saya minta maaf.",
+   "en": "I apologize.",
+   "bn": "আমি ক্ষমা চাইছি।",
+   "options": [
+    "minta",
+    "maaf",
+    "saya"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Saya minta maaf"
+   ],
+   "why": "“Saya minta maaf.” means “I apologize.”",
+   "word": "w-minta-maaf"
+  },
+  {
+   "id": "e11-l2-x4",
+   "lesson": "e11-l2",
+   "part": "EXERCISE",
+   "position": 4,
+   "type": "FILL",
+   "ms": "_____ dia sakit.",
+   "en": "Maybe he is ill.",
+   "bn": "হয়তো সে অসুস্থ।",
+   "options": [
+    "Mungkin",
+    "Lain kali",
+    "Tak payah",
+    "Jangan"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Mungkin"
+   ],
+   "why": "“Mungkin” means “maybe”. “Barangkali” has the same meaning and sounds a little more formal."
+  },
+  {
+   "id": "e11-l2-a1",
+   "lesson": "e11-l2",
+   "part": "ASSESSMENT",
+   "position": 1,
+   "type": "CHOOSE_MEANING",
+   "ms": "lain kali",
+   "en": "another time",
+   "bn": "অন্য সময়",
+   "options": [
+    "w-tak-payah",
+    "w-sibuk",
+    "w-minta-maaf",
+    "w-lain-kali"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "lain kali"
+   ],
+   "why": "“lain kali” means “another time”. Example: Lain kali kita pergi bersama. (Another time we will go together.)",
+   "word": "w-lain-kali"
+  },
+  {
+   "id": "e11-l2-a2",
+   "lesson": "e11-l2",
+   "part": "ASSESSMENT",
+   "position": 2,
+   "type": "FILL",
+   "ms": "Maaf, saya _____ esok.",
+   "en": "Sorry, I am busy tomorrow.",
+   "bn": "দুঃখিত, কাল আমি ব্যস্ত।",
+   "options": [
+    "tak payah",
+    "mungkin",
+    "sibuk",
+    "minta maaf"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "sibuk"
+   ],
+   "why": "“sibuk” means “busy”. The full sentence is: Maaf, saya sibuk esok.",
+   "word": "w-sibuk"
+  },
+  {
+   "id": "e11-l2-a3",
+   "lesson": "e11-l2",
+   "part": "ASSESSMENT",
+   "position": 3,
+   "type": "LISTEN_SENTENCE",
+   "ms": "Mungkin dia sakit.",
+   "en": "Maybe he is ill.",
+   "bn": "হয়তো সে অসুস্থ।",
+   "options": [
+    "Dia cari kerja baharu.",
+    "Dia tidak jawab telefon.",
+    "Dia hantar mesej tadi.",
+    "Mungkin dia sakit."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Mungkin dia sakit."
+   ],
+   "why": "“Mungkin dia sakit.” means “Maybe he is ill.”",
+   "word": "w-mungkin"
+  },
+  {
+   "id": "e11-l2-a3t",
+   "lesson": "e11-l2",
+   "part": "ASSESSMENT",
+   "position": 3,
+   "type": "TRANSLATE",
+   "ms": "Mungkin dia sakit.",
+   "en": "Maybe he is ill.",
+   "bn": "হয়তো সে অসুস্থ।",
+   "options": [
+    "Dia tidak jawab telefon.",
+    "Mungkin dia sakit.",
+    "Saya ingat nama dia.",
+    "Dia hantar mesej tadi."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Mungkin dia sakit."
+   ],
+   "why": "“Mungkin dia sakit.” means “Maybe he is ill.”",
+   "word": "w-mungkin",
+   "replaces": "e11-l2-a3"
+  },
+  {
+   "id": "e11-l2-a4",
+   "lesson": "e11-l2",
+   "part": "ASSESSMENT",
+   "position": 4,
+   "type": "BUILD",
+   "ms": "Tak payah bayar.",
+   "en": "There is no need to pay.",
+   "bn": "দাম দেওয়ার দরকার নেই।",
+   "options": [
+    "bayar",
+    "tak",
+    "payah"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Tak payah bayar"
+   ],
+   "why": "“Tak payah bayar.” means “There is no need to pay.”",
+   "word": "w-tak-payah"
+  },
+  {
+   "id": "e11-l2-a5",
+   "lesson": "e11-l2",
+   "part": "ASSESSMENT",
+   "position": 5,
+   "type": "TRANSLATE",
+   "ms": "Tak payah bayar.",
+   "en": "There is no need to pay.",
+   "bn": "দাম দেওয়ার দরকার নেই।",
+   "options": [
+    "Tak payah bayar.",
+    "Saya tak tahu.",
+    "Saya tak kisah, pilihlah.",
+    "Hujan masih turun."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Tak payah bayar."
+   ],
+   "why": "“Tak payah bayar.” means “There is no need to pay.”",
+   "word": "w-tak-payah"
+  },
+  {
+   "id": "e12-l1-x1",
+   "lesson": "e12-l1",
+   "part": "EXERCISE",
+   "position": 1,
+   "type": "MATCH",
+   "ms": "",
+   "en": "Match the pairs",
+   "bn": "জোড়া মেলান",
+   "options": [
+    "w-seronok",
+    "w-penat",
+    "w-hujung-minggu",
+    "w-sihat"
+   ],
+   "optionsAreWords": true,
+   "answers": [],
+   "why": "Each Malay word now sits next to its meaning."
+  },
+  {
+   "id": "e12-l1-x2",
+   "lesson": "e12-l1",
+   "part": "EXERCISE",
+   "position": 2,
+   "type": "LISTEN_WORD",
+   "ms": "seronok",
+   "en": "fun, enjoyable",
+   "bn": "মজার, আনন্দের",
+   "options": [
+    "w-seronok",
+    "w-hujung-minggu",
+    "w-sihat",
+    "w-cuaca"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "seronok"
+   ],
+   "why": "“seronok” means “fun, enjoyable”. Example: Percutian kami seronok. (Our holiday was fun.)",
+   "word": "w-seronok"
+  },
+  {
+   "id": "e12-l1-x2t",
+   "lesson": "e12-l1",
+   "part": "EXERCISE",
+   "position": 2,
+   "type": "CHOOSE_MALAY",
+   "ms": "seronok",
+   "en": "fun, enjoyable",
+   "bn": "মজার, আনন্দের",
+   "options": [
+    "w-hujan",
+    "w-hujung-minggu",
+    "w-cuaca",
+    "w-seronok"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "seronok"
+   ],
+   "why": "“seronok” means “fun, enjoyable”. Example: Percutian kami seronok. (Our holiday was fun.)",
+   "word": "w-seronok",
+   "replaces": "e12-l1-x2"
+  },
+  {
+   "id": "e12-l1-x3",
+   "lesson": "e12-l1",
+   "part": "EXERCISE",
+   "position": 3,
+   "type": "BUILD",
+   "ms": "Percutian kami seronok.",
+   "en": "Our holiday was fun.",
+   "bn": "আমাদের ছুটিটা মজার ছিল।",
+   "options": [
+    "seronok",
+    "kami",
+    "percutian"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Percutian kami seronok"
+   ],
+   "why": "“Percutian kami seronok.” means “Our holiday was fun.”",
+   "word": "w-seronok"
+  },
+  {
+   "id": "e12-l1-x4",
+   "lesson": "e12-l1",
+   "part": "EXERCISE",
+   "position": 4,
+   "type": "FILL",
+   "ms": "Saya _____ hari ini.",
+   "en": "I am tired today.",
+   "bn": "আজ আমি ক্লান্ত।",
+   "options": [
+    "hujan",
+    "penat",
+    "seronok",
+    "sihat"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "penat"
+   ],
+   "why": "“Penat” means “tired”. In formal Malay you may also see “letih”."
+  },
+  {
+   "id": "e12-l1-a1",
+   "lesson": "e12-l1",
+   "part": "ASSESSMENT",
+   "position": 1,
+   "type": "CHOOSE_MEANING",
+   "ms": "penat",
+   "en": "tired",
+   "bn": "ক্লান্ত",
+   "options": [
+    "w-sihat",
+    "w-cuaca",
+    "w-penat",
+    "w-hujan"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "penat"
+   ],
+   "why": "“penat” means “tired”. Example: Saya penat hari ini. (I am tired today.)",
+   "word": "w-penat"
+  },
+  {
+   "id": "e12-l1-a2",
+   "lesson": "e12-l1",
+   "part": "ASSESSMENT",
+   "position": 2,
+   "type": "FILL",
+   "ms": "_____ ini saya lapang.",
+   "en": "I am free this weekend.",
+   "bn": "এই সপ্তাহান্তে আমি ফ্রি আছি।",
+   "options": [
+    "Hujan",
+    "Sihat",
+    "Hujung minggu",
+    "Seronok"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Hujung minggu"
+   ],
+   "why": "“hujung minggu” means “weekend”. The full sentence is: Hujung minggu ini saya lapang.",
+   "word": "w-hujung-minggu"
+  },
+  {
+   "id": "e12-l1-a3",
+   "lesson": "e12-l1",
+   "part": "ASSESSMENT",
+   "position": 3,
+   "type": "LISTEN_SENTENCE",
+   "ms": "Awak sihat?",
+   "en": "Are you well?",
+   "bn": "তুমি সুস্থ আছ?",
+   "options": [
+    "Saya jemput awak pukul lapan.",
+    "Boleh guna telefon awak?",
+    "Awak sihat?",
+    "Apa sebab awak berhenti kerja?"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Awak sihat?"
+   ],
+   "why": "“Awak sihat?” means “Are you well?”",
+   "word": "w-sihat"
+  },
+  {
+   "id": "e12-l1-a3t",
+   "lesson": "e12-l1",
+   "part": "ASSESSMENT",
+   "position": 3,
+   "type": "TRANSLATE",
+   "ms": "Awak sihat?",
+   "en": "Are you well?",
+   "bn": "তুমি সুস্থ আছ?",
+   "options": [
+    "Apa sebab awak berhenti kerja?",
+    "Terima kasih atas cadangan awak.",
+    "Boleh guna telefon awak?",
+    "Awak sihat?"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Awak sihat?"
+   ],
+   "why": "“Awak sihat?” means “Are you well?”",
+   "word": "w-sihat",
+   "replaces": "e12-l1-a3"
+  },
+  {
+   "id": "e12-l1-a4",
+   "lesson": "e12-l1",
+   "part": "ASSESSMENT",
+   "position": 4,
+   "type": "CHOOSE_MALAY",
+   "ms": "hujan",
+   "en": "rain, to rain",
+   "bn": "বৃষ্টি",
+   "options": [
+    "w-sihat",
+    "w-hujung-minggu",
+    "w-hujan",
+    "w-cuaca"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "hujan"
+   ],
+   "why": "“hujan” means “rain, to rain”. Example: Hujan sudah berhenti. (The rain has stopped.)",
+   "word": "w-hujan"
+  },
+  {
+   "id": "e12-l1-a5",
+   "lesson": "e12-l1",
+   "part": "ASSESSMENT",
+   "position": 5,
+   "type": "TRANSLATE",
+   "ms": "Cuaca hari ini baik.",
+   "en": "The weather is good today.",
+   "bn": "আজ আবহাওয়া ভালো।",
+   "options": [
+    "Saya penat hari ini.",
+    "Saya malas memasak hari ini.",
+    "Tawaran ini sampai hari Ahad sahaja.",
+    "Cuaca hari ini baik."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Cuaca hari ini baik."
+   ],
+   "why": "“Cuaca hari ini baik.” means “The weather is good today.”",
+   "word": "w-cuaca"
+  },
+  {
+   "id": "e12-l2-x1",
+   "lesson": "e12-l2",
+   "part": "EXERCISE",
+   "position": 1,
+   "type": "MATCH",
+   "ms": "",
+   "en": "Match the pairs",
+   "bn": "জোড়া মেলান",
+   "options": [
+    "w-lewat",
+    "w-jemput",
+    "w-datang",
+    "w-ikut"
+   ],
+   "optionsAreWords": true,
+   "answers": [],
+   "why": "Each Malay word now sits next to its meaning."
+  },
+  {
+   "id": "e12-l2-x2",
+   "lesson": "e12-l2",
+   "part": "EXERCISE",
+   "position": 2,
+   "type": "LISTEN_WORD",
+   "ms": "lewat",
+   "en": "late",
+   "bn": "দেরি",
+   "options": [
+    "w-mesej",
+    "w-lewat",
+    "w-jom",
+    "w-jemput"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "lewat"
+   ],
+   "why": "“lewat” means “late”. Example: Jangan lewat lagi! (Do not be late again!)",
+   "word": "w-lewat"
+  },
+  {
+   "id": "e12-l2-x2t",
+   "lesson": "e12-l2",
+   "part": "EXERCISE",
+   "position": 2,
+   "type": "CHOOSE_MALAY",
+   "ms": "lewat",
+   "en": "late",
+   "bn": "দেরি",
+   "options": [
+    "w-jom",
+    "w-mesej",
+    "w-ikut",
+    "w-lewat"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "lewat"
+   ],
+   "why": "“lewat” means “late”. Example: Jangan lewat lagi! (Do not be late again!)",
+   "word": "w-lewat",
+   "replaces": "e12-l2-x2"
+  },
+  {
+   "id": "e12-l2-x3",
+   "lesson": "e12-l2",
+   "part": "EXERCISE",
+   "position": 3,
+   "type": "BUILD",
+   "ms": "Jom pergi pantai!",
+   "en": "Let's go to the beach!",
+   "bn": "চলো সৈকতে যাই!",
+   "options": [
+    "pergi",
+    "pantai",
+    "jom"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Jom pergi pantai"
+   ],
+   "why": "“Jom pergi pantai!” means “Let's go to the beach!”"
+  },
+  {
+   "id": "e12-l2-x4",
+   "lesson": "e12-l2",
+   "part": "EXERCISE",
+   "position": 4,
+   "type": "FILL",
+   "ms": "_____ pergi pantai!",
+   "en": "Let's go to the beach!",
+   "bn": "চলো সৈকতে যাই!",
+   "options": [
+    "Jemput",
+    "Ikut",
+    "Jom",
+    "Datang"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Jom"
+   ],
+   "why": "“Jom” means “let's”. It invites someone to do something together with you."
+  },
+  {
+   "id": "e12-l2-a1",
+   "lesson": "e12-l2",
+   "part": "ASSESSMENT",
+   "position": 1,
+   "type": "CHOOSE_MEANING",
+   "ms": "jemput",
+   "en": "to invite, to pick up",
+   "bn": "দাওয়াত দেওয়া, নিতে আসা",
+   "options": [
+    "w-jemput",
+    "w-mesej",
+    "w-lewat",
+    "w-datang"
+   ],
+   "optionsAreWords": true,
+   "answers": [
+    "jemput"
+   ],
+   "why": "“jemput” means “to invite, to pick up”. Example: Saya jemput awak pukul lapan. (I will pick you up at eight.)",
+   "word": "w-jemput"
+  },
+  {
+   "id": "e12-l2-a2",
+   "lesson": "e12-l2",
+   "part": "ASSESSMENT",
+   "position": 2,
+   "type": "FILL",
+   "ms": "Ramai kawan _____ semalam.",
+   "en": "Many friends came yesterday.",
+   "bn": "গতকাল অনেক বন্ধু এসেছিল।",
+   "options": [
+    "datang",
+    "mesej",
+    "lewat",
+    "jom"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "datang"
+   ],
+   "why": "“datang” means “to come”. The full sentence is: Ramai kawan datang semalam.",
+   "word": "w-datang"
+  },
+  {
+   "id": "e12-l2-a3",
+   "lesson": "e12-l2",
+   "part": "ASSESSMENT",
+   "position": 3,
+   "type": "LISTEN_SENTENCE",
+   "ms": "Adik mahu ikut kami.",
+   "en": "My younger brother wants to come with us.",
+   "bn": "ছোট ভাই আমাদের সাথে যেতে চায়।",
+   "options": [
+    "Percutian kami seronok.",
+    "Adik mahu ikut kami.",
+    "Kami akan pindah.",
+    "Kami tunggu di luar."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Adik mahu ikut kami."
+   ],
+   "why": "“Adik mahu ikut kami.” means “My younger brother wants to come with us.”",
+   "word": "w-ikut"
+  },
+  {
+   "id": "e12-l2-a3t",
+   "lesson": "e12-l2",
+   "part": "ASSESSMENT",
+   "position": 3,
+   "type": "TRANSLATE",
+   "ms": "Adik mahu ikut kami.",
+   "en": "My younger brother wants to come with us.",
+   "bn": "ছোট ভাই আমাদের সাথে যেতে চায়।",
+   "options": [
+    "Kami akan pindah.",
+    "Kami besar hati menerima anda.",
+    "Kami tunggu di luar.",
+    "Adik mahu ikut kami."
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Adik mahu ikut kami."
+   ],
+   "why": "“Adik mahu ikut kami.” means “My younger brother wants to come with us.”",
+   "word": "w-ikut",
+   "replaces": "e12-l2-a3"
+  },
+  {
+   "id": "e12-l2-a4",
+   "lesson": "e12-l2",
+   "part": "ASSESSMENT",
+   "position": 4,
+   "type": "BUILD",
+   "ms": "Adik mahu ikut kami.",
+   "en": "My younger brother wants to come with us.",
+   "bn": "ছোট ভাই আমাদের সাথে যেতে চায়।",
+   "options": [
+    "kami",
+    "mahu",
+    "adik",
+    "ikut"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Adik mahu ikut kami"
+   ],
+   "why": "“Adik mahu ikut kami.” means “My younger brother wants to come with us.”"
+  },
+  {
+   "id": "e12-l2-a5",
+   "lesson": "e12-l2",
+   "part": "ASSESSMENT",
+   "position": 5,
+   "type": "TRANSLATE",
+   "ms": "Jom pergi pantai!",
+   "en": "Let's go to the beach!",
+   "bn": "চলো সৈকতে যাই!",
+   "options": [
+    "Saya ambil gambar pantai.",
+    "Lebih baik kita pergi awal.",
+    "Ibu pergi ke pasar.",
+    "Jom pergi pantai!"
+   ],
+   "optionsAreWords": false,
+   "answers": [
+    "Jom pergi pantai!"
+   ],
+   "why": "“Jom pergi pantai!” means “Let's go to the beach!”",
+   "word": "w-jom"
+  }
+ ]
+}

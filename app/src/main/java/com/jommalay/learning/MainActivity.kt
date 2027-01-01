@@ -8,28 +8,30 @@ import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.activity.viewModels
 import androidx.compose.foundation.isSystemInDarkTheme
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.getValue
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import com.jommalay.learning.presentation.LocalSettings
 import com.jommalay.learning.presentation.navigation.JomMalayRoot
 import com.jommalay.learning.presentation.theme.JomMalayTheme
 
 class MainActivity : ComponentActivity() {
 
     private val container by lazy { (application as JomMalayApp).container }
-    private val viewModel: MainViewModel by viewModels { MainViewModel.factory(container.settingsStore) }
+    private val viewModel: MainViewModel by viewModels { MainViewModel.factory(container) }
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         // After a recreation the theme is already known, so the bars start with the right icons.
-        viewModel.themeMode.value?.let { mode -> styleSystemBars(mode.isDark(isPhoneDark())) } ?: enableEdgeToEdge()
+        viewModel.settings.value?.let { styleSystemBars(it.themeMode.isDark(isPhoneDark())) } ?: enableEdgeToEdge()
 
         setContent {
-            // Null for a few milliseconds while the saved theme is read. Drawing nothing until
-            // then avoids a flash of the wrong theme.
-            val savedMode by viewModel.themeMode.collectAsStateWithLifecycle()
-            val themeMode = savedMode ?: return@setContent
-            val dark = themeMode.isDark(phoneIsDark = isSystemInDarkTheme())
+            // Null for a moment while settings and lessons are loaded. Drawing nothing until then
+            // avoids a flash of the wrong theme or an empty screen.
+            val saved by viewModel.settings.collectAsStateWithLifecycle()
+            val settings = saved ?: return@setContent
+            val dark = settings.themeMode.isDark(phoneIsDark = isSystemInDarkTheme())
 
             // The clock and battery icons must follow the app's theme, not only the phone's.
             DisposableEffect(dark) {
@@ -37,10 +39,17 @@ class MainActivity : ComponentActivity() {
                 onDispose {}
             }
 
-            JomMalayTheme(darkTheme = dark) {
-                JomMalayRoot(container)
+            CompositionLocalProvider(LocalContainer provides container, LocalSettings provides settings) {
+                JomMalayTheme(darkTheme = dark) {
+                    JomMalayRoot()
+                }
             }
         }
+    }
+
+    override fun onResume() {
+        super.onResume()
+        viewModel.resumed()
     }
 
     private fun styleSystemBars(dark: Boolean) {

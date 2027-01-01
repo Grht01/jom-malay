@@ -1,0 +1,381 @@
+# Level 2: Elementary. The format is explained in scripts/build_content.py.
+
+@module e01 | Daily Activities | Aktiviti Harian
+
+@lesson e01-l1 | My morning | conversation
+intro Talk about what you do each morning. The verbs stay the same for "I", "you", "he" and "they", so you only need to learn each one once.
+note Adding a time | Put the time at the start or the end: "Pukul tujuh saya bangun" and "Saya bangun pukul tujuh" both mean "I wake up at seven."
+w bangun | to wake up, to get up | ঘুম থেকে ওঠা | Saya bangun awal hari ini. | I woke up early today. | আজ আমি তাড়াতাড়ি উঠেছি।
+w mandi | to take a shower or bath | গোসল করা | Adik sedang mandi. | My younger brother is taking a shower. | ছোট ভাই গোসল করছে।
+w sarapan | breakfast | সকালের নাশতা | Sarapan sudah siap. | Breakfast is ready. | নাশতা তৈরি।
+w pakai | to wear, to use | পরা, ব্যবহার করা | Ayah pakai baju biru. | Father wears a blue shirt. | বাবা নীল জামা পরেন।
+w awal | early | তাড়াতাড়ি, আগে | Bas itu sampai awal. | The bus arrived early. | বাসটা আগেই পৌঁছেছে।
+b Ayah pakai baju biru. | Father wears a blue shirt. | বাবা নীল জামা পরেন।
+@talk c11 | What time do you wake up? | Two housemates talk about their mornings | informal | conversation
+Hana: Awak bangun pukul berapa? | What time do you wake up? | তুমি কয়টায় ওঠো?
+Mei: Pukul enam. Saya suka bangun awal. | Six o'clock. I like waking up early. | ছয়টায়। আমার তাড়াতাড়ি উঠতে ভালো লাগে।
+Hana: Awalnya! Lepas itu buat apa? | So early! What do you do after that? | এত সকালে! তারপর কী করো?
+Mei: Saya mandi, kemudian buat sarapan. | I take a shower, then make breakfast. | গোসল করি, তারপর নাশতা বানাই।
+Hana: Esok buat untuk saya juga, ya! | Make some for me too tomorrow! | কাল আমার জন্যও বানিও!
+
+@lesson e01-l2 | After work | conversation
+intro These words describe the evening: going home, cooking, washing up and finally going to sleep.
+note Balik and pulang | "Balik" is the everyday word for going home. "Pulang" means the same and sounds more formal. Both can stand with "rumah": "balik rumah".
+w balik | to go home, to return | বাড়ি ফেরা | Saya balik pukul enam. | I go home at six o'clock. | আমি ছয়টায় বাড়ি ফিরি।
+w masak | to cook | রান্না করা | Ibu masak kari ayam. | Mother is cooking chicken curry. | মা মুরগির তরকারি রান্না করছেন।
+w réhat | to rest, a break | বিশ্রাম | Jom rehat sekejap. | Let's rest for a moment. | চলো একটু বিশ্রাম নিই।
+w basuh | to wash | ধোয়া | Siapa basuh pinggan malam ini? | Who is washing the dishes tonight? | আজ রাতে কে থালাবাসন ধোবে?
+w téngok | to watch, to look | দেখা | Kami tengok filem Melayu. | We are watching a Malay movie. | আমরা মালয় সিনেমা দেখছি।
+w tidur | to sleep | ঘুমানো | Bayi itu tidur lena. | The baby is sleeping soundly. | বাচ্চাটা গভীর ঘুমে।
+f Ibu {masak} kari ayam. | Mother is cooking chicken curry. | মা মুরগির তরকারি রান্না করছেন। | tidur;basuh;tengok | “Masak” means “to cook”. It can also describe food that is cooked or fruit that is ripe.
+
+@module e02 | Time and Dates | Masa dan Tarikh
+
+@lesson e02-l1 | What time is it? | numbers
+intro Use "pukul" before the hour: "pukul tiga" is three o'clock. Add "setengah" for half past and "suku" for a quarter past.
+note Pukul and jam | "Pukul tiga" is the time three o'clock. "Tiga jam" is a length of time, three hours. The order of the words tells you which one it is.
+w pukul | o'clock | টা (ঘড়ির সময়) | Sekarang pukul dua. | It is two o'clock now. | এখন দুইটা বাজে।
+w jam | hour, clock | ঘণ্টা, ঘড়ি | Saya tunggu dua jam. | I waited for two hours. | আমি দুই ঘণ্টা অপেক্ষা করেছি।
+w minît | minute | মিনিট | Tunggu sepuluh minit lagi. | Wait ten more minutes. | আরও দশ মিনিট অপেক্ষা করুন।
+w setengah | half | অর্ধেক, সাড়ে | Mesyuarat mula pukul tiga setengah. | The meeting starts at half past three. | মিটিং সাড়ে তিনটায় শুরু হবে।
+w suku | quarter | সোয়া, চারভাগের এক | Bas datang pukul lapan suku. | The bus comes at a quarter past eight. | বাস সোয়া আটটায় আসে।
+w sekarang | now | এখন | Saya sibuk sekarang. | I am busy now. | আমি এখন ব্যস্ত।
+f Mesyuarat mula pukul tiga {setengah}. | The meeting starts at half past three. | মিটিং সাড়ে তিনটায় শুরু হবে। | suku;jam;minit | “Pukul tiga setengah” is 3:30. “Pukul tiga suku” is 3:15.
+
+@lesson e02-l2 | Yesterday, today, tomorrow | numbers
+intro Now place things in time. In Malaysia "semalam" means "yesterday". In Indonesia the same word means "last night", so be careful with Indonesian books.
+note "Lepas" and "depan" | "Minggu lepas" is last week, and "minggu depan" is next week. The same works for "bulan" and "tahun".
+w semalam | yesterday | গতকাল | Semalam hujan lebat. | It rained heavily yesterday. | গতকাল ভারী বৃষ্টি হয়েছিল।
+w ésok | tomorrow | আগামীকাল | Esok saya cuti. | Tomorrow I am on leave. | আগামীকাল আমার ছুটি।
+w minggu | week | সপ্তাহ | Saya sampai minggu lepas. | I arrived last week. | আমি গত সপ্তাহে পৌঁছেছি।
+w tarikh | date | তারিখ | Apa tarikh hari ini? | What is the date today? | আজ কত তারিখ?
+w hari jadi | birthday | জন্মদিন | Selamat hari jadi, Mei! | Happy birthday, Mei! | শুভ জন্মদিন, মেই!
+w cuti | holiday, leave | ছুটি | Sekolah cuti dua minggu. | School is on holiday for two weeks. | স্কুল দুই সপ্তাহ ছুটি।
+f {Semalam} hujan lebat. | It rained heavily yesterday. | গতকাল ভারী বৃষ্টি হয়েছিল। | Esok;Sekarang;Minggu | “Semalam” means “yesterday” in Malaysia. “Esok” is “tomorrow”.
+@talk c12 | Happy birthday | Zul finds out it is Siti's birthday | informal | numbers
+Zul: Siti, bila hari jadi awak? | Siti, when is your birthday? | সিতি, তোমার জন্মদিন কবে?
+Siti: Hari ini! | It is today! | আজকেই!
+Zul: Betul? Selamat hari jadi! | Really? Happy birthday! | সত্যি? শুভ জন্মদিন!
+Siti: Terima kasih. Malam ini kami makan di luar. Awak nak ikut? | Thank you. We are eating out tonight. Do you want to come along? | ধন্যবাদ। আজ রাতে আমরা বাইরে খাব। তুমি আসবে?
+Zul: Nak! Pukul berapa? | Yes! What time? | আসব! কয়টায়?
+Siti: Pukul lapan. Jangan lewat! | Eight o'clock. Do not be late! | আটটায়। দেরি কোরো না!
+
+@module e03 | Shopping Conversations | Perbualan Membeli-belah
+
+@lesson e03-l1 | How much is this? | shopping
+intro At a market or a shop, one question does most of the work: "Berapa harga ini?" (How much is this?). In everyday speech people just say "Ini berapa?"
+note The endings "-nya" | "Harganya" means "the price" or "its price". The ending "-nya" points to something both of you already know about.
+w harga | price | দাম | Berapa harga beg ini? | How much is this bag? | এই ব্যাগটার দাম কত?
+w murah | cheap | সস্তা | Buah di sini murah. | Fruit is cheap here. | এখানে ফল সস্তা।
+w mahal | expensive | দামি | Jam tangan itu mahal. | That watch is expensive. | ওই হাতঘড়িটা দামি।
+w bayar | to pay | দাম দেওয়া | Boleh bayar dengan kad? | Can I pay by card? | কার্ডে দাম দেওয়া যাবে?
+w beli | to buy | কেনা | Saya beli roti dan susu. | I bought bread and milk. | আমি রুটি আর দুধ কিনেছি।
+w kedai | shop | দোকান | Kedai itu jual kasut. | That shop sells shoes. | ওই দোকানে জুতা বিক্রি হয়।
+b Kedai itu jual kasut. | That shop sells shoes. | ওই দোকানে জুতা বিক্রি হয়।
+b Buah di sini murah. | Fruit is cheap here. | এখানে ফল সস্তা। | Di sini buah murah
+f Boleh {bayar} dengan kad? | Can I pay by card? | কার্ডে দাম দেওয়া যাবে? | beli;harga;murah | “Bayar” means “to pay”. “Kad” is a card, and “tunai” is cash.
+@talk c13 | At the night market | Mei buys a bag at a pasar malam | informal | shopping
+Mei: Bang, beg ini berapa? | Brother, how much is this bag? | ভাই, এই ব্যাগটা কত?
+Penjual: Lima puluh ringgit, dik. | Fifty ringgit, sis. | পঞ্চাশ রিঙ্গিত, আপু।
+Mei: Mahalnya! Boleh kurang sikit? | So expensive! Can you lower it a little? | অনেক দামি! একটু কম হবে?
+Penjual: Empat puluh lima, boleh. | Forty-five is fine. | পঁয়তাল্লিশ, চলবে।
+Mei: Empat puluh, saya ambil dua. | Forty, and I will take two. | চল্লিশ করুন, দুটো নেব।
+Penjual: Okey, boleh. Warna apa? | Okay, deal. Which color? | ঠিক আছে। কোন রং?
+Mei: Hitam satu, merah satu. | One black, one red. | একটা কালো, একটা লাল।
+
+@lesson e03-l2 | Finding the right one | shopping
+intro Ask for another size, try something on and exchange it if it does not fit.
+note Counting words | Malay counts things with special words: "sehelai baju" (one shirt), "sepasang kasut" (a pair of shoes), "sebuah beg" (one bag). If you forget them, a simple number is understood.
+w baju | shirt, clothes | জামা | Baju ini terlalu besar. | This shirt is too big. | এই জামাটা বেশি বড়।
+w saiz | size | সাইজ | Ada saiz kecil? | Do you have a small size? | ছোট সাইজ আছে? | say=sah-eez
+w cuba | to try | চেষ্টা করা | Boleh saya cuba kasut ini? | May I try these shoes? | আমি কি এই জুতাটা পরে দেখতে পারি?
+w tukar | to exchange, to change | বদলানো | Saya mahu tukar baju ini. | I want to exchange this shirt. | আমি এই জামাটা বদলাতে চাই।
+w resît | receipt | রসিদ | Tolong beri saya resit. | Please give me the receipt. | আমাকে রসিদটা দিন।
+f Saya mahu {tukar} baju ini. | I want to exchange this shirt. | আমি এই জামাটা বদলাতে চাই। | bayar;jual;buka | “Tukar” means to change one thing for another. You also use it for money: “tukar duit”.
+
+@module e04 | Ordering Food | Memesan Makanan
+
+@lesson e04-l1 | A table, please | food
+intro Order a meal from start to finish: ask for the menu, place your order and ask for the bill.
+note Eating here or taking away | The waiter may ask "Makan sini atau bungkus?" This means "Eat here or take away?" Answer "makan sini" or "bungkus".
+w pesan | to order | অর্ডার দেওয়া | Saya mahu pesan makanan. | I want to order food. | আমি খাবার অর্ডার করতে চাই।
+w ménu | menu | মেনু | Boleh tengok menu? | May I see the menu? | মেনুটা দেখতে পারি?
+w bungkus | to take away, to wrap | পার্সেল করা | Nasi ayam dua, bungkus. | Two chicken rice, to take away. | দুটো চিকেন রাইস, পার্সেল।
+w bîl | bill | বিল | Tolong bawa bil. | Please bring the bill. | বিলটা নিয়ে আসুন।
+w sudu | spoon | চামচ | Boleh minta sudu? | May I have a spoon? | একটা চামচ পেতে পারি?
+w kenyang | full (after eating) | পেট ভরা | Saya sudah kenyang. | I am already full. | আমার পেট ভরে গেছে।
+b Saya mahu pesan makanan. | I want to order food. | আমি খাবার অর্ডার করতে চাই।
+f Saya sudah {kenyang}. | I am already full. | আমার পেট ভরে গেছে। | lapar;bungkus;pesan | “Kenyang” is the opposite of “lapar” (hungry).
+@talk c14 | Dinner for two | Farid and Nurul order at a restaurant | formal | food
+Pelayan: Selamat malam. Berapa orang? | Good evening. How many people? | শুভ সন্ধ্যা। কতজন?
+Farid: Dua orang. Boleh tengok menu? | Two people. May we see the menu? | দুজন। মেনুটা দেখতে পারি?
+Pelayan: Ini menunya, encik. Mahu minum apa? | Here is the menu, sir. What would you like to drink? | এই যে মেনু, স্যার। কী পান করবেন?
+Nurul: Jus oren dua. Ikan bakar ini pedas? | Two orange juices. Is this grilled fish spicy? | দুটো কমলার জুস। এই গ্রিলড মাছটা কি ঝাল?
+Pelayan: Sedikit saja, puan. | Only a little, madam. | সামান্য, ম্যাডাম।
+Farid: Baik, ikan bakar satu dan nasi putih dua. | All right, one grilled fish and two plain rice. | ঠিক আছে, একটা গ্রিলড মাছ আর দুটো সাদা ভাত।
+Pelayan: Terima kasih. Sila tunggu sebentar. | Thank you. Please wait a moment. | ধন্যবাদ। একটু অপেক্ষা করুন।
+
+@lesson e04-l2 | What is in it? | food
+intro Ask what a dish contains and say what you cannot eat. This matters if you have an allergy or follow a diet.
+note Halal food | Most Malay restaurants serve halal food, and shops show a halal sign. To ask, say "Makanan ini halal?"
+w daging | meat, beef | মাংস | Saya tidak makan daging. | I do not eat meat. | আমি মাংস খাই না।
+w udang | prawn, shrimp | চিংড়ি | Mi ini ada udang. | There are prawns in these noodles. | এই নুডলসে চিংড়ি আছে।
+w kacang | nut, peanut, bean | বাদাম | Kuih itu ada kacang. | That cake has peanuts in it. | ওই পিঠায় বাদাম আছে।
+w alah | allergic | অ্যালার্জি থাকা | Saya alah kepada kacang. | I am allergic to peanuts. | আমার বাদামে অ্যালার্জি আছে।
+w halal | halal | হালাল | Restoran itu halal. | That restaurant is halal. | ওই রেস্টুরেন্টটা হালাল।
+w kosong | empty, plain | খালি, সাদা | Roti canai kosong satu. | One plain roti canai. | একটা সাদা রুটি চানাই।
+f Saya {alah} kepada kacang. | I am allergic to peanuts. | আমার বাদামে অ্যালার্জি আছে। | suka;lapar;mahu | “Alah” means “allergic”. Doctors also write “alahan” (an allergy). Always tell the staff if you have one.
+
+@module e05 | Asking for Directions | Bertanya Arah
+
+@lesson e05-l1 | Left, right, straight on | travel
+intro You can follow most directions in Malay with six words. Start your question with "Maaf, tumpang tanya", which means "Excuse me, may I ask?"
+note Tumpang tanya | "Tumpang" means to use something that belongs to someone else for a moment, such as a ride or, here, their time.
+w kiri | left | বাম | Belok kiri di depan. | Turn left ahead. | সামনে বামে মোড় নিন।
+w kanan | right (direction) | ডান | Hotel itu di sebelah kanan. | The hotel is on the right. | হোটেলটা ডান দিকে।
+w terus | straight on | সোজা | Jalan terus sampai masjid. | Go straight on until the mosque. | মসজিদ পর্যন্ত সোজা যান।
+w jalan | road, to walk | রাস্তা, হাঁটা | Jalan ini sempit. | This road is narrow. | এই রাস্তাটা সরু।
+w simpang | junction | মোড় | Berhenti di simpang itu. | Stop at that junction. | ওই মোড়ে থামুন।
+w lampu isyarat | traffic light | ট্রাফিক লাইট | Lampu isyarat itu rosak. | That traffic light is broken. | ওই ট্রাফিক লাইটটা নষ্ট।
+f Belok {kiri} di depan. | Turn left ahead. | সামনে বামে মোড় নিন। | kanan;terus;jalan | “Kiri” is left, and “kanan” is right. “Belok” means to turn.
+@talk c15 | Where is the museum? | Rahat asks a stranger for the way | formal | travel
+Rahat: Maaf puan, tumpang tanya. Muzium di mana? | Excuse me, madam, may I ask? Where is the museum? | মাফ করবেন ম্যাডাম, একটু জিজ্ঞেস করি। জাদুঘর কোথায়?
+Puan: Jalan terus, kemudian belok kanan di lampu isyarat. | Go straight on, then turn right at the traffic light. | সোজা যান, তারপর ট্রাফিক লাইটে ডানে মোড় নিন।
+Rahat: Jauh tak dari sini? | Is it far from here? | এখান থেকে কি দূরে?
+Puan: Tak jauh. Lima minit jalan kaki. | Not far. Five minutes on foot. | দূরে না। হেঁটে পাঁচ মিনিট।
+Rahat: Terima kasih banyak, puan. | Thank you very much, madam. | অনেক ধন্যবাদ, ম্যাডাম।
+
+@lesson e05-l2 | Near and far | travel
+intro Say how far something is and what it is next to. These words also help you read a map.
+note Depan, hadapan | "Depan" and "hadapan" both mean "in front". "Hadapan" sounds more formal. "Depan" also means "next" in "minggu depan".
+w jauh | far | দূরে | Rumah saya jauh. | My house is far away. | আমার বাড়ি দূরে।
+w dekat | near | কাছে | Stesen itu dekat. | The station is near. | স্টেশনটা কাছেই।
+w sebelah | next to, side | পাশে | Bank di sebelah pasar. | The bank is next to the market. | ব্যাংক বাজারের পাশে।
+w depan | front, next | সামনে | Jumpa di depan sekolah. | Meet in front of the school. | স্কুলের সামনে দেখা হবে।
+w belakang | behind, back | পেছনে | Tandas di belakang kedai. | The toilet is behind the shop. | টয়লেট দোকানের পেছনে।
+w péta | map | মানচিত্র | Peta ini lama. | This map is old. | এই মানচিত্রটা পুরোনো।
+b Bank di sebelah pasar. | The bank is next to the market. | ব্যাংক বাজারের পাশে। | Di sebelah pasar bank
+f Tandas di {belakang} kedai. | The toilet is behind the shop. | টয়লেট দোকানের পেছনে। | depan;sebelah;dekat | “Belakang” means “behind”. “Di depan” is the opposite, “in front of”.
+
+@module e06 | Transportation | Pengangkutan
+
+@lesson e06-l1 | By bus and train | travel
+intro Kuala Lumpur has buses, the LRT, the MRT and trains. Use "naik" for getting on or travelling by something, and "turun" for getting off.
+note Naik | "Naik" means to go up, and also to ride: "naik bas" is to take the bus. "Turun" is to go down or get off.
+w bas | bus | বাস | Bas ini penuh. | This bus is full. | এই বাসটা ভরা।
+w keréta api | train | ট্রেন | Kereta api itu lewat. | That train is late. | ট্রেনটা দেরি করছে।
+w stésén | station | স্টেশন | Stesen MRT di hadapan. | The MRT station is ahead. | এমআরটি স্টেশন সামনে।
+w tikét | ticket | টিকিট | Tiket saya hilang. | My ticket is lost. | আমার টিকিট হারিয়ে গেছে।
+w naik | to get on, to take (transport) | চড়া, ওঠা | Kami naik LRT ke KL. | We take the LRT to KL. | আমরা এলআরটিতে কেএল যাই।
+w turun | to get off, to go down | নামা | Saya turun di Ipoh. | I get off at Ipoh. | আমি ইপোতে নামব।
+b Kami naik LRT ke KL. | We take the LRT to KL. | আমরা এলআরটিতে কেএল যাই।
+f Saya {turun} di Ipoh. | I get off at Ipoh. | আমি ইপোতে নামব। | naik;beli;bas | “Turun” is to get off. “Naik” is to get on.
+@talk c16 | At the ticket counter | Ravi buys a train ticket to Ipoh | formal | travel
+Ravi: Selamat pagi. Tiket ke Ipoh, satu. | Good morning. One ticket to Ipoh. | শুভ সকাল। ইপোর একটা টিকিট।
+Petugas: Sehala atau pergi balik? | One way or return? | শুধু যাওয়া, নাকি যাওয়া-আসা?
+Ravi: Pergi balik. Kereta api pukul berapa? | Return. What time is the train? | যাওয়া-আসা। ট্রেন কয়টায়?
+Petugas: Pukul sepuluh, di platform tiga. | Ten o'clock, at platform three. | দশটায়, তিন নম্বর প্ল্যাটফর্মে।
+Ravi: Berapa semuanya? | How much is it altogether? | সব মিলিয়ে কত?
+Petugas: Tujuh puluh ringgit. | Seventy ringgit. | সত্তর রিঙ্গিত।
+
+@lesson e06-l2 | Taxis and the airport | travel
+intro Tell a driver where to go, and get through the airport with your bags.
+note Talking to a driver | Call the driver "pak cik", "abang" or "encik". "Berhenti di sini" means "Stop here", and "Tolong perlahan sikit" means "A little slower, please".
+w téksi | taxi | ট্যাক্সি | Teksi itu kosong. | That taxi is free. | ওই ট্যাক্সিটা খালি।
+w lapangan terbang | airport | বিমানবন্দর | Lapangan terbang jauh dari bandar. | The airport is far from the city. | বিমানবন্দর শহর থেকে দূরে।
+w pemandu | driver | চালক | Pemandu itu ramah. | That driver is friendly. | চালকটা মিশুক।
+w laju | fast | দ্রুত | Jangan pandu laju. | Do not drive fast. | দ্রুত গাড়ি চালিও না।
+w sesak | crowded, jammed | ভিড়, জ্যাম | Jalan raya sesak pagi ini. | The roads are jammed this morning. | আজ সকালে রাস্তায় জ্যাম।
+w bagasi | luggage | লাগেজ | Bagasi saya berat. | My luggage is heavy. | আমার লাগেজ ভারী।
+f Jalan raya {sesak} pagi ini. | The roads are jammed this morning. | আজ সকালে রাস্তায় জ্যাম। | laju;kosong;murah | “Sesak” means crowded or jammed. People also say “jalan jem” in everyday speech.
+
+@module e07 | Describing People | Menerangkan Orang
+
+@lesson e07-l1 | What do they look like? | family
+intro Describe height, build and hair. As always, the describing word follows the thing: "rambut panjang" is "long hair".
+note Be kind | Comments on weight are common among relatives, but they can still hurt. With people you do not know well, describe clothes or hair instead.
+w tinggi | tall, high | লম্বা, উঁচু | Ravi lebih tinggi daripada saya. | Ravi is taller than me. | রবি আমার চেয়ে লম্বা।
+w réndah | short, low | খাটো, নিচু | Meja itu rendah. | That table is low. | ওই টেবিলটা নিচু। | say=ruhn-dah
+w kurus | thin | রোগা | Kucing itu kurus. | That cat is thin. | ওই বিড়ালটা রোগা।
+w rambut | hair | চুল | Rambut Hana panjang. | Hana's hair is long. | হানার চুল লম্বা।
+w mata | eye | চোখ | Mata bayi itu besar. | That baby's eyes are big. | বাচ্চাটার চোখ বড়।
+w cermin mata | glasses | চশমা | Datuk pakai cermin mata. | Grandfather wears glasses. | দাদু চশমা পরেন।
+b Datuk pakai cermin mata. | Grandfather wears glasses. | দাদু চশমা পরেন।
+f {Rambut} Hana panjang. | Hana's hair is long. | হানার চুল লম্বা। | Mata;Cermin mata;Jari | “Rambut” is the hair on your head. Body hair and fur are called “bulu”.
+
+@lesson e07-l2 | What are they like? | family
+intro Go beyond looks and talk about character. These words also make good compliments.
+note "More" and "most" | "Lebih rajin" is "more hardworking". "Paling rajin" is "the most hardworking". Use "daripada" for "than".
+w baik hati | kind | দয়ালু | Jiran saya baik hati. | My neighbor is kind. | আমার প্রতিবেশী দয়ালু।
+w rajîn | hardworking | পরিশ্রমী | Aina pelajar yang rajin. | Aina is a hardworking student. | আইনা পরিশ্রমী ছাত্রী।
+w malas | lazy | অলস | Saya malas memasak hari ini. | I do not feel like cooking today. | আজ আমার রান্না করতে ইচ্ছে করছে না।
+w pandai | clever, good at | চালাক, দক্ষ | Mei pandai melukis. | Mei is good at drawing. | মেই ভালো আঁকতে পারে।
+w pemalu | shy | লাজুক | Adik saya pemalu. | My younger sister is shy. | আমার ছোট বোন লাজুক।
+w kelakar | funny | মজার, হাসির | Cerita itu sangat kelakar. | That story is very funny. | গল্পটা খুব মজার।
+f Mei {pandai} melukis. | Mei is good at drawing. | মেই ভালো আঁকতে পারে। | malas;pemalu;kurus | “Pandai” plus a verb means being good at something: “pandai memasak”, “pandai menyanyi”.
+@talk c17 | The new classmate | Aina and Ali talk about someone new | informal | family
+Ali: Awak dah jumpa budak baru itu? | Have you met the new kid? | নতুন ছেলেটার সাথে দেখা হয়েছে?
+Aina: Yang tinggi, pakai cermin mata? | The tall one with glasses? | লম্বা, চশমা পরা?
+Ali: Ya, namanya Amir. Dia kelakar! | Yes, his name is Amir. He is funny! | হ্যাঁ, ওর নাম আমির। ও খুব মজার!
+Aina: Betul ke? Nampak macam pemalu. | Really? He looks shy. | সত্যি? দেখে তো লাজুক মনে হয়।
+Ali: Mula-mula saja. Dia juga pandai main gitar. | Only at first. He is also good at the guitar. | শুধু প্রথমে। ও ভালো গিটারও বাজায়।
+
+@module e08 | Places and Locations | Tempat dan Lokasi
+
+@lesson e08-l1 | Around town | travel
+intro These places are in every Malaysian town. Use "di" when you are there and "ke" when you are on your way.
+note Town and village | "Bandar" is a town or city. "Kampung" is a village, and also the place where someone's family comes from. Before festivals, millions of people "balik kampung".
+w bandar | town, city | শহর | Saya kerja di bandar. | I work in the city. | আমি শহরে কাজ করি।
+w kampung | village, hometown | গ্রাম | Kampung kami tenang. | Our village is peaceful. | আমাদের গ্রাম শান্ত।
+w pasar | market | বাজার | Ibu pergi ke pasar. | Mother goes to the market. | মা বাজারে যান।
+w hospital | hospital | হাসপাতাল | Hospital itu besar. | That hospital is big. | ওই হাসপাতালটা বড়।
+w masjid | mosque | মসজিদ | Masjid biru itu terkenal. | That blue mosque is famous. | ওই নীল মসজিদটা বিখ্যাত। | say=mahs-jeed
+w pejabat | office | অফিস | Pejabat saya di tingkat lima. | My office is on the fifth floor. | আমার অফিস পাঁচ তলায়।
+b Ibu pergi ke pasar. | Mother goes to the market. | মা বাজারে যান।
+f Ibu pergi ke {pasar}. | Mother goes to the market. | মা বাজারে যান। | hospital;masjid;pejabat | “Pasar” is a market. “Pasar malam” is a night market.
+
+@lesson e08-l2 | Inside, outside, between | travel
+intro Say exactly where something is. Each of these starts with "di", because nothing is moving.
+note Ke and dari work too | Change the first word to show movement: "di dalam" (inside), "ke dalam" (into), "dari dalam" (from inside).
+w di dalam | inside | ভেতরে | Kunci di dalam beg. | The key is inside the bag. | চাবি ব্যাগের ভেতরে।
+w di luar | outside | বাইরে | Kami tunggu di luar. | We are waiting outside. | আমরা বাইরে অপেক্ষা করছি।
+w di atas | on, on top of | উপরে | Buku itu di atas meja. | The book is on the table. | বইটা টেবিলের উপরে।
+w di bawah | under, below | নিচে | Kasut di bawah katil. | The shoes are under the bed. | জুতা খাটের নিচে।
+w antara | between | মাঝখানে | Kedai itu antara bank dan kafe. | The shop is between the bank and the café. | দোকানটা ব্যাংক আর ক্যাফের মাঝখানে।
+f Kunci di {dalam} beg. | The key is inside the bag. | চাবি ব্যাগের ভেতরে। | atas;luar;bawah | “Di dalam” means “inside”. In everyday speech, people often say just “dalam beg”.
+@talk c18 | Where are my keys? | Amir cannot find his keys | informal | travel
+Amir: Nampak kunci saya tak? | Have you seen my keys? | আমার চাবি দেখেছ?
+Kakak: Cuba tengok di atas meja. | Try looking on the table. | টেবিলের উপরে দেখো।
+Amir: Tak ada. Di dalam laci pun tak ada. | Not there. Not in the drawer either. | নেই। ড্রয়ারেও নেই।
+Kakak: Di bawah sofa? | Under the sofa? | সোফার নিচে?
+Amir: Ha, jumpa! Terima kasih, kak. | Ah, found them! Thanks, sis. | এই তো, পেয়েছি! ধন্যবাদ, আপু।
+
+@module e09 | Common Verbs | Kata Kerja Biasa
+
+@lesson e09-l1 | Give, take, look for | grammar
+intro These short verbs do a lot of work. In everyday speech they appear in this basic form. In formal Malay many of them take "me-", as in "mencari".
+note The "me-" prefix | "Cari" becomes "mencari", "ambil" becomes "mengambil" and "beri" becomes "memberi". The meaning stays the same. You need the long form in writing, and the short one when you chat.
+w buat | to do, to make | করা, বানানো | Kakak buat kek coklat. | My older sister is making a chocolate cake. | আপু চকলেট কেক বানাচ্ছে।
+w beri | to give | দেওয়া | Nenek beri saya duit raya. | Grandmother gave me festive money. | নানি আমাকে ঈদের সালামি দিয়েছেন। | avoid=bagi
+w ambîl | to take | নেওয়া | Saya ambil gambar pantai. | I took a picture of the beach. | আমি সৈকতের ছবি তুলেছি।
+w cari | to look for | খোঁজা | Dia cari kerja baharu. | He is looking for a new job. | সে নতুন চাকরি খুঁজছে।
+w guna | to use | ব্যবহার করা | Boleh guna telefon awak? | May I use your phone? | তোমার ফোনটা ব্যবহার করতে পারি? | avoid=pakai
+w tunggu | to wait | অপেক্ষা করা | Mereka tunggu bas. | They are waiting for the bus. | তারা বাসের জন্য অপেক্ষা করছে।
+b Dia cari kerja baharu. | He is looking for a new job. | সে নতুন চাকরি খুঁজছে।
+b Mereka tunggu bas. | They are waiting for the bus. | তারা বাসের জন্য অপেক্ষা করছে।
+f Saya {ambil} gambar pantai. | I took a picture of the beach. | আমি সৈকতের ছবি তুলেছি। | cari;beri;tunggu | “Ambil” means “to take”, and “ambil gambar” means “to take a picture”.
+
+@lesson e09-l2 | Ask, answer, remember | grammar
+intro These verbs are about talking and thinking. You will need them in every class and meeting.
+note Cakap, bercakap, berkata | "Cakap" is the everyday word for "speak" or "say". The standard form for speaking is "bercakap": "Saya boleh bercakap Melayu."
+w bercakap | to speak | কথা বলা | Dia bercakap dengan guru. | She is speaking with the teacher. | সে শিক্ষকের সাথে কথা বলছে।
+w tanya | to ask | জিজ্ঞেস করা | Boleh saya tanya sesuatu? | May I ask something? | একটা কথা জিজ্ঞেস করতে পারি?
+w jawab | to answer | উত্তর দেওয়া | Dia tidak jawab telefon. | He is not answering the phone. | সে ফোন ধরছে না।
+w bantu | to help | সাহায্য করা | Saya bantu ibu di dapur. | I help my mother in the kitchen. | আমি রান্নাঘরে মাকে সাহায্য করি।
+w ingat | to remember | মনে রাখা | Saya ingat nama dia. | I remember her name. | আমার তার নাম মনে আছে।
+w lupa | to forget | ভুলে যাওয়া | Saya lupa kata laluan. | I forgot the password. | আমি পাসওয়ার্ড ভুলে গেছি।
+b Saya lupa kata laluan. | I forgot the password. | আমি পাসওয়ার্ড ভুলে গেছি।
+f Saya {lupa} kata laluan. | I forgot the password. | আমি পাসওয়ার্ড ভুলে গেছি। | ingat;tanya;jawab | “Lupa” means “to forget”. It is the opposite of “ingat” (to remember).
+@talk c19 | Can you help me? | Rahat asks a classmate about homework | informal | grammar
+Rahat: Siti, boleh tanya sesuatu? | Siti, can I ask something? | সিতি, একটা কথা জিজ্ঞেস করতে পারি?
+Siti: Boleh. Apa dia? | Sure. What is it? | অবশ্যই। কী?
+Rahat: Saya tak faham soalan nombor tiga. | I do not understand question number three. | আমি তিন নম্বর প্রশ্নটা বুঝতে পারছি না।
+Siti: Oh, yang itu. Mari saya tunjukkan. | Oh, that one. Let me show you. | ও, ওটা। এসো, দেখাই।
+Rahat: Wah, senang rupanya! | Wow, it is easy after all! | বাহ, আসলে তো সহজ!
+Siti: Kan? Kalau lupa, tanya saja. | See? If you forget, just ask. | দেখলে? ভুলে গেলে জিজ্ঞেস কোরো।
+
+@module e10 | Present and Past Context | Konteks Masa
+
+@lesson e10-l1 | Already, still, not yet | grammar
+intro Malay verbs never change for time. "Saya makan" can mean "I eat", "I ate" or "I am eating". Small words placed before the verb make the time clear.
+note No tenses | "Sudah" and "telah" show that something is done. "Telah" is formal and common in the news. "Sedang" shows that it is happening now. The verb after them stays the same.
+w sudah | already, done | হয়ে গেছে, ইতিমধ্যে | Saya sudah makan. | I have already eaten. | আমি খেয়ে ফেলেছি। | avoid=telah
+w telah | already (formal) | ইতিমধ্যে (আনুষ্ঠানিক) | Menteri telah tiba. | The minister has arrived. | মন্ত্রী এসে পৌঁছেছেন। | avoid=sudah
+w sedang | in the middle of doing | করছে (চলমান) | Ali sedang mandi. | Ali is taking a shower. | আলি গোসল করছে।
+w masih | still | এখনও (চলছে) | Hujan masih turun. | It is still raining. | এখনও বৃষ্টি পড়ছে।
+w belum | not yet | এখনও না | Saya belum siap. | I am not ready yet. | আমি এখনও তৈরি না। | avoid=tidak;bukan
+b Saya sudah makan. | I have already eaten. | আমি খেয়ে ফেলেছি।
+b Ali sedang mandi. | Ali is taking a shower. | আলি গোসল করছে।
+f Saya {belum} siap. | I am not ready yet. | আমি এখনও তৈরি না। | sudah;sedang;telah | “Belum” means “not yet”. Use it instead of “tidak” when the thing may still happen. “Dah makan?” “Belum.”
+
+@lesson e10-l2 | Before, after, later | grammar
+intro Now talk about the future and the past. "Akan" marks the future, and time words such as "tadi" and "nanti" do the rest.
+note Akan and nak | "Akan" is neutral or formal: "Saya akan datang." In everyday speech people say "nak" for plans: "Saya nak pergi kedai."
+w akan | will | হবে (ভবিষ্যৎ) | Kami akan pindah. | We will move. | আমরা বাসা বদলাব।
+w tadi | just now, earlier | একটু আগে | Tadi Ali telefon. | Ali called just now. | একটু আগে আলি ফোন করেছিল।
+w nanti | later | পরে | Saya telefon nanti. | I will call later. | আমি পরে ফোন করব।
+w sebelum | before | আগে (কোনো কিছুর) | Basuh tangan sebelum makan. | Wash your hands before eating. | খাওয়ার আগে হাত ধোও।
+w selepas | after | পরে (কোনো কিছুর) | Kita jumpa selepas kelas. | We will meet after class. | আমরা ক্লাসের পরে দেখা করব। | avoid=nanti;lepas
+w dahulu | formerly, first | আগে, একসময় | Dahulu saya tinggal di Melaka. | I used to live in Melaka. | আগে আমি মেলাকায় থাকতাম। | avoid=sebelum
+b Kami akan pindah. | We will move. | আমরা বাসা বদলাব।
+f Basuh tangan {sebelum} makan. | Wash your hands before eating. | খাওয়ার আগে হাত ধোও। | selepas;nanti;tadi | “Sebelum” means “before”, and “selepas” means “after”.
+@talk c20 | Are you coming? | Hana calls Zul about dinner | informal | grammar
+Hana: Zul, awak dah sampai? | Zul, have you arrived? | জুল, পৌঁছে গেছ?
+Zul: Belum. Saya masih dalam bas. | Not yet. I am still on the bus. | না, এখনও। আমি এখনও বাসে।
+Hana: Kami sedang pesan makanan. Awak nak apa? | We are ordering food now. What do you want? | আমরা খাবার অর্ডার করছি। তুমি কী খাবে?
+Zul: Nasi goreng, terima kasih. Saya akan sampai sekejap lagi. | Fried rice, thanks. I will be there soon. | ফ্রাইড রাইস, ধন্যবাদ। আমি একটু পরেই পৌঁছাব।
+Hana: Okey. Jumpa nanti! | Okay. See you later! | ঠিক আছে। পরে দেখা হবে!
+
+@module e11 | Negation | Penafian
+
+@lesson e11-l1 | Tidak or bukan? | grammar
+intro Malay has two words for "not". "Tidak" goes with actions and descriptions. "Bukan" goes with things and people.
+note The simple test | If "not" comes before a noun, use "bukan": "Ini bukan kopi." (This is not coffee.) Before a verb or a describing word, use "tidak": "Kopi ini tidak panas." (This coffee is not hot.)
+w bukan | not (before a noun) | নয় | Ini bukan beg saya. | This is not my bag. | এটা আমার ব্যাগ নয়। | avoid=tidak;tak
+w tak | not (everyday) | না (কথ্য) | Saya tak tahu. | I do not know. | আমি জানি না। | avoid=tidak;bukan;belum
+w jangan | do not | কোরো না | Jangan risau. | Do not worry. | চিন্তা কোরো না।
+w tidak pernah | never | কখনও না | Saya tidak pernah lewat. | I am never late. | আমি কখনও দেরি করি না।
+w betul | correct, true | সঠিক | Jawapan itu betul. | That answer is correct. | ওই উত্তরটা সঠিক।
+w salah | wrong | ভুল | Nombor ini salah. | This number is wrong. | এই নম্বরটা ভুল।
+b Ini bukan beg saya. | This is not my bag. | এটা আমার ব্যাগ নয়।
+f Ini {bukan} kopi. | This is not coffee. | এটা কফি নয়। | tidak;belum;jangan | “Kopi” is a thing, a noun, so “not” is “bukan”. “Tidak” goes before verbs and describing words.
+
+@lesson e11-l2 | Saying no politely | expressions
+intro Malaysians often soften a refusal. Instead of a plain "no", they give a reason or say "maybe next time".
+note A soft no | "Tak apalah" can mean "no, thank you". "Tengoklah nanti" (let's see later) usually means "probably not".
+w sibuk | busy | ব্যস্ত | Maaf, saya sibuk esok. | Sorry, I am busy tomorrow. | দুঃখিত, কাল আমি ব্যস্ত।
+w mungkin | maybe | হয়তো | Mungkin dia sakit. | Maybe he is ill. | হয়তো সে অসুস্থ।
+w lain kali | another time | অন্য সময় | Lain kali kita pergi bersama. | Another time we will go together. | অন্য সময় আমরা একসাথে যাব।
+w tak payah | no need | দরকার নেই | Tak payah bayar. | There is no need to pay. | দাম দেওয়ার দরকার নেই।
+w minta maaf | to apologize | ক্ষমা চাওয়া | Saya minta maaf. | I apologize. | আমি ক্ষমা চাইছি।
+f {Mungkin} dia sakit. | Maybe he is ill. | হয়তো সে অসুস্থ। | Jangan;Lain kali;Tak payah | “Mungkin” means “maybe”. “Barangkali” has the same meaning and sounds a little more formal.
+@talk c21 | Maybe next time | Mei turns down an invitation | informal | expressions
+Aina: Mei, jom tengok wayang malam ini! | Mei, let's watch a movie tonight! | মেই, চলো আজ রাতে সিনেমা দেখি!
+Mei: Alamak, malam ini saya sibuk. | Oh no, I am busy tonight. | আহা, আজ রাতে আমি ব্যস্ত।
+Aina: Esok? | Tomorrow? | কাল?
+Mei: Esok pun tak boleh. Saya ada peperiksaan. | I cannot tomorrow either. I have an exam. | কালও পারব না। আমার পরীক্ষা আছে।
+Aina: Tak apa. Lain kali, ya? | That is okay. Another time, then? | সমস্যা নেই। অন্য সময়, কেমন?
+Mei: Ya, lain kali pasti boleh. Maaf, ya! | Yes, next time for sure. Sorry! | হ্যাঁ, পরের বার অবশ্যই। দুঃখিত!
+
+@module e12 | Everyday Conversations | Perbualan Harian
+
+@lesson e12-l1 | Small talk | conversation
+intro Weather, weekends and how you feel: easy topics that start a friendly chat anywhere.
+note "Kan" and "ya" | "Kan" at the end asks for agreement: "Panas, kan?" (Hot, isn't it?) "Ya" makes a request softer: "Tunggu, ya."
+w cuaca | weather | আবহাওয়া | Cuaca hari ini baik. | The weather is good today. | আজ আবহাওয়া ভালো।
+w hujan | rain, to rain | বৃষ্টি | Hujan sudah berhenti. | The rain has stopped. | বৃষ্টি থেমে গেছে।
+w hujung minggu | weekend | সপ্তাহান্ত | Hujung minggu ini saya lapang. | I am free this weekend. | এই সপ্তাহান্তে আমি ফ্রি আছি।
+w sihat | healthy, well | সুস্থ | Awak sihat? | Are you well? | তুমি সুস্থ আছ?
+w penat | tired | ক্লান্ত | Saya penat hari ini. | I am tired today. | আজ আমি ক্লান্ত।
+w seronok | fun, enjoyable | মজার, আনন্দের | Percutian kami seronok. | Our holiday was fun. | আমাদের ছুটিটা মজার ছিল। | avoid=gembira;kelakar
+f Saya {penat} hari ini. | I am tired today. | আজ আমি ক্লান্ত। | sihat;seronok;hujan | “Penat” means “tired”. In formal Malay you may also see “letih”.
+
+@lesson e12-l2 | Making plans | conversation
+intro Invite a friend, agree on a place and say you will be late. Now you know why the app is called "Jom Malay".
+note Jom! | "Jom" means "let's" or "come on". Put it before a verb: "Jom makan!" (Let's eat!) It is friendly and informal. In formal Malay, use "mari" or "marilah".
+w jom | let's | চলো | Jom pergi pantai! | Let's go to the beach! | চলো সৈকতে যাই!
+w jemput | to invite, to pick up | দাওয়াত দেওয়া, নিতে আসা | Saya jemput awak pukul lapan. | I will pick you up at eight. | আমি আটটায় তোমাকে নিতে আসব।
+w datang | to come | আসা | Ramai kawan datang semalam. | Many friends came yesterday. | গতকাল অনেক বন্ধু এসেছিল।
+w léwat | late | দেরি | Jangan lewat lagi! | Do not be late again! | আর দেরি কোরো না! | say=leh-waht
+w méséj | message | মেসেজ | Dia hantar mesej tadi. | She sent a message just now. | সে একটু আগে মেসেজ পাঠিয়েছে।
+w ikut | to follow, to come along | সাথে যাওয়া | Adik mahu ikut kami. | My younger brother wants to come with us. | ছোট ভাই আমাদের সাথে যেতে চায়।
+b Jom pergi pantai! | Let's go to the beach! | চলো সৈকতে যাই!
+b Adik mahu ikut kami. | My younger brother wants to come with us. | ছোট ভাই আমাদের সাথে যেতে চায়।
+f {Jom} pergi pantai! | Let's go to the beach! | চলো সৈকতে যাই! | Ikut;Datang;Jemput | “Jom” means “let's”. It invites someone to do something together with you.
+@talk c22 | Let's go to the beach | Friends plan their weekend | informal | conversation
+Zul: Hujung minggu ini awak buat apa? | What are you doing this weekend? | এই সপ্তাহান্তে কী করছ?
+Siti: Tak ada apa-apa. Kenapa? | Nothing. Why? | কিছু না। কেন?
+Zul: Jom pergi Port Dickson! | Let's go to Port Dickson! | চলো পোর্ট ডিকসন যাই!
+Siti: Jom! Naik apa? | Let's do it! How are we getting there? | চলো! কীসে যাব?
+Zul: Naik kereta saya. Saya jemput awak pukul tujuh pagi. | In my car. I will pick you up at seven in the morning. | আমার গাড়িতে। সকাল সাতটায় তোমাকে নিতে আসব।
+Siti: Awalnya! Okey, saya bawa makanan. | So early! Okay, I will bring food. | এত সকালে! ঠিক আছে, আমি খাবার আনব।
