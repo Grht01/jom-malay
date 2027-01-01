@@ -95,7 +95,7 @@ private fun TimerRow(on: Boolean, onChange: (Boolean) -> Unit) {
             color = MaterialTheme.colorScheme.onSurfaceVariant,
             modifier = Modifier.weight(1f),
         )
-        Switch(on, onChange, Modifier.semantics { contentDescription = "60-second timer for word matching" })
+        Switch(on, onChange, Modifier.testTag("timer").semantics { contentDescription = "60-second timer for word matching" })
     }
 }
 

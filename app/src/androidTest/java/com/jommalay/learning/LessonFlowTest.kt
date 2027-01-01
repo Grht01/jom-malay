@@ -188,6 +188,18 @@ class LessonFlowTest : AppTest() {
     }
 
     @Test
+    fun theMatchingTimerEndsTheGame() {
+        start()
+        tap("tab_practice")
+        scrollAndTap("timer")
+        scrollAndTap("mode_${PracticeMode.MATCHING.name}")
+        waitFor("question_MATCH")
+        compose.waitUntil(75_000) { exists("result") }
+        waitForText("Time is up")
+        waitForText("0 of 12")
+    }
+
+    @Test
     fun flashcardsFlipAndMarkWords() {
         start(voice = true)
         tap("tab_practice")
