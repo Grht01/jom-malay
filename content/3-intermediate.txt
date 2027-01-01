@@ -105,7 +105,7 @@ intro Most trips go smoothly. If yours does not, these words help you get help f
 note Calling for help | "Tolong!" on its own means "Help!" To ask someone to call the police, say "Tolong telefon polis."
 w hilang | lost, missing | হারিয়ে যাওয়া | Pasport saya hilang. | My passport is missing. | আমার পাসপোর্ট হারিয়ে গেছে।
 w kecemasan | emergency | জরুরি অবস্থা | Ini kecemasan! | This is an emergency! | এটা জরুরি অবস্থা!
-w balai polis | police station | থানা | Balai polis di mana? | Where is the police station? | থানা কোথায়?
+w balai polîs | police station | থানা | Balai polis di mana? | Where is the police station? | থানা কোথায়?
 w curi | to steal | চুরি করা | Orang itu curi beg saya. | That person stole my bag. | ওই লোকটা আমার ব্যাগ চুরি করেছে।
 f Pasport saya {hilang}. | My passport is missing. | আমার পাসপোর্ট হারিয়ে গেছে। | curi;jatuh;lewat | “Hilang” means “lost” or “missing”. If someone took it, say “kena curi” (was stolen).
 
@@ -159,7 +159,7 @@ Petugas: Dalam masa tiga hari bekerja. | Within three working days. | তিন 
 intro Looking for a place to live? Ask about the rent, the deposit and what comes with the room.
 note What to ask | Useful questions: "Berapa sewa sebulan?" (How much is the rent per month?) and "Bil air dan elektrik termasuk?" (Are water and electricity included?)
 w sewa | rent, to rent | ভাড়া | Sewa bilik ini lima ratus ringgit sebulan. | The rent for this room is five hundred ringgit a month. | এই ঘরের ভাড়া মাসে পাঁচশো রিঙ্গিত। | say=seh-wuh
-w déposit | deposit | জামানত | Deposit dibayar sekali sahaja. | The deposit is paid only once. | জামানত একবারই দিতে হয়।
+w déposît | deposit | জামানত | Deposit dibayar sekali sahaja. | The deposit is paid only once. | জামানত একবারই দিতে হয়।
 w perabot | furniture | আসবাবপত্র | Rumah itu lengkap dengan perabot. | That house is fully furnished. | বাড়িটা আসবাবপত্রসহ।
 w tawaran | offer | অফার | Tawaran ini sampai hari Ahad sahaja. | This offer lasts only until Sunday. | এই অফার শুধু রবিবার পর্যন্ত।
 f Berapa {sewa} sebulan? | How much is the rent per month? | মাসে ভাড়া কত? | perabot;tawaran;borang | “Sewa” means both “rent” and “to rent”.
@@ -248,6 +248,7 @@ w jiran | neighbor | প্রতিবেশী | Jiran kami dari Sabah. | Our 
 w kuîh | traditional cake or snack | পিঠা | Kuih ini ibu yang buat. | My mother made these cakes. | এই পিঠা মা বানিয়েছেন। | say=koo-eh
 w tetamu | guest | অতিথি | Tetamu sudah mula sampai. | The guests have started to arrive. | অতিথিরা আসতে শুরু করেছে।
 w jemput makan | please help yourself (to food) | নিন, খেয়ে নিন | Jemput makan, jangan malu. | Please help yourself, do not be shy. | নিন, খান, লজ্জা করবেন না।
+b Kuih ini ibu yang buat. | My mother made these cakes. | এই পিঠা মা বানিয়েছেন। | Ibu yang buat kuih ini
 f {Jemput makan}, jangan malu. | Please help yourself, do not be shy. | নিন, খান, লজ্জা করবেন না। | Rumah terbuka;Selamat jalan;Minta maaf | “Jemput makan” invites a guest to eat. You can answer “Terima kasih” and take a little of everything.
 @talk c32 | Visiting for Hari Raya | Mei visits Aina's family | informal | family
 Mei: Selamat Hari Raya, mak cik! | Happy Hari Raya, auntie! | ঈদ মোবারক, খালা!

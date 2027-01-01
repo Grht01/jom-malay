@@ -39,7 +39,7 @@ CATEGORIES = ["basics", "conversation", "numbers", "food", "travel", "shopping",
 MOVABLE = set("""esok semalam sekarang tadi nanti hari pagi malam petang juga selalu kadang-kadang biasanya tolong sangat
 sekali dan atau apa mana siapa bila berapa kenapa mengapa bagaimana setiap minggu bulan tahun pukul dulu lagi kalau
 jika apabila kerana supaya walaupun tetapi tapi sambil sebelum selepas sila mungkin akhirnya kemudian mula-mula sebenarnya
-memang boleh jangan baru pernah masih sudah saja sahaja hanya jom mari nampaknya ya encik puan semua bersama""".split())
+memang boleh jangan baru pernah masih sudah saja sahaja hanya jom mari nampaknya ya encik puan semua bersama dahulu lebih""".split())
 PREPOSITIONS = {"di", "ke", "dari", "daripada", "dengan", "untuk", "kepada", "pada", "tentang", "oleh", "bagi"}
 SMALL_WORDS = set("a an the to of is am are be it in on at and or my your i you he she for with not very some".split())
 

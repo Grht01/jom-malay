@@ -2370,23 +2370,22 @@
    "lesson": "i05-l2",
    "part": "ASSESSMENT",
    "position": 4,
-   "type": "BUILD",
-   "ms": "Lebih baik kita pergi awal.",
-   "en": "It is better if we go early.",
-   "bn": "আমরা আগে গেলে ভালো হয়।",
+   "type": "CHOOSE_MALAY",
+   "ms": "cadangan",
+   "en": "suggestion",
+   "bn": "প্রস্তাব",
    "options": [
-    "kita",
-    "pergi",
-    "awal",
-    "lebih",
-    "baik"
+    "w-penting",
+    "w-cadangan",
+    "w-lebih-baik",
+    "w-sebab"
    ],
-   "optionsAreWords": false,
+   "optionsAreWords": true,
    "answers": [
-    "Lebih baik kita pergi awal"
+    "cadangan"
    ],
-   "why": "“Lebih baik kita pergi awal.” means “It is better if we go early.”",
-   "word": "w-lebih-baik"
+   "why": "“cadangan” means “suggestion”. Example: Terima kasih atas cadangan awak. (Thank you for your suggestion.)",
+   "word": "w-cadangan"
   },
   {
    "id": "i05-l2-a5",
@@ -2394,21 +2393,21 @@
    "part": "ASSESSMENT",
    "position": 5,
    "type": "TRANSLATE",
-   "ms": "Terima kasih atas cadangan awak.",
-   "en": "Thank you for your suggestion.",
-   "bn": "তোমার প্রস্তাবের জন্য ধন্যবাদ।",
+   "ms": "Lebih baik kita pergi awal.",
+   "en": "It is better if we go early.",
+   "bn": "আমরা আগে গেলে ভালো হয়।",
    "options": [
-    "Apa sebab awak berhenti kerja?",
-    "Sekian, terima kasih.",
-    "Terima kasih atas cadangan awak.",
-    "Saya jemput awak pukul lapan."
+    "Kesihatan lebih penting daripada wang.",
+    "Lebih baik kita pergi awal.",
+    "Kalau hujan, kita batalkan.",
+    "Lain kali kita pergi bersama."
    ],
    "optionsAreWords": false,
    "answers": [
-    "Terima kasih atas cadangan awak."
+    "Lebih baik kita pergi awal."
    ],
-   "why": "“Terima kasih atas cadangan awak.” means “Thank you for your suggestion.”",
-   "word": "w-cadangan"
+   "why": "“Lebih baik kita pergi awal.” means “It is better if we go early.”",
+   "word": "w-lebih-baik"
   },
   {
    "id": "i06-l1-x1",
@@ -4186,10 +4185,10 @@
    ],
    "optionsAreWords": false,
    "answers": [
-    "Kuih ini ibu yang buat"
+    "Kuih ini ibu yang buat",
+    "Ibu yang buat kuih ini"
    ],
-   "why": "“Kuih ini ibu yang buat.” means “My mother made these cakes.”",
-   "word": "w-kuih"
+   "why": "“Kuih ini ibu yang buat.” means “My mother made these cakes.”"
   },
   {
    "id": "i09-l2-x4",

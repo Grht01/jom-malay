@@ -1172,10 +1172,10 @@
    ],
    "optionsAreWords": false,
    "answers": [
-    "Buah di sini murah"
+    "Buah di sini murah",
+    "Di sini buah murah"
    ],
-   "why": "“Buah di sini murah.” means “Fruit is cheap here.”",
-   "word": "w-murah"
+   "why": "“Buah di sini murah.” means “Fruit is cheap here.”"
   },
   {
    "id": "e03-l1-a5",
@@ -4748,24 +4748,22 @@
    "lesson": "e10-l2",
    "part": "ASSESSMENT",
    "position": 4,
-   "type": "BUILD",
-   "ms": "Dahulu saya tinggal di Melaka.",
-   "en": "I used to live in Melaka.",
-   "bn": "আগে আমি মেলাকায় থাকতাম।",
+   "type": "CHOOSE_MALAY",
+   "ms": "akan",
+   "en": "will",
+   "bn": "হবে (ভবিষ্যৎ)",
    "options": [
-    "saya",
-    "tinggal",
-    "di",
-    "Melaka",
-    "dahulu"
+    "w-dahulu",
+    "w-tadi",
+    "w-nanti",
+    "w-akan"
    ],
-   "optionsAreWords": false,
+   "optionsAreWords": true,
    "answers": [
-    "Dahulu saya tinggal di Melaka",
-    "di Melaka Dahulu saya tinggal"
+    "akan"
    ],
-   "why": "“Dahulu saya tinggal di Melaka.” means “I used to live in Melaka.”",
-   "word": "w-dahulu"
+   "why": "“akan” means “will”. Example: Kami akan pindah. (We will move.)",
+   "word": "w-akan"
   },
   {
    "id": "e10-l2-a5",
@@ -4773,21 +4771,21 @@
    "part": "ASSESSMENT",
    "position": 5,
    "type": "TRANSLATE",
-   "ms": "Kami akan pindah.",
-   "en": "We will move.",
-   "bn": "আমরা বাসা বদলাব।",
+   "ms": "Basuh tangan sebelum makan.",
+   "en": "Wash your hands before eating.",
+   "bn": "খাওয়ার আগে হাত ধোও।",
    "options": [
-    "Percutian kami seronok.",
-    "Kampung kami tenang.",
-    "Adik mahu ikut kami.",
-    "Kami akan pindah."
+    "Dia cari kerja baharu.",
+    "Mak cik bawa buah tangan dari Kelantan.",
+    "Basuh tangan sebelum makan.",
+    "Saya sudah makan."
    ],
    "optionsAreWords": false,
    "answers": [
-    "Kami akan pindah."
+    "Basuh tangan sebelum makan."
    ],
-   "why": "“Kami akan pindah.” means “We will move.”",
-   "word": "w-akan"
+   "why": "“Basuh tangan sebelum makan.” means “Wash your hands before eating.”",
+   "word": "w-sebelum"
   },
   {
    "id": "e11-l1-x1",

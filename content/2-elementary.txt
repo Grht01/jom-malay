@@ -72,6 +72,7 @@ w bayar | to pay | দাম দেওয়া | Boleh bayar dengan kad? | Can 
 w beli | to buy | কেনা | Saya beli roti dan susu. | I bought bread and milk. | আমি রুটি আর দুধ কিনেছি।
 w kedai | shop | দোকান | Kedai itu jual kasut. | That shop sells shoes. | ওই দোকানে জুতা বিক্রি হয়।
 b Kedai itu jual kasut. | That shop sells shoes. | ওই দোকানে জুতা বিক্রি হয়।
+b Buah di sini murah. | Fruit is cheap here. | এখানে ফল সস্তা। | Di sini buah murah
 f Boleh {bayar} dengan kad? | Can I pay by card? | কার্ডে দাম দেওয়া যাবে? | beli;harga;murah | “Bayar” means “to pay”. “Kad” is a card, and “tunai” is cash.
 @talk c13 | At the night market | Mei buys a bag at a pasar malam | informal | shopping
 Mei: Bang, beg ini berapa? | Brother, how much is this bag? | ভাই, এই ব্যাগটা কত?
@@ -100,7 +101,7 @@ note Eating here or taking away | The waiter may ask "Makan sini atau bungkus?" 
 w pesan | to order | অর্ডার দেওয়া | Saya mahu pesan makanan. | I want to order food. | আমি খাবার অর্ডার করতে চাই।
 w ménu | menu | মেনু | Boleh tengok menu? | May I see the menu? | মেনুটা দেখতে পারি?
 w bungkus | to take away, to wrap | পার্সেল করা | Nasi ayam dua, bungkus. | Two chicken rice, to take away. | দুটো চিকেন রাইস, পার্সেল।
-w bil | bill | বিল | Tolong bawa bil. | Please bring the bill. | বিলটা নিয়ে আসুন।
+w bîl | bill | বিল | Tolong bawa bil. | Please bring the bill. | বিলটা নিয়ে আসুন।
 w sudu | spoon | চামচ | Boleh minta sudu? | May I have a spoon? | একটা চামচ পেতে পারি?
 w kenyang | full (after eating) | পেট ভরা | Saya sudah kenyang. | I am already full. | আমার পেট ভরে গেছে।
 b Saya mahu pesan makanan. | I want to order food. | আমি খাবার অর্ডার করতে চাই।

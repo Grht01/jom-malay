@@ -102,7 +102,9 @@ jobs:
           sudo udevadm trigger --name-match=kvm
 
       - name: Build before the emulator starts
-        run: ./gradlew assembleDebug assembleDebugAndroidTest --stacktrace
+        env:
+          JOM_TEST_RELEASE: "true"
+        run: ./gradlew assembleDebug assembleDebugAndroidTest assembleRelease --stacktrace
 
       - name: Run tests on the emulator
         uses: reactivecircus/android-emulator-runner@v2
@@ -120,6 +122,7 @@ jobs:
           script: |
             adb shell settings put global hide_error_dialogs 1
             ./gradlew connectedDebugAndroidTest --stacktrace
+            bash scripts/smoke_release.sh app/build/outputs/apk/release/app-release.apk
 
       - name: Count the emulator tests
         if: always()

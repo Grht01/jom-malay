@@ -10,6 +10,10 @@ plugins {
 // variables (see docs/SIGNING.md). Without them the release build is simply left unsigned.
 val releaseKeystorePath: String? = System.getenv("JOM_KEYSTORE_PATH")
 
+// The emulator tests also try the minified release app. They sign it with the debug key,
+// because Android cannot install an unsigned app. Such an APK is never published.
+val testRelease: Boolean = System.getenv("JOM_TEST_RELEASE") == "true"
+
 android {
     namespace = "com.jommalay.learning"
     // Compose 1.13 needs the 37.1 version of the Android APIs to compile.
@@ -58,7 +62,7 @@ android {
             isMinifyEnabled = true
             isShrinkResources = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
-            signingConfig = signingConfigs.findByName("release")
+            signingConfig = signingConfigs.findByName("release") ?: signingConfigs.getByName("debug").takeIf { testRelease }
             resValue("string", "app_name", "Jom Malay")
         }
     }
