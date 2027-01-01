@@ -11,8 +11,12 @@ import java.io.File
  */
 object Screenshots {
 
+    /** Android fades its own status bar icons, and tests cannot wait for that in another way. */
+    private const val SYSTEM_BAR_FADE_MS = 600L
+
     fun save(name: String) {
         val folder = InstrumentationRegistry.getArguments().getString("additionalTestOutputDir") ?: return
+        Thread.sleep(SYSTEM_BAR_FADE_MS)
         val bitmap = InstrumentationRegistry.getInstrumentation().uiAutomation.takeScreenshot() ?: return
         val target = File(folder, "api${Build.VERSION.SDK_INT}_$name.png")
         target.parentFile?.mkdirs()

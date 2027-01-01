@@ -15,4 +15,13 @@ class ThemeModeTest {
         assertEquals(ThemeMode.SYSTEM, ThemeMode.fromSaved(null))
         assertEquals(ThemeMode.SYSTEM, ThemeMode.fromSaved("SEPIA"))
     }
+
+    @Test
+    fun `only the system mode depends on the phone`() {
+        listOf(true, false).forEach { phoneIsDark ->
+            assertEquals(phoneIsDark, ThemeMode.SYSTEM.isDark(phoneIsDark))
+            assertEquals(false, ThemeMode.LIGHT.isDark(phoneIsDark))
+            assertEquals(true, ThemeMode.DARK.isDark(phoneIsDark))
+        }
+    }
 }

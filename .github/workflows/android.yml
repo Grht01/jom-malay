@@ -100,9 +100,15 @@ jobs:
           target: google_apis
           arch: x86_64
           profile: pixel_6
+          cores: 4
+          ram-size: 4096M
           emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
           disable-animations: true
-          script: ./gradlew connectedDebugAndroidTest --stacktrace
+          # A slow emulator can show "System UI isn't responding" over the app. The setting hides
+          # such system popups. A crash in our own app still fails the tests.
+          script: |
+            adb shell settings put global hide_error_dialogs 1
+            ./gradlew connectedDebugAndroidTest --stacktrace
 
       - name: Count the emulator tests
         if: always()
