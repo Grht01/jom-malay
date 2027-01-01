@@ -1,9 +1,13 @@
 package com.jommalay.learning
 
 import androidx.compose.ui.test.hasContentDescription
+import androidx.compose.ui.test.hasTestTag
+import androidx.compose.ui.test.hasText
+import androidx.compose.ui.test.isEnabled
 import androidx.compose.ui.test.onFirst
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performScrollTo
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.jommalay.learning.domain.models.LessonDetail
 import com.jommalay.learning.domain.models.PracticeMode
@@ -142,15 +146,20 @@ class LessonFlowTest : AppTest() {
             first = false
             if (mode == PracticeMode.BUILDING) {
                 // The tiles on the screen show which sentence this is.
-                val question = questions.first { candidate ->
-                    val all = candidate.choices.all { exists("tile_${it.malay}") }
-                    all && compose.onAllNodes(androidx.compose.ui.test.hasText(candidate.english)).fetchSemanticsNodes().isNotEmpty()
+                fun shown() = questions.firstOrNull { candidate ->
+                    candidate.choices.all { exists("tile_${it.malay}") } &&
+                        compose.onAllNodes(hasText(candidate.english)).fetchSemanticsNodes().isNotEmpty()
                 }
-                answer(question)
+                // The next sentence or the result needs a moment to appear.
+                compose.waitUntil(TIMEOUT_MS) { exists("result") || shown() != null }
+                answer(shown() ?: return)
             } else {
+                compose.waitUntil(TIMEOUT_MS) {
+                    compose.onAllNodes(hasTestTag("option_right") and isEnabled()).fetchSemanticsNodes().isNotEmpty()
+                }
                 scrollAndTap("option_right")
                 tap("continue")
-                compose.waitForIdle()
+                compose.waitUntil(TIMEOUT_MS) { !exists("continue") || exists("result") }
             }
         }
     }
@@ -167,7 +176,7 @@ class LessonFlowTest : AppTest() {
                 scrollAndTap("left_$index")
                 scrollAndTap("right_$index")
                 compose.waitUntil(TIMEOUT_MS) {
-                    compose.onAllNodes(androidx.compose.ui.test.hasTestTag("left_$index") and androidx.compose.ui.test.isEnabled())
+                    compose.onAllNodes(hasTestTag("left_$index") and isEnabled())
                         .fetchSemanticsNodes().isEmpty()
                 }
             }
@@ -186,6 +195,10 @@ class LessonFlowTest : AppTest() {
         waitFor("flashcard")
         save("flashcard_front")
         tap("flashcard")
+        // The hint is only on the front, so it must be gone after the turn.
+        compose.waitUntil(TIMEOUT_MS) {
+            compose.onAllNodes(hasText("Tap the card", substring = true)).fetchSemanticsNodes().isEmpty()
+        }
         save("flashcard_back")
         scrollAndTap("learned")
         waitForText("Learned")
@@ -199,7 +212,7 @@ class LessonFlowTest : AppTest() {
     fun theDailyChallengeOpensAnExercise() {
         start()
         waitFor("challenge")
-        compose.onNodeWithText("Start the challenge").performClick()
+        compose.onNodeWithText("Start the challenge").performScrollTo().performClick()
         compose.waitUntil(TIMEOUT_MS) {
             exists("flashcard") || QuestionType.entries.any { exists("question_${it.name}") }
         }

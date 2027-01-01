@@ -6,6 +6,7 @@ import androidx.compose.ui.test.hasTestTag
 import androidx.compose.ui.test.onFirst
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.test.performScrollToNode
 import androidx.compose.ui.test.performTextInput
 import androidx.test.espresso.Espresso
@@ -208,9 +209,12 @@ class NavigationTest : AppTest() {
         waitForText("Earned")
         save("light_achievements")
         goBack()
-        tap("settings")
-        waitForText("Translations")
-        compose.onAllNodes(hasTestTag("settings_page")).onFirst().assertIsDisplayed()
+        scrollAndTap("settings")
+        waitFor("settings_page")
+        compose.onNodeWithText("About Jom Malay").performScrollTo().performClick()
+        waitFor("about")
+        waitForText("Meet Tapi")
+        save("light_about")
     }
 
     @Test

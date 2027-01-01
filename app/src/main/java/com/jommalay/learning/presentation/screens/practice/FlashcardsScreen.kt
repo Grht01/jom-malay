@@ -179,11 +179,13 @@ private fun FlipCard(item: WordItem, onFavorite: () -> Unit) {
                 .graphicsLayer { if (showsBack) rotationY = 180f },
         ) {
             FavoriteButton(item.favorite, onFavorite, Modifier.align(Alignment.TopEnd).padding(Spacing.sm))
+            // Near the edge, so a tap in the middle always turns the card.
+            SpeakButton(item.word.malay, Modifier.align(Alignment.BottomCenter).padding(bottom = Spacing.lg), size = 56.dp)
             Column(
                 Modifier
                     .align(Alignment.Center)
                     .fillMaxWidth()
-                    .padding(Spacing.xl),
+                    .padding(horizontal = Spacing.xl, vertical = 84.dp),
                 horizontalAlignment = Alignment.CenterHorizontally,
                 verticalArrangement = Arrangement.spacedBy(Spacing.md),
             ) {
@@ -199,7 +201,6 @@ private fun FlipCard(item: WordItem, onFavorite: () -> Unit) {
                 } else {
                     Text(item.word.malay, style = MaterialTheme.typography.headlineLarge, textAlign = TextAlign.Center)
                     Text(item.word.pronunciation, style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.primary)
-                    SpeakButton(item.word.malay, size = 64.dp)
                     Text("Tap the card to see the meaning", style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 }
             }

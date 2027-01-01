@@ -41,6 +41,7 @@ import com.jommalay.learning.presentation.LocalSettings
 import com.jommalay.learning.presentation.components.JomButton
 import com.jommalay.learning.presentation.components.JomDialog
 import com.jommalay.learning.presentation.components.JomProgressBar
+import com.jommalay.learning.presentation.components.Translation
 import com.jommalay.learning.presentation.theme.JomTheme
 import com.jommalay.learning.presentation.theme.Sizes
 import com.jommalay.learning.presentation.theme.Spacing
@@ -133,7 +134,19 @@ fun AnswerFeedback(question: Question, answered: Answered?, onContinue: () -> Un
                     if (result.xp > 0) Text("+${result.xp} XP", style = MaterialTheme.typography.titleMedium)
                 }
                 if (!result.right && question.type != QuestionType.MATCH) {
-                    Text("Right answer: ${question.answers.first()}", style = MaterialTheme.typography.titleMedium)
+                    Text("Right answer", style = MaterialTheme.typography.titleSmall)
+                    if (question.type == QuestionType.CHOOSE_MEANING) {
+                        // The options were meanings, so the right answer is a meaning too.
+                        Translation(
+                            question.english,
+                            question.bengali,
+                            LocalSettings.current.translation,
+                            style = MaterialTheme.typography.titleMedium,
+                            color = onColor,
+                        )
+                    } else {
+                        Text(question.answers.first(), style = MaterialTheme.typography.titleMedium)
+                    }
                 }
                 Text(question.explanation, style = MaterialTheme.typography.bodyMedium)
                 JomButton(

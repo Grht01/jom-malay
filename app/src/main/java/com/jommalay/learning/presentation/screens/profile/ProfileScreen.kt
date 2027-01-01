@@ -1,6 +1,7 @@
 package com.jommalay.learning.presentation.screens.profile
 
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.IntrinsicSize
 import androidx.compose.foundation.layout.Row
@@ -35,6 +36,7 @@ import com.jommalay.learning.presentation.components.JomCard
 import com.jommalay.learning.presentation.components.JomProgressBar
 import com.jommalay.learning.presentation.components.Pill
 import com.jommalay.learning.presentation.components.ScreenColumn
+import com.jommalay.learning.presentation.components.SectionHeader
 import com.jommalay.learning.presentation.components.SectionTitle
 import com.jommalay.learning.presentation.components.StatTile
 import com.jommalay.learning.presentation.components.WeekChart
@@ -50,7 +52,8 @@ fun ProfileScreen(onSettings: () -> Unit, onAchievements: () -> Unit) {
     var editing by rememberSaveable { mutableStateOf(false) }
 
     ScreenColumn(Modifier.testTag(TopLevelDestination.PROFILE.screenTag)) {
-        SectionTitle("Profile") {
+        Row(verticalAlignment = Alignment.Top) {
+            Box(Modifier.weight(1f)) { SectionHeader("Profile", "Profil", "Your progress, badges and daily goal.") }
             IconButton(onSettings, Modifier.testTag("settings")) {
                 Icon(painterResource(R.drawable.ic_settings), contentDescription = "Settings")
             }
@@ -60,6 +63,13 @@ fun ProfileScreen(onSettings: () -> Unit, onAchievements: () -> Unit) {
         StatsGrid(state.stats)
         JomCard {
             Text("XP in the last 7 days", style = MaterialTheme.typography.titleMedium)
+            if (state.stats.week.all { it.xp == 0 }) {
+                Text(
+                    "No XP this week yet. Finish a lesson and your first bar appears here.",
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
             WeekChart(state.stats.week)
         }
         Badges(state.earned, onAchievements)

@@ -132,7 +132,7 @@ fun EditProfileDialog(profile: UserProfile, onSave: (String, Avatar) -> Unit, on
             Avatar.entries.forEach { option ->
                 AvatarImage(
                     option.name,
-                    size = 76.dp,
+                    size = 66.dp,
                     modifier = Modifier
                         .clip(CircleShape)
                         .selectable(option == avatar, role = Role.RadioButton) { avatar = option }

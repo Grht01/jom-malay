@@ -1,5 +1,6 @@
 package com.jommalay.learning.presentation.screens.conversation
 
+import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -81,6 +82,7 @@ private fun Bubble(line: ConversationLine, onLeft: Boolean, showTranslation: Boo
             color = if (onLeft) scheme.surface else scheme.primaryContainer,
             contentColor = if (onLeft) scheme.onSurface else scheme.onPrimaryContainer,
             shape = RoundedCornerShape(20.dp, 20.dp, if (onLeft) 20.dp else 6.dp, if (onLeft) 6.dp else 20.dp),
+            border = if (onLeft) BorderStroke(1.dp, scheme.outlineVariant) else null,
             modifier = Modifier.fillMaxWidth(0.88f),
         ) {
             Row(Modifier.padding(Spacing.md), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Spacing.sm)) {
