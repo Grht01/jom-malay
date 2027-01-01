@@ -6,6 +6,7 @@ import androidx.activity.ComponentActivity
 import androidx.activity.SystemBarStyle
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
+import androidx.activity.viewModels
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -16,15 +17,17 @@ import com.jommalay.learning.presentation.theme.JomMalayTheme
 
 class MainActivity : ComponentActivity() {
 
+    private val container by lazy { (application as JomMalayApp).container }
+    private val viewModel: MainViewModel by viewModels { MainViewModel.factory(container.settingsStore) }
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
-        val container = (application as JomMalayApp).container
 
         setContent {
             // Null for a few milliseconds while the saved theme is read. Drawing nothing until
             // then avoids a flash of the wrong theme.
-            val savedMode by container.settingsStore.themeMode.collectAsStateWithLifecycle(initialValue = null)
+            val savedMode by viewModel.themeMode.collectAsStateWithLifecycle()
             val themeMode = savedMode ?: return@setContent
             val dark = when (themeMode) {
                 ThemeMode.SYSTEM -> isSystemInDarkTheme()

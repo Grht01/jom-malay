@@ -3,7 +3,9 @@ package com.jommalay.learning
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.assertIsNotSelected
 import androidx.compose.ui.test.assertIsSelected
-import androidx.compose.ui.test.junit4.createAndroidComposeRule
+import androidx.compose.ui.test.hasTestTag
+import androidx.compose.ui.test.isSelected
+import androidx.compose.ui.test.junit4.v2.createAndroidComposeRule
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
@@ -28,7 +30,10 @@ class NavigationTest {
     fun startInLightTheme() {
         val app = InstrumentationRegistry.getInstrumentation().targetContext.applicationContext as JomMalayApp
         runBlocking { app.container.settingsStore.setThemeMode(ThemeMode.LIGHT) }
-        compose.waitForIdle()
+        // The saved theme is read in the background, so the first screen appears a moment later.
+        compose.waitUntil(TIMEOUT_MS) {
+            compose.onAllNodes(hasTestTag(TopLevelDestination.HOME.screenTag)).fetchSemanticsNodes().isNotEmpty()
+        }
     }
 
     @Test
@@ -66,19 +71,30 @@ class NavigationTest {
     fun darkThemeStaysAfterTheScreenIsRecreated() {
         compose.onNodeWithTag(TopLevelDestination.PROFILE.tabTag).performClick()
         compose.onNodeWithTag("theme_dark").performClick()
-        compose.onNodeWithTag("theme_dark").assertIsSelected()
+        waitUntilSelected("theme_dark")
 
         compose.activityRule.scenario.recreate()
 
-        compose.onNodeWithTag("theme_dark").assertIsSelected()
+        waitUntilSelected("theme_dark")
         settleAndSave("dark_profile")
         compose.onNodeWithTag(TopLevelDestination.HOME.tabTag).performClick()
         compose.onNodeWithTag(TopLevelDestination.HOME.screenTag).assertIsDisplayed()
         settleAndSave("dark_home")
     }
 
+    /** Settings are saved in the background, which Compose tests do not wait for by themselves. */
+    private fun waitUntilSelected(tag: String) {
+        compose.waitUntil(TIMEOUT_MS) {
+            compose.onAllNodes(hasTestTag(tag) and isSelected()).fetchSemanticsNodes().isNotEmpty()
+        }
+    }
+
     private fun settleAndSave(name: String) {
         compose.waitForIdle()
         Screenshots.save(name)
+    }
+
+    private companion object {
+        const val TIMEOUT_MS = 10_000L
     }
 }

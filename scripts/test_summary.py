@@ -17,9 +17,13 @@ for folder in folders:
     for path in glob.glob(f"{folder}/**/*.xml", recursive=True):
         for case in ET.parse(path).getroot().iter("testcase"):
             total += 1
-            if case.find("failure") is not None or case.find("error") is not None:
+            problem = case.find("failure")
+            if problem is None:
+                problem = case.find("error")
+            if problem is not None:
                 failed += 1
-                problems.append(f"{case.get('classname')}.{case.get('name')}")
+                reason = (problem.text or problem.get("message") or "").strip()[:1500]
+                problems.append(f"{case.get('classname')}.{case.get('name')}\n{reason}")
             elif case.find("skipped") is not None:
                 skipped += 1
 
@@ -27,6 +31,6 @@ text = f"{title}: {total} tests, {total - failed - skipped} passed, {failed} fai
 print("\n".join([text, *problems]))
 if os.environ.get("GITHUB_STEP_SUMMARY"):
     with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as out:
-        out.write(f"**{text}**\n\n" + "".join(f"- {name}\n" for name in problems))
+        out.write(f"**{text}**\n\n" + "".join(f"```\n{item}\n```\n" for item in problems))
 if total == 0:
     sys.exit("No test results found")
